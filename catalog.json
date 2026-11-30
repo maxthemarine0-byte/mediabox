@@ -10,14 +10,20 @@
       "status": "Finalizada",
       "synopsis": "Denji, un joven que comparte su vida con Pochita, un demonio motosierra, se ve obligado a sobrevivir matando demonios y vendiendo sus restos para saldar la deuda que heredó tras la muerte de su padre. Su existencia ha sido una sucesión de penurias hasta que una traición fatal lo lleva a la muerte. En un giro inesperado, Pochita hace un pacto con él, permitiéndole resucitar como «Chainsaw Man», una entidad híbrida con el corazón de un demonio.[",
       "cover": "images/auto-5cee2a088663.jpg",
-      "stock": true,
-      "completa": true,
       "tags": [
         "Novedades",
         "Recomendados"
       ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 13
+        }
+      ],
       "seasons": 1,
-      "episodes": 12
+      "episodes": 13
     },
     {
       "id": "auto-21afdaa216c1",
@@ -46,6 +52,30 @@
       ],
       "seasons": 2,
       "episodes": 16
+    },
+    {
+      "id": "auto-74e34c0b2890",
+      "title": "Coven Academy:El Hechizo de las Brujas",
+      "category": "series",
+      "genre": "Comedia",
+      "dubbing": "Castellano",
+      "sizeGB": 5.75,
+      "status": "En emisión",
+      "synopsis": "En el corazón embrujado de Nueva Orleans, tres brujas adolescentes y sus peligrosamente encantadores compañeros brujos están en un selecto internado mágico donde el poder es moneda de cambio, los secretos son letales y la atracción es una desventaja. Atrapados entre antiguas guerras sobrenaturales e intereses amorosos prohibidos, el aquelarre debe decidir hasta dónde están dispuestos a llegar para proteger su ciudad y a sí mismos.",
+      "cover": "images/auto-74e34c0b2890.jpg",
+      "tags": [
+        "Novedades"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 21
+        }
+      ],
+      "seasons": 1,
+      "episodes": 21
     },
     {
       "id": "auto-0a9af79c33bd",
@@ -394,11 +424,17 @@
       "sizeGB": 1.24,
       "status": "Finalizada",
       "synopsis": "La historia sigue a Takashi Komuro y a un grupo de estudiantes del Instituto Fujimi, junto con la enfermera escolar, quienes deben sobrevivir a un apocalipsis zombi que se desata repentinamente en su escuela y se extiende por todo el mundo. Atrapados en medio del caos, el grupo deberá abrirse camino a través de hordas de muertos vivientes para encontrar un lugar seguro y reencontrarse con sus familias. La serie combina acción, terror y supervivencia con toques de ecchi y romance.",
-      "cover": "images/d66c947775b643cda6f65f92f338c37a.jpeg",
-      "stock": true,
-      "completa": true,
+      "cover": "images/auto-9ccca8c1882b.jpeg",
       "tags": [
         "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 12
+        }
       ],
       "seasons": 1,
       "episodes": 12
@@ -477,10 +513,28 @@
       "status": "Finalizada",
       "synopsis": "La princesa Elizabeth busca a los Siete Pecados Capitales, un grupo de legendarios caballeros que fueron acusados injustamente de traición. Su objetivo es reunirlos para liberar al reino de Liones del control de los corruptos Caballeros Sagrados.",
       "cover": "images/auto-a9f7a716c8cc.jpeg",
-      "stock": true,
-      "completa": true,
       "tags": [
         "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 23
+        },
+        {
+          "number": 2,
+          "episodes": 24
+        },
+        {
+          "number": 3,
+          "episodes": 24
+        },
+        {
+          "number": 4,
+          "episodes": 24
+        }
       ],
       "seasons": 4,
       "episodes": 95
@@ -574,10 +628,16 @@
       "sizeGB": 8.6,
       "status": "Finalizada",
       "synopsis": "Tras la Revolución Rusa, el conde Alexander Rostov es condenado a arresto domiciliario de por vida en el lujoso Hotel Metropol. A pesar de su confinamiento, pasa las décadas descubriendo el valor de la amistad, la familia y el amor entre las paredes del hotel, mientras observa los cambios del régimen soviético.",
-      "cover": "images/1e6cf9833d9b497e849b0ca364301489.jpeg",
+      "cover": "images/auto-7038df33e858.jpeg",
+      "tags": [],
       "stock": true,
       "completa": true,
-      "tags": [],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 8
+        }
+      ],
       "seasons": 1,
       "episodes": 8
     },
@@ -604,6 +664,58 @@
       ],
       "seasons": 1,
       "episodes": 30
+    },
+    {
+      "id": "auto-e5aeb817809b",
+      "title": "Dexter",
+      "category": "series",
+      "genre": "Policiaco",
+      "dubbing": "Latino",
+      "sizeGB": 21.71,
+      "status": "Finalizada",
+      "synopsis": "Dexter Morgan es un experto forense especializado en análisis de sangre que trabaja para la policía de Miami. Sin embargo, en secreto, lleva una doble vida como un asesino en serie que solo mata a otros criminales que han escapado de la justicia, aplicando su propia y retorcida moral.",
+      "cover": "images/auto-e5aeb817809b.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 12
+        },
+        {
+          "number": 2,
+          "episodes": 12
+        },
+        {
+          "number": 3,
+          "episodes": 12
+        },
+        {
+          "number": 4,
+          "episodes": 12
+        },
+        {
+          "number": 5,
+          "episodes": 12
+        },
+        {
+          "number": 6,
+          "episodes": 12
+        },
+        {
+          "number": 7,
+          "episodes": 12
+        },
+        {
+          "number": 8,
+          "episodes": 12
+        }
+      ],
+      "seasons": 8,
+      "episodes": 96
     },
     {
       "id": "auto-18cc93adc4a8",
@@ -636,6 +748,38 @@
       "episodes": 24
     },
     {
+      "id": "auto-68be4dd0795c",
+      "title": "El Señor de los cielos",
+      "category": "series",
+      "genre": "Narco",
+      "dubbing": "Latino",
+      "sizeGB": 80.73,
+      "status": "Finalizada",
+      "synopsis": "Narra el ascenso de Aurelio Casillas, un hombre de origen humilde que se convierte en uno de los narcotraficantes más poderosos de México. Su imperio, construido sobre el tráfico de drogas y la traición, lo lleva a enfrentarse a cárteles rivales y a las autoridades.",
+      "cover": "images/auto-68be4dd0795c.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": false,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 8,
+          "episodes": 50
+        },
+        {
+          "number": 9,
+          "episodes": 92
+        },
+        {
+          "number": 10,
+          "episodes": 67
+        }
+      ],
+      "seasons": 3,
+      "episodes": 209
+    },
+    {
       "id": "auto-5d1de77596f0",
       "title": "CSI Miami",
       "category": "series",
@@ -645,46 +789,76 @@
       "status": "Finalizada",
       "synopsis": "La serie sigue a un equipo de investigadores forenses de la policía científica, liderado por Horatio Caine, que se encarga de resolver complejos crímenes utilizando las técnicas más avanzadas de análisis de evidencia.",
       "cover": "images/auto-5d1de77596f0.jpeg",
-      "stock": true,
-      "completa": false,
       "tags": [
         "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 24
+        },
+        {
+          "number": 2,
+          "episodes": 23
+        },
+        {
+          "number": 3,
+          "episodes": 24
+        },
+        {
+          "number": 4,
+          "episodes": 25
+        },
+        {
+          "number": 5,
+          "episodes": 24
+        },
+        {
+          "number": 6,
+          "episodes": 19
+        },
+        {
+          "number": 7,
+          "episodes": 25
+        },
+        {
+          "number": 8,
+          "episodes": 11
+        }
       ],
       "seasons": 8,
       "episodes": 175
     },
     {
-      "id": "auto-e5aeb817809b",
-      "title": "Dexter",
-      "category": "series",
-      "genre": "Policiaco",
-      "dubbing": "Latino",
-      "sizeGB": 12.72,
-      "status": "Finalizada",
-      "synopsis": "Dexter Morgan es un experto forense especializado en análisis de sangre que trabaja para la policía de Miami. Sin embargo, en secreto, lleva una doble vida como un asesino en serie que solo mata a otros criminales que han escapado de la justicia, aplicando su propia y retorcida moral.",
-      "cover": "images/auto-e5aeb817809b.jpeg",
-      "stock": true,
-      "completa": false,
-      "tags": [
-        "Recomendados"
-      ],
-      "seasons": 6,
-      "episodes": 72
-    },
-    {
       "id": "auto-70dae0917524",
       "title": "Bleach",
       "category": "series",
-      "genre": "",
-      "dubbing": "Latino",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
       "sizeGB": 9.03,
       "status": "Finalizada",
       "synopsis": "Ichigo Kurosaki es un chico de 15 años que puede ver espíritus. Intentando proteger el espíritu de una niña pequeña de un hollow , tiene un encuentro con un espíritu malvado y una shinigami. Después Ichigo Kurosaki encuentra a la chica en su habitación, ella se presenta como Rukia Kuchiki, y explica el objetivo de los shinigami. El hollow vuelve y deja a Rukia Kuchiki herida, para salvar a la familia de Ichigo Rukia le traspasa sus poderes y así se convierte en un shinigami.",
       "cover": "images/auto-70dae0917524.jpg",
-      "stock": true,
-      "completa": false,
       "tags": [
         "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 20
+        },
+        {
+          "number": 2,
+          "episodes": 21
+        },
+        {
+          "number": 3,
+          "episodes": 21
+        }
       ],
       "seasons": 3,
       "episodes": 62
@@ -694,8 +868,8 @@
       "title": "Overlord",
       "category": "series",
       "genre": "",
-      "dubbing": "Latino",
-      "sizeGB": 1.79,
+      "dubbing": "Subtitulado",
+      "sizeGB": 1.99,
       "status": "Finalizada",
       "synopsis": "Cuando un popular MMORPG anuncia su cierre definitivo, el veterano jugador Momonoga decide quedarse en él hasta el mismo cierre, sin salir. El problema es que pasa la hora de cierre y él no se desconecta, pero los NPC han ganado conciencia propia. ¿Está atrapado?",
       "cover": "images/auto-6075dc8c4010.jpg",
@@ -711,19 +885,41 @@
       "id": "auto-51a894cde74f",
       "title": "Drake y Josh",
       "category": "series",
-      "genre": "Juvenil",
+      "genre": "",
       "dubbing": "Latino",
       "sizeGB": 2.97,
       "status": "Finalizada",
       "synopsis": "Sitcom que narra la historia de dos hermanastros adolescentes de personalidades muy diferentes. Sin haber cruzado antes una palabra en el instituto, Drake y Josh se convierten en hermanastros de la noche a la mañana. Viven con la madre de Drake y el padre de Josh y Megan, la hermana de Drake, a quien le gusta hacer bromas pesadas a los chicos. Todos forman una familia, con sus diferencias y sus distintas formas de ser.",
-      "cover": "images/7f66f76282b04789a3127886afd815c2.jpg",
+      "cover": "images/auto-51a894cde74f.jpg",
       "stock": true,
       "completa": false,
       "tags": [
         "Recomendados"
       ],
-      "seasons": 1,
+      "seasons": 2,
       "episodes": 7
+    },
+    {
+      "id": "auto-8ee0d1943ac6",
+      "title": "Victorious",
+      "category": "series",
+      "genre": "Comedia",
+      "dubbing": "Castellano",
+      "sizeGB": 5.52,
+      "status": "En emisión",
+      "synopsis": "El caos empieza a reinar en la vida de Tori Vega, cuando con 16 años es admitida en un nuevo instituto. Pero no en uno cualquiera, sino Hollywood Arts, una escuela de artes escénicas donde locos con talento estudian para convertirse en verdaderos artistas. Hasta ahora, Tori no creía tener mucho talento, y se contentaba con vivir a la sombra de su hermana mayor, Trina. Ahora, todo está a punto de cambiar... Sin embargo, Hollywood Arts sigue siendo un instituto, y Tori sigue siendo la chica nueva: tendrá que encontrar nuevos amigos, hacer los deberes, y simplemente tratar de encajar. ¿Conseguirá Tori cazar un papel protagonista en su nueva vida?",
+      "cover": "images/auto-8ee0d1943ac6.jpg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 19
+        }
+      ],
+      "seasons": 1,
+      "episodes": 19
     },
     {
       "id": "auto-20c5da01b906",
@@ -731,7 +927,7 @@
       "category": "series",
       "genre": "",
       "dubbing": "Latino",
-      "sizeGB": 3.97,
+      "sizeGB": 11.33,
       "status": "Finalizada",
       "synopsis": "Precuela de la serie \"Breaking Bad\", centrada en el personaje del abogado Saul Goodman (Bob Odenkirk), seis años antes de conocer a Walter White. La serie cuenta cómo un picapleitos de poca monta llamado Jimmy McGill, con problemas para llegar a fin de mes, se convierte en el abogado criminalista Saul Goodman.",
       "cover": "images/auto-20c5da01b906.jpg",
@@ -740,8 +936,8 @@
       "tags": [
         "Recomendados"
       ],
-      "seasons": 1,
-      "episodes": 10
+      "seasons": 3,
+      "episodes": 30
     }
   ]
 }
