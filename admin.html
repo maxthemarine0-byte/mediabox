@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — MediaBox</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <section id="auth" class="auth-box">
+    <h1>🔒 Panel de administración</h1>
+    <p>Introduce la contraseña para continuar</p>
+    <form id="auth-form">
+      <input id="auth-pass" type="password" class="input" placeholder="Contraseña" autocomplete="off">
+      <p id="auth-error" class="auth-error" hidden>Contraseña incorrecta</p>
+      <button type="submit" class="btn-primary" style="width:100%;">Entrar</button>
+    </form>
+  </section>
+
+  <main id="admin-app" class="admin-wrap" hidden>
+    <a href="index.html" class="admin-back">← Volver al catálogo</a>
+    <div style="display:flex; justify-content:space-between; align-items:start; flex-wrap:wrap; gap:12px;">
+      <div>
+        <h1 style="font-size:24px; font-weight:900; margin-bottom:4px;">Panel de administración</h1>
+        <p style="font-size:14px; color:var(--text2);">Gestiona tu catálogo, portadas y precios.</p>
+      </div>
+      <span id="mode-badge" class="mode-badge static">🔌 Detectando modo…</span>
+    </div>
+
+    <div class="admin-grid" style="margin-top:24px;">
+      <form id="admin-form" class="admin-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+          <h2 id="admin-form-title" style="font-weight:700;">Nuevo ítem</h2>
+          <button type="button" id="admin-cancel" class="btn-link" hidden>✕ Cancelar edición</button>
+        </div>
+
+        <div class="form-row">
+          <label>Título</label>
+          <input id="f-title" required>
+        </div>
+
+        <div class="form-row two">
+          <div>
+            <label>Categoría</label>
+            <select id="f-category">
+              <option value="series">Serie</option>
+              <option value="peliculas">Película</option>
+              <option value="novelas">Novela</option>
+              <option value="shows">Show</option>
+            </select>
+          </div>
+          <div>
+            <label>Género</label>
+            <input id="f-genre">
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div>
+            <label>Doblaje</label>
+            <select id="f-dubbing">
+              <option>Latino</option>
+              <option>Castellano</option>
+              <option>Subtitulado</option>
+            </select>
+          </div>
+          <div>
+            <label>Peso (GB)</label>
+            <input id="f-size" type="number" step="0.01" min="0">
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div>
+            <label>Estado</label>
+            <select id="f-status">
+              <option>En emisión</option>
+              <option>Finalizada</option>
+            </select>
+          </div>
+          <div id="series-fields">
+            <label>Temporadas</label>
+            <input id="f-seasons" type="number" min="0" style="margin-bottom:8px;">
+            <label>Capítulos (total)</label>
+            <input id="f-episodes" type="number" min="0">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label>Portada</label>
+          <div class="image-upload">
+            <img id="cover-preview" class="image-preview" src="" alt="Preview" onerror="this.style.opacity='0.3'">
+            <div class="image-upload-controls">
+              <label class="upload-btn" for="f-cover-file">📷 Subir imagen</label>
+              <input id="f-cover-file" type="file" accept="image/*" style="display:none">
+              <input id="f-cover" placeholder="O pega una URL..." style="margin-top:8px">
+              <p class="hint" id="upload-hint">Formatos: JPG, PNG, WEBP, GIF. Máx 4 MB.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label>Sinopsis</label>
+          <textarea id="f-synopsis" rows="3"></textarea>
+        </div>
+
+        <div class="form-row">
+          <label>Etiquetas</label>
+          <div class="checkbox">
+            <input type="checkbox" id="f-tag-novedades">
+            <label for="f-tag-novedades" style="margin:0;">Novedades</label>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="f-tag-recomendados">
+            <label for="f-tag-recomendados" style="margin:0;">Recomendados</label>
+          </div>
+        </div>
+
+        <div class="form-row two">
+          <div class="checkbox">
+            <input type="checkbox" id="f-stock" checked>
+            <label for="f-stock" style="margin:0;">Disponible (stock)</label>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="f-completa" checked>
+            <label for="f-completa" style="margin:0;">Completa (todos los caps)</label>
+          </div>
+        </div>
+
+        <div class="price-preview" id="price-preview"></div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn-primary">💾 Guardar</button>
+        </div>
+
+        <p id="save-status" class="save-status"></p>
+      </form>
+
+      <div class="admin-panel">
+        <h2 style="font-weight:700;">Catálogo (<span id="admin-count">0</span>)</h2>
+        <div class="btn-row" style="margin-top:8px;">
+          <button type="button" id="admin-download" class="btn-secondary">⬇️ Descargar catalog.json</button>
+          <button type="button" id="admin-reset" class="btn-secondary">🔄 Reset</button>
+        </div>
+        <ul id="admin-list" class="admin-list"></ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/utils.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

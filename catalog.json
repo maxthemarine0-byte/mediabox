@@ -1,0 +1,747 @@
+{
+  "items": [
+    {
+      "id": "auto-5cee2a088663",
+      "title": "Chainsaw Man",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 3.08,
+      "status": "Finalizada",
+      "synopsis": "Denji, un joven que comparte su vida con Pochita, un demonio motosierra, se ve obligado a sobrevivir matando demonios y vendiendo sus restos para saldar la deuda que heredó tras la muerte de su padre. Su existencia ha sido una sucesión de penurias hasta que una traición fatal lo lleva a la muerte. En un giro inesperado, Pochita hace un pacto con él, permitiéndole resucitar como «Chainsaw Man», una entidad híbrida con el corazón de un demonio.[",
+      "cover": "images/auto-5cee2a088663.jpg",
+      "stock": true,
+      "completa": true,
+      "tags": [
+        "Novedades",
+        "Recomendados"
+      ],
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "auto-21afdaa216c1",
+      "title": "Devil May Cry",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Latino",
+      "sizeGB": 4.72,
+      "status": "En emisión",
+      "synopsis": "Sigue a Dante, un cazarrecompensas de demonios mitad humano y mitad demonio, que se ve envuelto en la lucha contra fuerzas siniestras que buscan abrir un portal entre el mundo humano y el demoníaco.",
+      "cover": "images/auto-21afdaa216c1.webp",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 8
+        },
+        {
+          "number": 2,
+          "episodes": 8
+        }
+      ],
+      "seasons": 2,
+      "episodes": 16
+    },
+    {
+      "id": "auto-0a9af79c33bd",
+      "title": "Mentes Criminales",
+      "category": "series",
+      "genre": "Policiaco",
+      "dubbing": "Latino",
+      "sizeGB": 38.96,
+      "status": "En emisión",
+      "synopsis": "Una brigada de élite del FBI, la Unidad de Análisis de Conducta, se dedica a analizar el comportamiento y la mente de peligrosos asesinos en serie para crear perfiles psicológicos que faciliten su captura.",
+      "cover": "images/auto-0a9af79c33bd.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 22
+        },
+        {
+          "number": 2,
+          "episodes": 23
+        },
+        {
+          "number": 3,
+          "episodes": 26
+        },
+        {
+          "number": 4,
+          "episodes": 26
+        },
+        {
+          "number": 5,
+          "episodes": 22
+        },
+        {
+          "number": 6,
+          "episodes": 24
+        },
+        {
+          "number": 7,
+          "episodes": 24
+        },
+        {
+          "number": 8,
+          "episodes": 13
+        },
+        {
+          "number": 9,
+          "episodes": 24
+        },
+        {
+          "number": 10,
+          "episodes": 23
+        },
+        {
+          "number": 11,
+          "episodes": 22
+        },
+        {
+          "number": 12,
+          "episodes": 22
+        },
+        {
+          "number": 13,
+          "episodes": 21
+        },
+        {
+          "number": 14,
+          "episodes": 15
+        },
+        {
+          "number": 15,
+          "episodes": 10
+        }
+      ],
+      "seasons": 15,
+      "episodes": 317
+    },
+    {
+      "id": "auto-9babaa2d1235",
+      "title": "Prison Break",
+      "category": "series",
+      "genre": "Accion",
+      "dubbing": "Latino",
+      "sizeGB": 15.82,
+      "status": "Finalizada",
+      "synopsis": "Michael Scofield, un ingeniero, se hace encarcelar deliberadamente en la prisión de Fox River para ayudar a escapar a su hermano Lincoln, quien ha sido injustamente condenado a muerte.",
+      "cover": "images/auto-9babaa2d1235.jpg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 22
+        },
+        {
+          "number": 2,
+          "episodes": 22
+        },
+        {
+          "number": 3,
+          "episodes": 13
+        },
+        {
+          "number": 4,
+          "episodes": 23
+        },
+        {
+          "number": 5,
+          "episodes": 9
+        }
+      ],
+      "seasons": 5,
+      "episodes": 89
+    },
+    {
+      "id": "auto-bf229351244b",
+      "title": "Avatar La leyenda de Aang",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 5.88,
+      "status": "Finalizada",
+      "synopsis": "Aang, un joven Maestro Aire y el último de su especie, despierta tras cien años congelado. Junto a sus amigos, debe dominar los cuatro elementos para detener la guerra de la Nación del Fuego y restaurar el equilibrio en el mundo.",
+      "cover": "images/auto-bf229351244b.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 20
+        },
+        {
+          "number": 2,
+          "episodes": 20
+        },
+        {
+          "number": 3,
+          "episodes": 21
+        }
+      ],
+      "seasons": 3,
+      "episodes": 61
+    },
+    {
+      "id": "auto-a9ae2c5c81ed",
+      "title": "Jake Long: Dragon Occidental",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 4.36,
+      "status": "Finalizada",
+      "synopsis": "Jake Long es un adolescente neoyorquino que lleva una doble vida: es un estudiante normal y, en secreto, el Dragón Americano, el protector de las criaturas mágicas que viven ocultas en la ciudad.",
+      "cover": "images/auto-a9ae2c5c81ed.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 21
+        }
+      ],
+      "seasons": 1,
+      "episodes": 21
+    },
+    {
+      "id": "auto-ef4fa56e2b25",
+      "title": "Inside Job",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 1.68,
+      "status": "Finalizada",
+      "synopsis": "Comedia animada que sigue a Ridley y su discuncional equipo de Incognito Inc., una agencia secreta encargada de gestionar y ocultar las mayores conspiraciones del mundo.",
+      "cover": "images/auto-ef4fa56e2b25.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 10
+        }
+      ],
+      "seasons": 1,
+      "episodes": 10
+    },
+    {
+      "id": "auto-17fbc85705e2",
+      "title": "Akame ga Kill",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 3.16,
+      "status": "Finalizada",
+      "synopsis": "Tatsumi, un joven de campo, llega a la capital del Imperio para alistarse en el ejército y ganar dinero para su pueblo. Allí descubre un mundo de corrupción y es reclutado por Night Raid, un grupo de asesinos que lucha contra el gobierno tirano.",
+      "cover": "images/auto-17fbc85705e2.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 24
+        }
+      ],
+      "seasons": 1,
+      "episodes": 24
+    },
+    {
+      "id": "auto-19226b70174d",
+      "title": "Boku no Hero Academia",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Latino",
+      "sizeGB": 6.66,
+      "status": "Finalizada",
+      "synopsis": "En un mundo donde casi todos tienen superpoderes, Izuku Midoriya nace sin ninguno. A pesar de ello, su ídolo, el héroe All Might, le transmite su poder, permitiéndole estudiar en la Academia U.A. para convertirse en un héroe de verdad.",
+      "cover": "images/auto-19226b70174d.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 15
+        },
+        {
+          "number": 2,
+          "episodes": 25
+        }
+      ],
+      "seasons": 2,
+      "episodes": 40
+    },
+    {
+      "id": "auto-97457eba1278",
+      "title": "Code Geass",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 7.87,
+      "status": "Finalizada",
+      "synopsis": "Lelouch, un joven príncipe exiliado del Sacro Imperio de Britannia, recibe el poder del \"Geass\", que le permite dar órdenes absolutas a cualquiera. Con este poder, se convierte en el enmascarado \"Zero\" para liderar una rebelión contra el imperio que conquistó Japón.",
+      "cover": "images/auto-97457eba1278.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 25
+        },
+        {
+          "number": 2,
+          "episodes": 25
+        }
+      ],
+      "seasons": 2,
+      "episodes": 50
+    },
+    {
+      "id": "auto-696ebb27837a",
+      "title": "Dakaretai Otoko",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 2.3,
+      "status": "Finalizada",
+      "synopsis": "La historia sigue a Takato Saijō, un actor veterano que durante cinco años consecutivos ha ostentado el título de \"el hombre más deseado\". Su reinado termina cuando Junta Azumaya, un actor novato con solo tres años de experiencia y una personalidad radicalmente opuesta y alegre, le arrebata el puesto.",
+      "cover": "images/auto-696ebb27837a.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 13
+        }
+      ],
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "auto-99b8b6a4cc2b",
+      "title": "High School DxD",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 6.89,
+      "status": "Finalizada",
+      "synopsis": "Issei Hyoudou, un estudiante pervertido, es asesinado en su primera cita por un ángel caído. Es revivido como un demonio por Rias Gremory, la chica más popular del instituto, a quien ahora debe servir, viéndose envuelto en la guerra entre demonios y ángeles.",
+      "cover": "images/auto-99b8b6a4cc2b.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 12
+        },
+        {
+          "number": 2,
+          "episodes": 12
+        },
+        {
+          "number": 3,
+          "episodes": 12
+        },
+        {
+          "number": 4,
+          "episodes": 13
+        }
+      ],
+      "seasons": 4,
+      "episodes": 49
+    },
+    {
+      "id": "auto-9ccca8c1882b",
+      "title": "High School of the Dead",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 1.24,
+      "status": "Finalizada",
+      "synopsis": "La historia sigue a Takashi Komuro y a un grupo de estudiantes del Instituto Fujimi, junto con la enfermera escolar, quienes deben sobrevivir a un apocalipsis zombi que se desata repentinamente en su escuela y se extiende por todo el mundo. Atrapados en medio del caos, el grupo deberá abrirse camino a través de hordas de muertos vivientes para encontrar un lugar seguro y reencontrarse con sus familias. La serie combina acción, terror y supervivencia con toques de ecchi y romance.",
+      "cover": "images/d66c947775b643cda6f65f92f338c37a.jpeg",
+      "stock": true,
+      "completa": true,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 1,
+      "episodes": 12
+    },
+    {
+      "id": "auto-855be19256af",
+      "title": "Konosuba",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 4.56,
+      "status": "Finalizada",
+      "synopsis": "Kazuma Satou, un hikikomori, muere de forma ridícula y es enviado a un mundo de fantasía. Allí forma un grupo disfuncional con una diosa, una maga obsesionada con las explosiones y una guerrera masoquista, viviendo aventuras cómicas y caóticas.",
+      "cover": "images/auto-855be19256af.jpeg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 10
+        },
+        {
+          "number": 2,
+          "episodes": 10
+        },
+        {
+          "number": 3,
+          "episodes": 11
+        }
+      ],
+      "seasons": 3,
+      "episodes": 31
+    },
+    {
+      "id": "auto-c0de47a5dce0",
+      "title": "Love Stage",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 2.75,
+      "status": "Finalizada",
+      "synopsis": "Izumi Sena es un estudiante universitario y otaku que sueña con convertirse en mangaka, a pesar de provenir de una familia de artistas. Diez años atrás, participó en un comercial de bodas vestido de niña junto al pequeño Ryoma Ichijo. Ahora, la misma compañía quiere recrear el anuncio, obligando a Izumi a ponerse un vestido de novia de nuevo. Para su sorpresa, Ryoma, quien se ha convertido en un famoso ídolo, está enamorado de él desde aquel entonces y no le importa que Izumi sea un chico. Es una comedia romántica de género BL (Boys' Love) que explora el mundo del espectáculo y el manga.",
+      "cover": "images/auto-c0de47a5dce0.jpeg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 10,
+          "episodeNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "seasons": 1,
+      "episodes": 10
+    },
+    {
+      "id": "auto-a9f7a716c8cc",
+      "title": "Nanatsu no Taizai",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Latino",
+      "sizeGB": 13.63,
+      "status": "Finalizada",
+      "synopsis": "La princesa Elizabeth busca a los Siete Pecados Capitales, un grupo de legendarios caballeros que fueron acusados injustamente de traición. Su objetivo es reunirlos para liberar al reino de Liones del control de los corruptos Caballeros Sagrados.",
+      "cover": "images/auto-a9f7a716c8cc.jpeg",
+      "stock": true,
+      "completa": true,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 4,
+      "episodes": 95
+    },
+    {
+      "id": "auto-36a5a3d309ef",
+      "title": "Tokio Ghoul",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Subtitulado",
+      "sizeGB": 8.26,
+      "status": "Finalizada",
+      "synopsis": "En Tokio, una serie de misteriosos asesinatos son cometidos por los Ghouls, criaturas con apariencia humana que solo pueden alimentarse de carne humana. Ken Kaneki, un joven universitario de 18 años, es atacado por su cita, una chica que resulta ser un Ghoul. Kaneki sobrevive gracias a un trasplante de órganos de emergencia, pero los órganos provienen de la Ghoul muerta, lo que lo convierte en el primer híbrido mitad humano y mitad Ghoul. A partir de entonces, Kaneki deberá aprender a vivir ocultando su nueva identidad y lidiando con el conflicto entre su lado humano y su lado Ghoul. Es una serie de acción, terror y drama oscuro.",
+      "cover": "images/auto-36a5a3d309ef.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 12
+        },
+        {
+          "number": 2,
+          "episodes": 12
+        },
+        {
+          "number": 3,
+          "episodes": 12
+        },
+        {
+          "number": 4,
+          "episodes": 12
+        }
+      ],
+      "seasons": 4,
+      "episodes": 48
+    },
+    {
+      "id": "auto-6021d2160330",
+      "title": "La Emperatriz Divorciada",
+      "category": "series",
+      "genre": "Dorama",
+      "dubbing": "Latino",
+      "sizeGB": 18.29,
+      "status": "Finalizada",
+      "synopsis": "Navier, la inteligente y respetada emperatriz del Imperio del Este, ve su matrimonio desmoronarse cuando su esposo, el emperador Sovieshu, se enamora de una esclava fugitiva. En lugar de aceptar pasivamente la situación, Navier decide tomar el control de su destino y responder con una propuesta que cambiará el rumbo de dos imperios.",
+      "cover": "images/auto-6021d2160330.jpeg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 10
+        }
+      ],
+      "seasons": 1,
+      "episodes": 10
+    },
+    {
+      "id": "auto-3fc9299841e4",
+      "title": "Si la vida te da mandarinas",
+      "category": "series",
+      "genre": "Dorama",
+      "dubbing": "Latino",
+      "sizeGB": 10.7,
+      "status": "Finalizada",
+      "synopsis": "Ambientada en la isla de Jeju, narra la historia de amor, los reveses y los triunfos de Ae-sun (una chica soñadora e impulsiva) y Gwan-sik (un joven leal y devoto) a lo largo de varias décadas, demostrando que el amor puede resistir el paso del tiempo.",
+      "cover": "images/auto-3fc9299841e4.jpg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 16
+        }
+      ],
+      "seasons": 1,
+      "episodes": 16
+    },
+    {
+      "id": "auto-7038df33e858",
+      "title": "A Gentleman in Moscow",
+      "category": "series",
+      "genre": "Drama",
+      "dubbing": "Subtitulado",
+      "sizeGB": 8.6,
+      "status": "Finalizada",
+      "synopsis": "Tras la Revolución Rusa, el conde Alexander Rostov es condenado a arresto domiciliario de por vida en el lujoso Hotel Metropol. A pesar de su confinamiento, pasa las décadas descubriendo el valor de la amistad, la familia y el amor entre las paredes del hotel, mientras observa los cambios del régimen soviético.",
+      "cover": "images/1e6cf9833d9b497e849b0ca364301489.jpeg",
+      "stock": true,
+      "completa": true,
+      "tags": [],
+      "seasons": 1,
+      "episodes": 8
+    },
+    {
+      "id": "auto-01fb9450d280",
+      "title": "Mucho Ruido",
+      "category": "series",
+      "genre": "Juvenil",
+      "dubbing": "Latino",
+      "sizeGB": 2.79,
+      "status": "Finalizada",
+      "synopsis": "Serie juvenil cubana que sigue a un grupo de amigos de secundaria. A través de sus vivencias en un campamento de verano y su día a día, la serie aborda diversos problemas sociales de la juventud de la época, como la sobreprotección, las drogas, la infidelidad y el valor de la amistad.",
+      "cover": "images/auto-01fb9450d280.jpeg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 30
+        }
+      ],
+      "seasons": 1,
+      "episodes": 30
+    },
+    {
+      "id": "auto-18cc93adc4a8",
+      "title": "The Mandalorian",
+      "category": "series",
+      "genre": "Ciencia Ficcion",
+      "dubbing": "Latino",
+      "sizeGB": 4.96,
+      "status": "Finalizada",
+      "synopsis": "Ambientada en el universo de Star Wars, tras la caída del Imperio, la serie sigue a un cazarrecompensas mandaloriano solitario. Su vida cambia cuando, en una misión, decide proteger a un misterioso niño (Grogu) en lugar de entregarlo, convirtiéndose en su protector y figura paterna mientras huyen de las fuerzas imperiales.",
+      "cover": "images/auto-18cc93adc4a8.jpeg",
+      "tags": [],
+      "stock": true,
+      "completa": true,
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 8
+        },
+        {
+          "number": 2,
+          "episodes": 8
+        },
+        {
+          "number": 3,
+          "episodes": 8
+        }
+      ],
+      "seasons": 3,
+      "episodes": 24
+    },
+    {
+      "id": "auto-5d1de77596f0",
+      "title": "CSI Miami",
+      "category": "series",
+      "genre": "Policiaco",
+      "dubbing": "Latino",
+      "sizeGB": 45.17,
+      "status": "Finalizada",
+      "synopsis": "La serie sigue a un equipo de investigadores forenses de la policía científica, liderado por Horatio Caine, que se encarga de resolver complejos crímenes utilizando las técnicas más avanzadas de análisis de evidencia.",
+      "cover": "images/auto-5d1de77596f0.jpeg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 8,
+      "episodes": 175
+    },
+    {
+      "id": "auto-e5aeb817809b",
+      "title": "Dexter",
+      "category": "series",
+      "genre": "Policiaco",
+      "dubbing": "Latino",
+      "sizeGB": 12.72,
+      "status": "Finalizada",
+      "synopsis": "Dexter Morgan es un experto forense especializado en análisis de sangre que trabaja para la policía de Miami. Sin embargo, en secreto, lleva una doble vida como un asesino en serie que solo mata a otros criminales que han escapado de la justicia, aplicando su propia y retorcida moral.",
+      "cover": "images/auto-e5aeb817809b.jpeg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 6,
+      "episodes": 72
+    },
+    {
+      "id": "auto-70dae0917524",
+      "title": "Bleach",
+      "category": "series",
+      "genre": "",
+      "dubbing": "Latino",
+      "sizeGB": 9.03,
+      "status": "Finalizada",
+      "synopsis": "",
+      "cover": "images/auto-70dae0917524.jpg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 3,
+      "episodes": 62
+    },
+    {
+      "id": "auto-6075dc8c4010",
+      "title": "Overlord",
+      "category": "series",
+      "genre": "",
+      "dubbing": "Latino",
+      "sizeGB": 1.79,
+      "status": "Finalizada",
+      "synopsis": "",
+      "cover": "images/auto-6075dc8c4010.jpg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 1,
+      "episodes": 13
+    },
+    {
+      "id": "auto-51a894cde74f",
+      "title": "Drake y Josh",
+      "category": "series",
+      "genre": "Juvenil",
+      "dubbing": "Latino",
+      "sizeGB": 2.97,
+      "status": "Finalizada",
+      "synopsis": "",
+      "cover": "images/7f66f76282b04789a3127886afd815c2.jpg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 1,
+      "episodes": 7
+    },
+    {
+      "id": "auto-20c5da01b906",
+      "title": "Better Call Saul",
+      "category": "series",
+      "genre": "",
+      "dubbing": "Latino",
+      "sizeGB": 3.97,
+      "status": "Finalizada",
+      "synopsis": "",
+      "cover": "images/auto-20c5da01b906.jpg",
+      "stock": true,
+      "completa": false,
+      "tags": [
+        "Recomendados"
+      ],
+      "seasons": 1,
+      "episodes": 10
+    }
+  ]
+}

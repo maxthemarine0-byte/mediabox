@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>MediaBox — Catálogo de Copias</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon" aria-hidden="true">📀</div>
+        <div>
+          <div class="logo-title">MediaBox</div>
+          <div class="logo-sub">Catálogo</div>
+        </div>
+      </a>
+      <button id="cart-toggle" class="btn-cart" aria-label="Abrir cesta">
+        <span aria-hidden="true">🛒</span>
+        <span class="cart-label">Cesta</span>
+        <span id="cart-count" class="badge" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Copias y catálogo</p>
+    <h1 class="hero-title">Tu entretenimiento, listo para llevar</h1>
+    <p class="hero-desc">Series, películas, novelas y shows. Selecciona solo los capítulos que quieras y paga únicamente por lo que te llevas.</p>
+  </section>
+
+  <section class="filters">
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input id="search" type="search" placeholder="Buscar por título..." autocomplete="off">
+    </div>
+    <div class="chips" id="category-chips">
+      <button class="chip active" data-cat="all">Todo</button>
+      <button class="chip" data-cat="series">Series</button>
+      <button class="chip" data-cat="peliculas">Películas</button>
+      <button class="chip" data-cat="novelas">Novelas</button>
+      <button class="chip" data-cat="shows">Shows</button>
+    </div>
+    <div class="selects">
+      <select id="filter-genre"><option value="">Todos los géneros</option></select>
+      <select id="filter-dubbing"><option value="">Todo doblaje</option></select>
+      <button class="chip-tag" data-tag="Novedades">⭐ Novedades</button>
+      <button class="chip-tag" data-tag="Recomendados">👍 Top</button>
+      <button class="chip-tag" data-tag="Completas">✅ Completas</button>
+      <button class="chip-tag" data-tag="Incompletas">⚠️ Incompletas</button>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="catalog-grid" class="grid"></div>
+    <p id="empty-msg" class="empty" hidden>No se encontraron resultados.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3 class="footer-title">MediaBox</h3>
+        <p class="footer-text">Copias de series, películas, novelas y shows. Calidad garantizada, doblaje y subtítulos.</p>
+        <p class="footer-label">Horario</p>
+        <ul class="footer-list">
+          <li>Lun – Vie: 14:30 – 20:00</li>
+          <li>Sab - Dom: 9:00 – 20:00</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Contacto</h3>
+        <ul class="footer-list">
+          <li><a href="https://wa.me/58929621" target="_blank" rel="noreferrer">💬 WhatsApp: +53 5892 9621</a></li>
+          <li><a href="https://t.me/mediabox00" target="_blank" rel="noreferrer">✈️ Telegram: @mediabox00</a></li>
+          <li><a href="mailto:maxthemarine0@gmail.com">✉️ maxthemarine0@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Ubicación</h3>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d465.71187013423224!2d-75.72955556197132!3d20.964761681406223!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2scu!4v1795996592153!5m2!1sen!2scu" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> MediaBox · Hecho con ❤️ en Cuba</p>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" id="modal-content"></div>
+  </div>
+
+  <div id="cart-overlay" class="overlay" hidden></div>
+  <aside id="cart-panel" class="cart-panel" aria-label="Cesta de compras">
+    <div class="cart-header">
+      <h2>🛒 Cesta</h2>
+      <button id="cart-close" class="btn-icon" aria-label="Cerrar cesta">✕</button>
+    </div>
+    <div class="cart-body" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <div class="cart-summary-row">
+          <span>Peso real</span>
+          <span id="cart-total">0 GB</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Peso a cobrar</span>
+          <span id="cart-billable">0 GB</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Precio total</span>
+          <strong id="cart-price">0 CUP</strong>
+        </div>
+      </div>
+      <input id="customer-name" type="text" placeholder="Tu nombre" class="input" autocomplete="name">
+      <button id="checkout-btn" class="btn-whatsapp" disabled>
+        💬 Finalizar Pedido por WhatsApp
+      </button>
+      <button id="cart-clear" class="btn-link">Vaciar cesta</button>
+    </div>
+  </aside>
+
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
