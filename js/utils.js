@@ -1,7 +1,7 @@
 /* Utilidades compartidas entre todas las páginas */
 
 // Precio por GB en CUP (el redondeo se hace hacia abajo al total)
-const CUP_PER_GB = 5;
+const CUP_PER_GB = 10;
 
 function esc(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({
