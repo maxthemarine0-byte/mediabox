@@ -1,4 +1,4 @@
-/* Catálogo + selector de episodios + precios + incompletas */
+/* Catálogo + selector de episodios/partes + precios */
 (async function () {
   let items = [];
   const state = { category: 'all', search: '', genre: '', dubbing: '', tag: '' };
@@ -32,7 +32,6 @@
   });
   genreSel.addEventListener('change', e => { state.genre = e.target.value; render(); });
   dubSel.addEventListener('change', e => { state.dubbing = e.target.value; render(); });
-  
   document.querySelectorAll('.chip-tag').forEach(btn => {
     btn.addEventListener('click', () => {
       const was = btn.classList.contains('active');
@@ -49,7 +48,6 @@
       if (state.search && !i.title.toLowerCase().includes(state.search.toLowerCase())) return false;
       if (state.genre && i.genre !== state.genre) return false;
       if (state.dubbing && i.dubbing !== state.dubbing) return false;
-      
       if (state.tag) {
         if (state.tag === 'Incompletas') {
           if (i.completa !== false) return false;
@@ -69,10 +67,11 @@
     if ((item.tags || []).includes('Novedades')) badges.push('<span class="tag tag-new">Nuevo</span>');
     if ((item.tags || []).includes('Recomendados')) badges.push('<span class="tag tag-top">Top</span>');
     if (item.completa === false) badges.push('<span class="tag tag-incomplete">Incompleta</span>');
-    
-    const isSeries = item.category === 'series' || item.category === 'shows';
-    const totalEps = getTotalEpisodes(item);
-    const showPicker = isSeries && totalEps > 0;
+
+    const isParts = isMultiPartItem(item);
+    const isEpisodes = isEpisodeItem(item);
+    const showPicker = isParts || isEpisodes;
+
     return `
       <article class="card" data-open="${esc(item.id)}">
         <div class="card-cover">
@@ -123,9 +122,10 @@
     });
   }
 
-  function buildEpisodePickerHTML(item) {
+  // ------------------ Pickers HTML ------------------
+
+  function buildEpisodesPickerHTML(item) {
     const seasons = getSeasonsData(item);
-    const epSize = getEpisodeSize(item);
     if (seasons.length === 0) return '';
 
     return `
@@ -147,13 +147,16 @@
               <button type="button" class="season-select-all" data-season="${s.number}">Todo</button>
             </div>
             <div class="episode-list" data-season-list="${s.number}" hidden>
-              ${(s.episodeNumbers || Array.from({ length: s.episodes }, (_, i) => i + 1)).map(epNum => `
-                <label class="episode-item">
-                  <input type="checkbox" data-season="${s.number}" data-episode="${epNum}">
-                  <span>Cap. ${epNum}</span>
-                  <span class="episode-size">${formatGB(epSize)}</span>
-                </label>
-              `).join('')}
+              ${(s.episodeNumbers || Array.from({ length: s.episodes }, (_, i) => i + 1)).map(epNum => {
+                const size = getRealEpisodeSize(item, s.number, epNum);
+                return `
+                  <label class="episode-item">
+                    <input type="checkbox" data-season="${s.number}" data-episode="${epNum}">
+                    <span>Cap. ${epNum}</span>
+                    <span class="episode-size">${formatGB(size)}</span>
+                  </label>
+                `;
+              }).join('')}
             </div>
           </div>
         `).join('')}
@@ -161,18 +164,58 @@
     `;
   }
 
-  function bindEpisodePicker(item, closeModal) {
-    const epSize = getEpisodeSize(item);
+  function buildPartsPickerHTML(item) {
+    const parts = getPartsData(item);
+    if (parts.length === 0) return '';
+
+    return `
+      <div class="parts-picker">
+        <div class="episode-picker-header">
+          <span>Selecciona partes</span>
+          <button type="button" id="ep-select-all" class="season-select-all" style="color:var(--brand);font-weight:600;">
+            Todo / Nada
+          </button>
+        </div>
+        <div class="parts-list">
+          ${parts.map(p => `
+            <label class="part-item">
+              <input type="checkbox" data-season="1" data-episode="${p.index}">
+              <span class="part-name">Part. ${p.index} — ${esc(p.name)}</span>
+              <span class="part-size">${formatGB(p.sizeGB)}</span>
+            </label>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // ------------------ Binders ------------------
+
+  function bindAnyPicker(item, closeModal) {
+    const picker = document.querySelector('.episode-picker, .parts-picker');
+    if (!picker) return;
+
     const epCountEl = document.getElementById('ep-count');
     const epSizeEl = document.getElementById('ep-size');
     const epPriceEl = document.getElementById('ep-price');
     const hint = document.getElementById('ep-hint');
     const addBtn = document.getElementById('modal-add');
 
+    function buildSelection() {
+      const selection = {};
+      picker.querySelectorAll('input[data-season]:checked').forEach(cb => {
+        const s = cb.dataset.season;
+        if (!selection[s]) selection[s] = [];
+        selection[s].push(Number(cb.dataset.episode));
+      });
+      return selection;
+    }
+
     function updateTotal() {
-      const selected = document.querySelectorAll('input[data-season]:checked');
+      const selected = picker.querySelectorAll('input[data-season]:checked');
       const count = selected.length;
-      const size = count * epSize;
+      const selection = buildSelection();
+      const size = getSelectionSize(item, selection);
       const price = priceCUP(size);
       if (epCountEl) epCountEl.textContent = count;
       if (epSizeEl) epSizeEl.textContent = formatGB(size);
@@ -181,91 +224,117 @@
       if (hint) hint.style.display = count === 0 ? 'block' : 'none';
     }
 
-    document.querySelectorAll('.season-toggle').forEach(btn => {
+    // Toggle de temporadas (solo si existen)
+    picker.querySelectorAll('.season-toggle').forEach(btn => {
       btn.addEventListener('click', () => {
-        const list = document.querySelector(`[data-season-list="${btn.dataset.season}"]`);
+        const list = picker.querySelector(`[data-season-list="${btn.dataset.season}"]`);
+        if (!list) return;
         const isHidden = list.hidden;
         list.hidden = !isHidden;
         btn.classList.toggle('open', isHidden);
       });
     });
 
-    document.querySelectorAll('.season-select-all[data-season]').forEach(btn => {
+    // Botones "Todo" por temporada
+    picker.querySelectorAll('.season-select-all[data-season]').forEach(btn => {
       btn.addEventListener('click', e => {
         e.stopPropagation();
         const season = btn.dataset.season;
-        const cbs = document.querySelectorAll(`input[data-season="${season}"]`);
+        const cbs = picker.querySelectorAll(`input[data-season="${season}"]`);
         const allChecked = Array.from(cbs).every(c => c.checked);
         cbs.forEach(c => { c.checked = !allChecked; });
         updateTotal();
       });
     });
 
+    // Botón "Todo / Nada" global
     document.getElementById('ep-select-all')?.addEventListener('click', () => {
-      const cbs = document.querySelectorAll('input[data-season]');
+      const cbs = picker.querySelectorAll('input[data-season]');
       const allChecked = Array.from(cbs).every(c => c.checked);
       cbs.forEach(c => { c.checked = !allChecked; });
       updateTotal();
     });
 
-    document.querySelectorAll('input[data-season]').forEach(cb => {
+    picker.querySelectorAll('input[data-season]').forEach(cb => {
       cb.addEventListener('change', updateTotal);
     });
 
     if (addBtn) {
       addBtn.addEventListener('click', () => {
-        const selection = {};
-        document.querySelectorAll('input[data-season]:checked').forEach(cb => {
-          const s = cb.dataset.season;
-          if (!selection[s]) selection[s] = [];
-          selection[s].push(Number(cb.dataset.episode));
-        });
-        addSeriesToCart(item, selection);
+        const selection = buildSelection();
+        addSelectionToCart(item, selection);
         closeModal();
         render();
       });
     }
+
     updateTotal();
   }
 
-  function addSeriesToCart(item, selection) {
-    const totalEps = getTotalEpisodes(item);
+  // ------------------ Cart interaction ------------------
+
+  function addSelectionToCart(item, selection) {
     let selectedCount = 0;
     Object.values(selection).forEach(arr => { selectedCount += arr.length; });
     if (selectedCount === 0) return;
 
-    if (selectedCount === totalEps) {
+    const totalUnits = isMultiPartItem(item)
+      ? getPartsData(item).length
+      : getTotalEpisodes(item);
+
+    if (selectedCount === totalUnits) {
       Cart.add(item);
     } else {
       Cart.add({
         ...item,
         cartType: 'partial',
         selectedEpisodes: selection,
-        _cartSizeGB: getSelectionSize(item, selection)
+        _cartSizeGB: getSelectionSize(item, selection),
       });
     }
+  }
+
+  // ------------------ Modal ------------------
+
+  function itemDetailLine(item) {
+    if (isMultiPartItem(item)) {
+      const parts = getPartsData(item);
+      if (parts.length === 0) return '';
+      const avg = getAvgPartSize(item);
+      return `🎬 ${parts.length} parte${parts.length !== 1 ? 's' : ''} · ${formatGB(avg)}/part (promedio)`;
+    }
+    if (isEpisodeItem(item)) {
+      const totalEps = getTotalEpisodes(item);
+      const seasons = getSeasonsData(item).length;
+      return `📺 ${seasons} temporada${seasons !== 1 ? 's' : ''} · 🎬 ${totalEps} capítulos · ${formatGB(getEpisodeSize(item))}/cap`;
+    }
+    return '';
   }
 
   function openModal(id) {
     const item = items.find(i => i.id === id);
     if (!item) return;
 
-    const isSeries = item.category === 'series' || item.category === 'shows';
-    const totalEps = getTotalEpisodes(item);
-    const showPicker = isSeries && totalEps > 0;
+    const isParts = isMultiPartItem(item);
+    const isEpisodes = isEpisodeItem(item);
+    const showPicker = isParts || isEpisodes;
     const inCart = Cart.has(item.id);
 
     const modal = document.getElementById('modal');
     const content = document.getElementById('modal-content');
 
+    const pickerHTML = isParts
+      ? buildPartsPickerHTML(item)
+      : (isEpisodes ? buildEpisodesPickerHTML(item) : '');
+
     const footerHTML = `
       <div class="modal-footer">
         ${showPicker ? `
           <div class="episode-total">
-            <span>Seleccionados: <strong id="ep-count">0</strong> caps · <strong id="ep-size">0 GB</strong></span>
+            <span>Seleccionados: <strong id="ep-count">0</strong> ${isParts ? 'partes' : 'caps'} · <strong id="ep-size">0 GB</strong></span>
             <strong id="ep-price" class="price-tag">0 CUP</strong>
           </div>
-          <p class="hint-text" id="ep-hint">Marca al menos un capítulo para añadir.</p>
+          <p class="hint-text" id="ep-hint">Marca al menos ${isParts ? 'una parte' : 'un capítulo'} para añadir.</p>
         ` : ''}
         <div class="modal-actions">
           ${showPicker
@@ -278,6 +347,10 @@
         </div>
       </div>
     `;
+
+    const priceLabel = isParts
+      ? `(todas las partes)`
+      : (showPicker ? '(completa)' : '');
 
     content.innerHTML = `
       <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
@@ -297,14 +370,12 @@
                 ${item.completa === false ? '⚠️ Incompleta' : '✅ Completa'}
               </span>
               <span class="chip-static" style="color:var(--brand);font-weight:700;">
-                ${priceCUP(item.sizeGB)} CUP ${showPicker ? '(completa)' : ''}
+                ${priceCUP(item.sizeGB)} CUP ${priceLabel}
               </span>
             </div>
             ${item.synopsis ? `<p class="modal-synopsis">${esc(item.synopsis)}</p>` : ''}
-            ${showPicker
-              ? `<p class="modal-detail">📺 ${item.seasons} temporadas · 🎬 ${totalEps} capítulos · ${formatGB(getEpisodeSize(item))}/cap</p>`
-              : ''}
-            ${showPicker ? buildEpisodePickerHTML(item) : ''}
+            ${itemDetailLine(item) ? `<p class="modal-detail">${itemDetailLine(item)}</p>` : ''}
+            ${pickerHTML}
           </div>
           ${footerHTML}
         </div>
@@ -318,7 +389,7 @@
     modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 
     if (showPicker) {
-      bindEpisodePicker(item, closeModal);
+      bindAnyPicker(item, closeModal);
     } else {
       document.getElementById('modal-add')?.addEventListener('click', () => {
         Cart.add(item); closeModal(); render();
@@ -326,7 +397,10 @@
     }
   }
 
-  function closeModal() { document.getElementById('modal').hidden = true; document.body.style.overflow = ''; }
+  function closeModal() {
+    document.getElementById('modal').hidden = true;
+    document.body.style.overflow = '';
+  }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
   render();

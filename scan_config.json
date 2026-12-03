@@ -1,0 +1,12 @@
+{
+  "paths": [
+    {
+      "path": "/media/max/Data/Series",
+      "category": "series"
+    },
+    {
+      "path": "/media/max/Data/Peliculas",
+      "category": "peliculas"
+    }
+  ]
+}

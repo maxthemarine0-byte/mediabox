@@ -1,4 +1,4 @@
-/* Cesta de compras — WhatsApp automatizado + persistencia de nombre */
+/* Cesta — pesos reales + precio mínimo 1 GB + WhatsApp */
 const Cart = (() => {
   const KEY = 'mediabox_cart_v1';
   const NAME_KEY = 'mediabox_name';
@@ -32,13 +32,12 @@ const Cart = (() => {
     return items.reduce((s, i) => s + getCartItemSize(i), 0);
   }
   function totalBillableGB() {
-    return Math.floor(totalGB());
+    return getBillableGB(totalGB());
   }
   function totalPriceCUP() {
     return totalBillableGB() * CUP_PER_GB;
   }
 
-  // ---------- Toast ----------
   function showToast(message, type, action) {
     let container = document.getElementById('toast-container');
     if (!container) {
@@ -69,7 +68,6 @@ const Cart = (() => {
     }, ttl);
   }
 
-  // ---------- Render ----------
   function render() {
     const badge = document.getElementById('cart-count');
     if (badge) { badge.textContent = items.length; badge.hidden = items.length === 0; }
@@ -82,7 +80,7 @@ const Cart = (() => {
         list.innerHTML = items.map(i => {
           const size = getCartItemSize(i);
           const isPartial = i.cartType === 'partial' && i.selectedEpisodes;
-          const selectionText = isPartial ? formatSelection(i.selectedEpisodes) : '';
+          const selectionText = isPartial ? formatSelectionForItem(i, i.selectedEpisodes) : '';
           const subtitle = isPartial ? selectionText : esc(i.category);
           return `
             <div class="cart-item">
@@ -102,18 +100,22 @@ const Cart = (() => {
       }
     }
 
+    const realTotal = totalGB();
+    const billable = totalBillableGB();
+    const price = totalPriceCUP();
+
     const totalEl = document.getElementById('cart-total');
     const billableEl = document.getElementById('cart-billable');
     const priceEl = document.getElementById('cart-price');
-    if (totalEl) totalEl.textContent = formatGB(totalGB());
-    if (billableEl) billableEl.textContent = formatGBFloor(totalBillableGB());
-    if (priceEl) priceEl.textContent = totalPriceCUP() + ' CUP';
+
+    if (totalEl) totalEl.textContent = formatGB(realTotal);
+    if (billableEl) billableEl.textContent = formatBillableInfo(realTotal);
+    if (priceEl) priceEl.textContent = price + ' CUP';
 
     const checkoutBtn = document.getElementById('checkout-btn');
     if (checkoutBtn) checkoutBtn.disabled = items.length === 0;
   }
 
-  // ---------- Panel ----------
   function open() {
     document.getElementById('cart-panel').classList.add('open');
     document.getElementById('cart-overlay').hidden = false;
@@ -125,22 +127,21 @@ const Cart = (() => {
     document.body.style.overflow = '';
   }
 
-  // ---------- Checkout WhatsApp (automático) ----------
   function buildMessage(name) {
     const lines = items.map((i, idx) => {
       const size = getCartItemSize(i);
       const isPartial = i.cartType === 'partial' && i.selectedEpisodes;
-      const detail = isPartial ? ` [${formatSelection(i.selectedEpisodes)}]` : '';
+      const detail = isPartial ? ` [${formatSelectionForItem(i, i.selectedEpisodes)}]` : '';
       return `${idx + 1}. ${i.title}${detail} — ${formatGB(size)}`;
     });
-    const total = totalGB();
+    const realTotal = totalGB();
     const billable = totalBillableGB();
     const price = totalPriceCUP();
     return (
       `Hola, soy ${name}. Quiero hacer este pedido:\n\n` +
       lines.join('\n') +
-      `\n\n📦 Peso real: ${formatGB(total)}` +
-      `\n💾 Peso a cobrar: ${formatGBFloor(billable)}` +
+      `\n\n📦 Peso real: ${formatGB(realTotal)}` +
+      `\n💾 Peso a cobrar: ${billable} GB` +
       `\n💰 Total: ${price} CUP`
     );
   }
@@ -164,20 +165,16 @@ const Cart = (() => {
       return;
     }
 
-    // Persistir nombre para próximas compras
     try { localStorage.setItem(NAME_KEY, name); } catch {}
 
-    const phone = '58929621'; // ⚠️ CAMBIA ESTO por tu número real (sin +)
+    const phone = '5355555555'; // ⚠️ Cambia esto
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(buildMessage(name))}`;
 
     showToast('Abriendo WhatsApp…', 'info');
 
     if (isMobileDevice()) {
-      // En móvil: navegación directa = 100% fiable, sin bloqueadores de popup.
-      // WhatsApp intercepta el link y abre la app; al cerrarla vuelves aquí.
       window.location.href = url;
     } else {
-      // En desktop: nueva pestaña con fallback si el popup es bloqueado.
       const win = window.open(url, '_blank', 'noopener');
       if (!win || win.closed || typeof win.closed === 'undefined') {
         showToast('Tu navegador bloqueó la pestaña. Pulsa para abrir WhatsApp:', 'error', {
@@ -191,7 +188,6 @@ const Cart = (() => {
     load();
     render();
 
-    // Restaurar nombre guardado
     const nameInput = document.getElementById('customer-name');
     if (nameInput) {
       try {
@@ -207,7 +203,6 @@ const Cart = (() => {
     document.getElementById('cart-clear')?.addEventListener('click', () => {
       if (confirm('¿Vaciar la cesta?')) clear();
     });
-    // Cerrar con Escape
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && document.getElementById('cart-panel')?.classList.contains('open')) {
         close();
