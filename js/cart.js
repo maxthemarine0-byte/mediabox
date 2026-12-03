@@ -167,7 +167,7 @@ const Cart = (() => {
 
     try { localStorage.setItem(NAME_KEY, name); } catch {}
 
-    const phone = '5355555555'; // ⚠️ Cambia esto
+    const phone = '58929621'; // ⚠️ Cambia esto
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(buildMessage(name))}`;
 
     showToast('Abriendo WhatsApp…', 'info');
