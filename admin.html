@@ -36,13 +36,13 @@
         </div>
 
         <div class="form-row">
-          <label>Título</label>
+          <label for="f-title">Título</label>
           <input id="f-title" required>
         </div>
 
         <div class="form-row two">
           <div>
-            <label>Categoría</label>
+            <label for="f-category">Categoría</label>
             <select id="f-category">
               <option value="series">Serie</option>
               <option value="peliculas">Película</option>
@@ -51,14 +51,14 @@
             </select>
           </div>
           <div>
-            <label>Género</label>
+            <label for="f-genre">Género</label>
             <input id="f-genre">
           </div>
         </div>
 
         <div class="form-row two">
           <div>
-            <label>Doblaje</label>
+            <label for="f-dubbing">Doblaje</label>
             <select id="f-dubbing">
               <option>Latino</option>
               <option>Castellano</option>
@@ -66,29 +66,29 @@
             </select>
           </div>
           <div>
-            <label>Peso (GB)</label>
+            <label for="f-size">Peso (GB)</label>
             <input id="f-size" type="number" step="0.01" min="0">
           </div>
         </div>
 
         <div class="form-row two">
           <div>
-            <label>Estado</label>
+            <label for="f-status">Estado</label>
             <select id="f-status">
               <option>En emisión</option>
               <option>Finalizada</option>
             </select>
           </div>
           <div id="series-fields">
-            <label>Temporadas</label>
+            <label for="f-seasons">Temporadas</label>
             <input id="f-seasons" type="number" min="0" style="margin-bottom:8px;">
-            <label>Capítulos (total)</label>
+            <label for="f-episodes">Capítulos (total)</label>
             <input id="f-episodes" type="number" min="0">
           </div>
         </div>
 
         <div class="form-row">
-          <label>Portada</label>
+          <label for="f-cover">Portada</label>
           <div class="image-upload">
             <img id="cover-preview" class="image-preview" src="" alt="Preview" onerror="this.style.opacity='0.3'">
             <div class="image-upload-controls">
@@ -101,7 +101,7 @@
         </div>
 
         <div class="form-row">
-          <label>Sinopsis</label>
+          <label for="f-synopsis">Sinopsis</label>
           <textarea id="f-synopsis" rows="3"></textarea>
         </div>
 
@@ -120,7 +120,7 @@
         <div class="form-row two">
           <div class="checkbox">
             <input type="checkbox" id="f-stock" checked>
-            <label for="f-stock" style="margin:0;">Disponible (stock)</label>
+            <label for="f-stock" style="margin:0;">Disponible en stock</label>
           </div>
           <div class="checkbox">
             <input type="checkbox" id="f-completa" checked>

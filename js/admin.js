@@ -1,5 +1,5 @@
-/* Panel de administración — Flask (local) y GitHub Pages (estático) */
-const ADMIN_PASSWORD = 'b0n14t0'; // ⚠️ CAMBIA ESTA CONTRASEÑA
+/* Panel de administración */
+const ADMIN_PASSWORD = 'admin123'; // ⚠️ CAMBIA ESTA CONTRASEÑA
 const KEY = 'mediabox_catalog_v1';
 
 let items = [];
@@ -23,13 +23,13 @@ function updateModeBadge() {
   const hint = document.getElementById('upload-hint');
   if (!badge) return;
   if (serverMode) {
-    badge.textContent = '🔌 Modo servidor: guardado directo y subida de imágenes';
+    badge.textContent = '🔌 Modo servidor: guardado directo';
     badge.className = 'mode-badge server';
     if (hint) hint.textContent = 'Formatos: JPG, PNG, WEBP, GIF. Máx 4 MB. Se guardan en images/.';
   } else {
     badge.textContent = '📥 Modo estático: descarga catalog.json y súbelo a GitHub';
     badge.className = 'mode-badge static';
-    if (hint) hint.textContent = 'Formatos: JPG, PNG, WEBP, GIF. En modo estático se guardan como base64 dentro de catalog.json.';
+    if (hint) hint.textContent = 'Formatos: JPG, PNG, WEBP, GIF. En modo estático se guardan como base64.';
   }
 }
 
@@ -39,7 +39,7 @@ async function loadCatalog() {
     try { items = JSON.parse(local); return; } catch {}
   }
   try {
-    const res = await fetch('catalog.json');
+    const res = await fetch('catalog.json?t=' + Date.now()); // Forzar recarga
     const data = await res.json();
     items = data.items || [];
   } catch { items = []; }
@@ -133,7 +133,7 @@ function updateCoverPreview() {
 async function handleImageUpload(file) {
   if (!file) return;
   if (file.size > 4 * 1024 * 1024) {
-    alert('La imagen supera 4 MB. Redúcela antes de subirla.');
+    alert('La imagen supera 4 MB.');
     return;
   }
   if (serverMode) {
@@ -145,16 +145,14 @@ async function handleImageUpload(file) {
       if (data.ok) {
         document.getElementById('f-cover').value = data.url;
         updateCoverPreview();
-        setSaveStatus('📷 Imagen subida a images/' + data.url.split('/').pop(), 'ok');
+        setSaveStatus('📷 Imagen subida.', 'ok');
         return;
-      } else { alert(data.error || 'Error subiendo imagen'); return; }
-    } catch (e) { alert('Error de red al subir imagen'); return; }
+      } else { alert(data.error || 'Error'); return; }
+    } catch (e) { alert('Error de red'); return; }
   }
 
   if (file.size > 512 * 1024) {
-    if (!confirm(`La imagen pesa ${(file.size / 1024).toFixed(0)} KB. En modo estático se embebe como base64. ¿Continuar?`)) {
-      return;
-    }
+    if (!confirm(`La imagen pesa ${(file.size / 1024).toFixed(0)} KB. ¿Continuar?`)) return;
   }
   const reader = new FileReader();
   reader.onload = (e) => {
@@ -243,7 +241,7 @@ function downloadJSON() {
   a.download = 'catalog.json';
   a.click();
   URL.revokeObjectURL(url);
-  setSaveStatus('📥 Archivo descargado. Reemplaza catalog.json en tu repo de GitHub.', 'local');
+  setSaveStatus('📥 Descargado. Reemplaza catalog.json en tu repo.', 'local');
 }
 
 function showAdmin() {
@@ -284,7 +282,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('admin-cancel').addEventListener('click', resetForm);
   document.getElementById('admin-download').addEventListener('click', downloadJSON);
   document.getElementById('admin-reset').addEventListener('click', () => {
-    if (confirm('¿Restaurar catálogo original? Se perderán tus cambios locales.')) {
+    if (confirm('¿Restaurar catálogo original?')) {
       localStorage.removeItem(KEY);
       location.reload();
     }

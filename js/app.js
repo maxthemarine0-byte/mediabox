@@ -1,10 +1,11 @@
-/* Catálogo + selector de episodios/partes + precios */
+/* Catálogo, Navegación por Categorías, Modales de Contacto/Solicitud y Carrito */
 (async function () {
   let items = [];
-  const state = { category: 'all', search: '', genre: '', dubbing: '', tag: '' };
+  const state = { category: 'series', search: '', genre: '', dubbing: '', tag: '' };
 
+  // Cargar catálogo
   try {
-    const res = await fetch('catalog.json');
+    const res = await fetch('catalog.json?t=' + Date.now());
     const data = await res.json();
     items = data.items || [];
   } catch (e) {
@@ -12,6 +13,38 @@
     items = [];
   }
 
+  // Configuración visual de las categorías
+  const categoryConfig = {
+    series: { title: 'Series', desc: 'Explora nuestra colección de series. Selecciona los capítulos que quieras.' },
+    peliculas: { title: 'Películas', desc: 'Encuentra tus películas favoritas. Llévate la saga completa o solo las partes que necesites.' },
+    novelas: { title: 'Novelas', desc: 'Las mejores telenovelas y doramas para maratonear.' },
+    shows: { title: 'Shows y Conciertos', desc: 'Conciertos, especiales y shows en vivo.' }
+  };
+
+  function updateHero() {
+    const config = categoryConfig[state.category] || categoryConfig.series;
+    document.getElementById('hero-title').textContent = config.title;
+    document.getElementById('hero-desc').textContent = config.desc;
+  }
+
+  // Manejo de Tabs
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.category = btn.dataset.cat;
+      updateHero();
+      render();
+    });
+  });
+
+  // Logo recarga (vuelve a series)
+  document.getElementById('logo-home').addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelector('.tab-btn[data-cat="series"]').click();
+  });
+
+  // Poblar selects de filtros
   const genres = [...new Set(items.map(i => i.genre).filter(Boolean))].sort();
   const dubbings = [...new Set(items.map(i => i.dubbing).filter(Boolean))].sort();
   const genreSel = document.getElementById('filter-genre');
@@ -23,13 +56,8 @@
     const o = document.createElement('option'); o.value = o.textContent = d; dubSel.appendChild(o);
   });
 
+  // Eventos de filtros
   document.getElementById('search').addEventListener('input', e => { state.search = e.target.value; render(); });
-  document.querySelectorAll('#category-chips .chip').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('#category-chips .chip').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active'); state.category = btn.dataset.cat; render();
-    });
-  });
   genreSel.addEventListener('change', e => { state.genre = e.target.value; render(); });
   dubSel.addEventListener('change', e => { state.dubbing = e.target.value; render(); });
   document.querySelectorAll('.chip-tag').forEach(btn => {
@@ -42,17 +70,16 @@
     });
   });
 
+  // Lógica de filtrado
   function filterItems() {
     return items.filter(i => {
-      if (state.category !== 'all' && i.category !== state.category) return false;
+      if (i.category !== state.category) return false;
       if (state.search && !i.title.toLowerCase().includes(state.search.toLowerCase())) return false;
       if (state.genre && i.genre !== state.genre) return false;
       if (state.dubbing && i.dubbing !== state.dubbing) return false;
       if (state.tag) {
         if (state.tag === 'Incompletas') {
           if (i.completa !== false) return false;
-        } else if (state.tag === 'Completas') {
-          if (i.completa === false) return false;
         } else if (!(i.tags || []).includes(state.tag)) {
           return false;
         }
@@ -72,17 +99,22 @@
     const isEpisodes = isEpisodeItem(item);
     const showPicker = isParts || isEpisodes;
 
+    // Lógica del nuevo indicador (Bajo pedido)
+    const bajoPedidoBadge = item.stock === false 
+      ? '<span class="stock-bajo-pedido">📥 Bajo pedido</span>' 
+      : '';
+
     return `
       <article class="card" data-open="${esc(item.id)}">
         <div class="card-cover">
           <img src="${esc(item.cover)}" alt="${esc(item.title)}" loading="lazy"
                onerror="this.src='${COVER_FALLBACK}'">
           <div class="card-tags">${badges.join('')}</div>
-          <span class="stock ${item.stock ? 'in' : 'out'}">${item.stock ? 'Disponible' : 'Agotado'}</span>
+          ${bajoPedidoBadge}
           <button class="btn-add ${inCart ? 'in-cart' : ''}"
                   data-add="${esc(item.id)}" data-picker="${showPicker ? '1' : '0'}"
                   aria-label="Añadir ${esc(item.title)}"
-                  ${inCart || !item.stock ? 'disabled' : ''}>
+                  ${inCart ? 'disabled' : ''}>
             ${inCart ? '✓' : '+'}
           </button>
         </div>
@@ -100,7 +132,9 @@
     const emptyMsg = document.getElementById('empty-msg');
     const filtered = filterItems();
     if (filtered.length === 0) {
-      grid.innerHTML = ''; emptyMsg.hidden = false; return;
+      grid.innerHTML = '';
+      emptyMsg.hidden = false;
+      return;
     }
     emptyMsg.hidden = true;
     grid.innerHTML = filtered.map(cardHTML).join('');
@@ -122,8 +156,55 @@
     });
   }
 
-  // ------------------ Pickers HTML ------------------
+  // ----------------------------------------------------------------------
+  // LÓGICA DE MODALES (CONTACTO Y SOLICITUD)
+  // ----------------------------------------------------------------------
+  const contactModal = document.getElementById('contact-modal');
+  const requestModal = document.getElementById('request-modal');
 
+  document.getElementById('btn-contact').addEventListener('click', () => contactModal.hidden = false);
+  document.getElementById('footer-contact').addEventListener('click', (e) => { e.preventDefault(); contactModal.hidden = false; });
+  
+  document.getElementById('btn-request').addEventListener('click', () => requestModal.hidden = false);
+  document.getElementById('footer-request').addEventListener('click', (e) => { e.preventDefault(); requestModal.hidden = false; });
+
+  document.querySelectorAll('[data-close]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.dataset.close === 'contact') contactModal.hidden = true;
+      if (btn.dataset.close === 'request') requestModal.hidden = true;
+    });
+  });
+
+  // Cerrar modales al hacer clic fuera
+  [contactModal, requestModal].forEach(modal => {
+    modal.addEventListener('click', e => {
+      if (e.target === modal) modal.hidden = true;
+    });
+  });
+
+  // Formulario de Solicitud
+  document.getElementById('request-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('req-name').value.trim();
+    const title = document.getElementById('req-title').value.trim();
+    const type = document.getElementById('req-type').value;
+    const notes = document.getElementById('req-notes').value.trim();
+
+    const phone = '5355555555'; // ⚠️ CAMBIA ESTO POR TU NÚMERO
+    const msg = `Hola, soy ${name}. Quisiera solicitar el siguiente contenido:\n\n` +
+                `📌 Título: ${title}\n` +
+                `📂 Tipo: ${type}\n` +
+                (notes ? `📝 Notas: ${notes}\n` : '') +
+                `\n(Esta solicitud es gratuita por la promoción vigente).`;
+                
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank');
+    requestModal.hidden = true;
+    document.getElementById('request-form').reset();
+  });
+
+  // ----------------------------------------------------------------------
+  // LÓGICA DEL MODAL DE DETALLE (PLAYER / PICKER)
+  // ----------------------------------------------------------------------
   function buildEpisodesPickerHTML(item) {
     const seasons = getSeasonsData(item);
     if (seasons.length === 0) return '';
@@ -189,8 +270,6 @@
     `;
   }
 
-  // ------------------ Binders ------------------
-
   function bindAnyPicker(item, closeModal) {
     const picker = document.querySelector('.episode-picker, .parts-picker');
     if (!picker) return;
@@ -224,7 +303,6 @@
       if (hint) hint.style.display = count === 0 ? 'block' : 'none';
     }
 
-    // Toggle de temporadas (solo si existen)
     picker.querySelectorAll('.season-toggle').forEach(btn => {
       btn.addEventListener('click', () => {
         const list = picker.querySelector(`[data-season-list="${btn.dataset.season}"]`);
@@ -235,7 +313,6 @@
       });
     });
 
-    // Botones "Todo" por temporada
     picker.querySelectorAll('.season-select-all[data-season]').forEach(btn => {
       btn.addEventListener('click', e => {
         e.stopPropagation();
@@ -247,7 +324,6 @@
       });
     });
 
-    // Botón "Todo / Nada" global
     document.getElementById('ep-select-all')?.addEventListener('click', () => {
       const cbs = picker.querySelectorAll('input[data-season]');
       const allChecked = Array.from(cbs).every(c => c.checked);
@@ -267,20 +343,15 @@
         render();
       });
     }
-
     updateTotal();
   }
-
-  // ------------------ Cart interaction ------------------
 
   function addSelectionToCart(item, selection) {
     let selectedCount = 0;
     Object.values(selection).forEach(arr => { selectedCount += arr.length; });
     if (selectedCount === 0) return;
 
-    const totalUnits = isMultiPartItem(item)
-      ? getPartsData(item).length
-      : getTotalEpisodes(item);
+    const totalUnits = isMultiPartItem(item) ? getPartsData(item).length : getTotalEpisodes(item);
 
     if (selectedCount === totalUnits) {
       Cart.add(item);
@@ -293,8 +364,6 @@
       });
     }
   }
-
-  // ------------------ Modal ------------------
 
   function itemDetailLine(item) {
     if (isMultiPartItem(item)) {
@@ -323,9 +392,7 @@
     const modal = document.getElementById('modal');
     const content = document.getElementById('modal-content');
 
-    const pickerHTML = isParts
-      ? buildPartsPickerHTML(item)
-      : (isEpisodes ? buildEpisodesPickerHTML(item) : '');
+    const pickerHTML = isParts ? buildPartsPickerHTML(item) : (isEpisodes ? buildEpisodesPickerHTML(item) : '');
 
     const footerHTML = `
       <div class="modal-footer">
@@ -339,24 +406,21 @@
         <div class="modal-actions">
           ${showPicker
             ? `<button class="btn-primary" id="modal-add" disabled>+ Añadir selección</button>`
-            : `<button class="btn-primary" id="modal-add" ${inCart || !item.stock ? 'disabled' : ''}>
+            : `<button class="btn-primary" id="modal-add" ${inCart ? 'disabled' : ''}>
                  ${inCart ? '✓ En la cesta' : '+ Añadir a la cesta'}
                </button>`
           }
-          <span class="stock-text ${item.stock ? 'in' : 'out'}">● ${item.stock ? 'Disponible' : 'Agotado'}</span>
+          ${item.stock === false ? '<span class="stock-text out" style="font-size:11px; color:#f59e0b;">📥 Bajo pedido</span>' : ''}
         </div>
       </div>
     `;
 
-    const priceLabel = isParts
-      ? `(todas las partes)`
-      : (showPicker ? '(completa)' : '');
+    const priceLabel = isParts ? `(todas las partes)` : (showPicker ? '(completa)' : '');
 
     content.innerHTML = `
       <button class="modal-close" id="modal-close" aria-label="Cerrar">✕</button>
       <div class="modal-grid">
-        <img class="modal-cover" src="${esc(item.cover)}" alt="${esc(item.title)}"
-             onerror="this.src='${COVER_FALLBACK}'">
+        <img class="modal-cover" src="${esc(item.cover)}" alt="${esc(item.title)}" onerror="this.src='${COVER_FALLBACK}'">
         <div class="modal-info">
           <div class="modal-info-scroll">
             <p class="modal-cat">${esc(item.category)}</p>
@@ -401,7 +465,15 @@
     document.getElementById('modal').hidden = true;
     document.body.style.overflow = '';
   }
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeModal();
+      contactModal.hidden = true;
+      requestModal.hidden = true;
+    }
+  });
 
+  // Inicializar
+  updateHero();
   render();
 })();

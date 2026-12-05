@@ -3779,6 +3779,387 @@
       "episodes": 49
     },
     {
+      "id": "auto-a9ae2c5c81ed",
+      "title": "Dragon Occidental",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 6.88,
+      "status": "Finalizada",
+      "synopsis": "Jake Long es un adolescente neoyorquino que lleva una doble vida: es un estudiante normal y, en secreto, el Dragón Americano, el protector de las criaturas mágicas que viven ocultas en la ciudad.",
+      "cover": "images/auto-a9ae2c5c81ed.jpeg",
+      "tags": [
+        "Recomendados",
+        "Novedades"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "1x01 Entrenamiento a la antigua",
+          "filename": "1x01.Entrenamiento.a.la.antigua.mp4",
+          "sizeGB": 0.1946,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "1x02 El Cambiaformas",
+          "filename": "1x02.El.Cambiaformas.mp4",
+          "sizeGB": 0.1692,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "1x03 Aliento de dragon",
+          "filename": "1x03.Aliento.de.dragon.mp4",
+          "sizeGB": 0.228,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "1x04 La aventura de ubicar a un troll & Perro Fu da un paseo",
+          "filename": "1x04_La_aventura_de_ubicar_a_un_troll_&_Perro_Fu_da_un_paseo.mp4",
+          "sizeGB": 0.1858,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "1x05 La leyenda del diente de dragon",
+          "filename": "1x05.La.leyenda.del.diente.de.dragon.mp4",
+          "sizeGB": 0.2152,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "1x06 Trabajo de guardaespaldas",
+          "filename": "1x06.Trabajo de guardaespaldas.mp4",
+          "sizeGB": 0.2108,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "1x07 El talentoso Sr Long",
+          "filename": "1x07.El talentoso Sr. Long.mp4",
+          "sizeGB": 0.1801,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "name": "1x08 Acto 4, Escena 15",
+          "filename": "1x08.Acto 4, Escena 15.mp4",
+          "sizeGB": 0.178,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "name": "1x09 La tesis del profesor Rotwood",
+          "filename": "1x09.La tesis del profesor Rotwood.mp4",
+          "sizeGB": 0.1733,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "1x10 El huevo El robo",
+          "filename": "1x10.El huevo.El robo.mp4",
+          "sizeGB": 0.2131,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "1x11 Cumbre Dragon",
+          "filename": "1x11.Cumbre Dragon.mp4",
+          "sizeGB": 0.2247,
+          "season": 1,
+          "episode": 11
+        },
+        {
+          "name": "1x12 El fin de semana de los Long Invictus",
+          "filename": "1x12.El fin de semana de los Long Invictus.mp4",
+          "sizeGB": 0.2021,
+          "season": 1,
+          "episode": 12
+        },
+        {
+          "name": "1x13 Fu y cuenta El vuelo del unicornio Invictus",
+          "filename": "1x13.Fu y cuenta.El vuelo del unicornio Invictus.mp4",
+          "sizeGB": 0.2387,
+          "season": 1,
+          "episode": 13
+        },
+        {
+          "name": "1x14 El ojo del observador Invictus",
+          "filename": "1x14.El ojo del observador Invictus.mp4",
+          "sizeGB": 0.1864,
+          "season": 1,
+          "episode": 14
+        },
+        {
+          "name": "1x15 El viaje de esqui Invictus",
+          "filename": "1x15.El viaje de esqui Invictus.mp4",
+          "sizeGB": 0.2848,
+          "season": 1,
+          "episode": 15
+        },
+        {
+          "name": "1x16 Jake recoge el pastel Invictus",
+          "filename": "1x16.Jake recoge el pastel Invictus.mp4",
+          "sizeGB": 0.2034,
+          "season": 1,
+          "episode": 16
+        },
+        {
+          "name": "1x17 Cuadrilatero alrededor del dragon",
+          "filename": "1x17.Cuadrilatero alrededor del dragon.mp4",
+          "sizeGB": 0.2131,
+          "season": 1,
+          "episode": 17
+        },
+        {
+          "name": "1x18 La fiesta de noche de brujas",
+          "filename": "1x18.La fiesta de noche de brujas.mp4",
+          "sizeGB": 0.2389,
+          "season": 1,
+          "episode": 18
+        },
+        {
+          "name": "1x19 Cuidando la tienda",
+          "filename": "1x19.Cuidando la tienda.mp4",
+          "sizeGB": 0.1853,
+          "season": 1,
+          "episode": 19
+        },
+        {
+          "name": "1x20 Cazado",
+          "filename": "1x20.Cazado.mp4",
+          "sizeGB": 0.2088,
+          "season": 1,
+          "episode": 20
+        },
+        {
+          "name": "1x21 Noches de Hong Kong",
+          "filename": "1x21.Noches de Hong Kong.mp4",
+          "sizeGB": 0.2277,
+          "season": 1,
+          "episode": 21
+        },
+        {
+          "name": "2x03 Ponlo en",
+          "filename": "2x03.Ponlo en.mp4",
+          "sizeGB": 0.0884,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "2x04 La academia",
+          "filename": "2x04.La academia.mp4",
+          "sizeGB": 0.0805,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "name": "2x05 Negocio familiar",
+          "filename": "2x05.Negocio familiar.mp4",
+          "sizeGB": 0.0863,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "name": "2x06 Se viene algo escamoso",
+          "filename": "2x06.Se viene algo escamoso.mp4",
+          "sizeGB": 0.081,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "2x07 Navidad peluda",
+          "filename": "2x07.Navidad peluda.mp4",
+          "sizeGB": 0.095,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "name": "2x08 A escondidas",
+          "filename": "2x08.A escondidas.mp4",
+          "sizeGB": 0.0852,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "2x09 La pesadilla de dobles",
+          "filename": "2x09.La pesadilla de dobles.mp4",
+          "sizeGB": 0.0956,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "2x10 Sueñoscape",
+          "filename": "2x10.Sueñoscape.mp4",
+          "sizeGB": 0.0893,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "2x11 El oro del tonto",
+          "filename": "2x11.El oro del tonto.mp4",
+          "sizeGB": 0.0873,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "2x12 El crucero del amor",
+          "filename": "2x12.El crucero del amor.mp4",
+          "sizeGB": 0.0999,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "2x13 Alimentando a frenesi",
+          "filename": "2x13.Alimentando a frenesi.mp4",
+          "sizeGB": 0.0866,
+          "season": 2,
+          "episode": 11
+        },
+        {
+          "name": "2x14 Una mente confundida",
+          "filename": "2x14.Una mente confundida.mp4",
+          "sizeGB": 0.0836,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "2x15 Los expedientes de Rotwood",
+          "filename": "2x15.Los expedientes de Rotwood.mp4",
+          "sizeGB": 0.077,
+          "season": 2,
+          "episode": 13
+        },
+        {
+          "name": "2x16 Haley se revela",
+          "filename": "2x16.Haley se revela.mp4",
+          "sizeGB": 0.0935,
+          "season": 2,
+          "episode": 14
+        },
+        {
+          "name": "2x17 Un cambio inesperado",
+          "filename": "2x17.Un cambio inesperado.mp4",
+          "sizeGB": 0.0858,
+          "season": 2,
+          "episode": 15
+        },
+        {
+          "name": "2x18 La fiesta de bienvenida",
+          "filename": "2x18.La fiesta de bienvenida.mp4",
+          "sizeGB": 0.0928,
+          "season": 2,
+          "episode": 16
+        },
+        {
+          "name": "2x19 Una historia de fantasmas",
+          "filename": "2x19.Una historia de fantasmas.mp4",
+          "sizeGB": 0.0905,
+          "season": 2,
+          "episode": 17
+        },
+        {
+          "name": "2x20 Joven de corazon",
+          "filename": "2x20.Joven de corazon.mp4",
+          "sizeGB": 0.0864,
+          "season": 2,
+          "episode": 18
+        },
+        {
+          "name": "2x21 Martes supernatural",
+          "filename": "2x21.Martes supernatural.mp4",
+          "sizeGB": 0.0861,
+          "season": 2,
+          "episode": 19
+        },
+        {
+          "name": "2x22 La sirena dice",
+          "filename": "2x22.La sirena dice.mp4",
+          "sizeGB": 0.0788,
+          "season": 2,
+          "episode": 20
+        },
+        {
+          "name": "2x23 La rana desgreada",
+          "filename": "2x23.La rana desgreada.mp4",
+          "sizeGB": 0.0955,
+          "season": 2,
+          "episode": 21
+        },
+        {
+          "name": "2x24 El año de Jake",
+          "filename": "2x24.El año de Jake.mp4",
+          "sizeGB": 0.0984,
+          "season": 2,
+          "episode": 22
+        },
+        {
+          "name": "2x25 Fu no es nadie",
+          "filename": "2x25.Fu no es nadie.mp4",
+          "sizeGB": 0.0547,
+          "season": 2,
+          "episode": 23
+        },
+        {
+          "name": "2x26 A jugar",
+          "filename": "2x26.A jugar.mp4",
+          "sizeGB": 0.0973,
+          "season": 2,
+          "episode": 24
+        },
+        {
+          "name": "2x27 Muerde al padre muerde al hijo",
+          "filename": "2x27.Muerde al padre muerde al hijo.mp4",
+          "sizeGB": 0.0817,
+          "season": 2,
+          "episode": 25
+        },
+        {
+          "name": "2x28 Enemigo magico",
+          "filename": "2x28.Enemigo magico.mp4",
+          "sizeGB": 0.083,
+          "season": 2,
+          "episode": 26
+        },
+        {
+          "name": "2x29 Celos de furia",
+          "filename": "2x29.Celos de furia.mp4",
+          "sizeGB": 0.0797,
+          "season": 2,
+          "episode": 27
+        },
+        {
+          "name": "2x30 Siendo humano",
+          "filename": "2x30.Siendo humano.mp4",
+          "sizeGB": 0.0823,
+          "season": 2,
+          "episode": 28
+        },
+        {
+          "name": "2x31 Los Long van a Hong Kong",
+          "filename": "2x31.Los Long van a Hong Kong.mp4",
+          "sizeGB": 0.0943,
+          "season": 2,
+          "episode": 29
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 21
+        },
+        {
+          "number": 2,
+          "episodes": 29
+        }
+      ],
+      "seasons": 2,
+      "episodes": 50
+    },
+    {
       "id": "auto-a67afc872334",
       "title": "Generador Rex",
       "category": "series",
@@ -4329,7 +4710,7 @@
       "category": "series",
       "genre": "Animados",
       "dubbing": "Latino",
-      "sizeGB": 8.85,
+      "sizeGB": 7.13,
       "status": "Finalizada",
       "synopsis": "Cuando Mark Grayson hereda superpoderes con 17 años, se convierte en uno de los superhéroes más grandes de la Tierra, junto con su padre. Todos sus sueños anhelados desde que era niño se hacen realidad... hasta que sucede algo que lo cambia todo.",
       "cover": "images/auto-463787ad134e.webp",
@@ -4340,169 +4721,169 @@
       "completa": false,
       "files": [
         {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.7006,
+          "name": "1x01",
+          "filename": "1x01.mp4",
+          "sizeGB": 0.2749,
           "season": 1,
           "episode": 1
         },
         {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.496,
+          "name": "1x02",
+          "filename": "1x02.mp4",
+          "sizeGB": 0.2836,
           "season": 1,
           "episode": 2
         },
         {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.3864,
+          "name": "1x03",
+          "filename": "1x03.mp4",
+          "sizeGB": 0.2429,
           "season": 1,
           "episode": 3
         },
         {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.3267,
+          "name": "1x04",
+          "filename": "1x04.mp4",
+          "sizeGB": 0.195,
           "season": 1,
           "episode": 4
         },
         {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.422,
+          "name": "1x05",
+          "filename": "1x05.mp4",
+          "sizeGB": 0.2429,
           "season": 1,
           "episode": 5
         },
         {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.4418,
+          "name": "1x06",
+          "filename": "1x06.mp4",
+          "sizeGB": 0.1588,
           "season": 1,
           "episode": 6
         },
         {
-          "name": "07",
-          "filename": "07.mp4",
-          "sizeGB": 0.4548,
+          "name": "1x07",
+          "filename": "1x07.mp4",
+          "sizeGB": 0.2692,
           "season": 1,
           "episode": 7
         },
         {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.4386,
+          "name": "1x08",
+          "filename": "1x08.mp4",
+          "sizeGB": 0.2771,
           "season": 1,
           "episode": 8
         },
         {
-          "name": "01",
-          "filename": "01.mp4",
+          "name": "2x01",
+          "filename": "2x01.mp4",
           "sizeGB": 0.4484,
           "season": 2,
           "episode": 1
         },
         {
-          "name": "02",
-          "filename": "02.mp4",
+          "name": "2x02",
+          "filename": "2x02.mp4",
           "sizeGB": 0.3983,
           "season": 2,
           "episode": 2
         },
         {
-          "name": "03",
-          "filename": "03.mp4",
+          "name": "2x03",
+          "filename": "2x03.mp4",
           "sizeGB": 0.3418,
           "season": 2,
           "episode": 3
         },
         {
-          "name": "04",
-          "filename": "04.mp4",
+          "name": "2x04",
+          "filename": "2x04.mp4",
           "sizeGB": 0.3748,
           "season": 2,
           "episode": 4
         },
         {
-          "name": "05",
-          "filename": "05.mp4",
+          "name": "2x05",
+          "filename": "2x05.mp4",
           "sizeGB": 0.3485,
           "season": 2,
           "episode": 5
         },
         {
-          "name": "06",
-          "filename": "06.mp4",
+          "name": "2x06",
+          "filename": "2x06.mp4",
           "sizeGB": 0.4034,
           "season": 2,
           "episode": 6
         },
         {
-          "name": "07",
-          "filename": "07.mp4",
+          "name": "2x07",
+          "filename": "2x07.mp4",
           "sizeGB": 0.354,
           "season": 2,
           "episode": 7
         },
         {
-          "name": "08",
-          "filename": "08.mp4",
+          "name": "2x08",
+          "filename": "2x08.mp4",
           "sizeGB": 0.3589,
           "season": 2,
           "episode": 8
         },
         {
-          "name": "01",
-          "filename": "01.mp4",
+          "name": "3x01",
+          "filename": "3x01.mp4",
           "sizeGB": 0.2754,
           "season": 3,
           "episode": 1
         },
         {
-          "name": "02",
-          "filename": "02.mp4",
+          "name": "3x02",
+          "filename": "3x02.mp4",
           "sizeGB": 0.2465,
           "season": 3,
           "episode": 2
         },
         {
-          "name": "03",
-          "filename": "03.mp4",
+          "name": "3x03",
+          "filename": "3x03.mp4",
           "sizeGB": 0.2551,
           "season": 3,
           "episode": 3
         },
         {
-          "name": "04",
-          "filename": "04.mp4",
+          "name": "3x04",
+          "filename": "3x04.mp4",
           "sizeGB": 0.2829,
           "season": 3,
           "episode": 4
         },
         {
-          "name": "05",
-          "filename": "05.mp4",
+          "name": "3x05",
+          "filename": "3x05.mp4",
           "sizeGB": 0.2432,
           "season": 3,
           "episode": 5
         },
         {
-          "name": "06",
-          "filename": "06.mp4",
+          "name": "3x06",
+          "filename": "3x06.mp4",
           "sizeGB": 0.2741,
           "season": 3,
           "episode": 6
         },
         {
-          "name": "07",
-          "filename": "07.mp4",
+          "name": "3x07",
+          "filename": "3x07.mp4",
           "sizeGB": 0.2912,
           "season": 3,
           "episode": 7
         },
         {
-          "name": "08",
-          "filename": "08.mp4",
+          "name": "3x08",
+          "filename": "3x08.mp4",
           "sizeGB": 0.2869,
           "season": 3,
           "episode": 8
@@ -8368,6 +8749,536 @@
       "episodes": 10
     },
     {
+      "id": "auto-eb083fe015b1",
+      "title": "Monster",
+      "category": "series",
+      "genre": "Anime",
+      "dubbing": "Castellano",
+      "sizeGB": 5.37,
+      "status": "Finalizada",
+      "synopsis": "El doctor Kenzo Tenma es un prometedor neurocirujano japonés que ejerce en el Eisler Memorial Hospital de Dusseldorf. Lo tiene todo en la vida; un trabajo que le apasiona y en el que demuestra una habilidad increíble, y una novia rica y guapa. Sin embargo, un día decide ignorar una orden de su superior y salva a un niño desconocido en lugar de la vida del alcalde de la ciudad. Como consecuencia de esto pierde su privilegiado trabajo y a su novia. Poco después, los médicos que lo destituyeron aparecen muertos y él se convierte en principal sospechoso. Tenma está dispuesto a llegar hasta el fondo de éstas y otras muertes e investigar la verdad sobre el monstruo que hay detrás de todo el asunto.",
+      "cover": "images/auto-eb083fe015b1.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "files": [
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.0776,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.075,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.0801,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.0688,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.0808,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.0738,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.0684,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.0777,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.084,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.0664,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.0691,
+          "season": 1,
+          "episode": 11
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.07,
+          "season": 1,
+          "episode": 12
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.0688,
+          "season": 1,
+          "episode": 13
+        },
+        {
+          "name": "14",
+          "filename": "14.mp4",
+          "sizeGB": 0.0719,
+          "season": 1,
+          "episode": 14
+        },
+        {
+          "name": "15",
+          "filename": "15.mp4",
+          "sizeGB": 0.0711,
+          "season": 1,
+          "episode": 15
+        },
+        {
+          "name": "16",
+          "filename": "16.mp4",
+          "sizeGB": 0.0647,
+          "season": 1,
+          "episode": 16
+        },
+        {
+          "name": "17",
+          "filename": "17.mp4",
+          "sizeGB": 0.0738,
+          "season": 1,
+          "episode": 17
+        },
+        {
+          "name": "18",
+          "filename": "18.mp4",
+          "sizeGB": 0.071,
+          "season": 1,
+          "episode": 18
+        },
+        {
+          "name": "19",
+          "filename": "19.mp4",
+          "sizeGB": 0.0816,
+          "season": 1,
+          "episode": 19
+        },
+        {
+          "name": "20",
+          "filename": "20.mp4",
+          "sizeGB": 0.0838,
+          "season": 1,
+          "episode": 20
+        },
+        {
+          "name": "21",
+          "filename": "21.mp4",
+          "sizeGB": 0.0941,
+          "season": 1,
+          "episode": 21
+        },
+        {
+          "name": "22",
+          "filename": "22.mp4",
+          "sizeGB": 0.0692,
+          "season": 1,
+          "episode": 22
+        },
+        {
+          "name": "23",
+          "filename": "23.mp4",
+          "sizeGB": 0.0868,
+          "season": 1,
+          "episode": 23
+        },
+        {
+          "name": "24",
+          "filename": "24.mp4",
+          "sizeGB": 0.077,
+          "season": 1,
+          "episode": 24
+        },
+        {
+          "name": "25",
+          "filename": "25.mp4",
+          "sizeGB": 0.0765,
+          "season": 1,
+          "episode": 25
+        },
+        {
+          "name": "26",
+          "filename": "26.mp4",
+          "sizeGB": 0.076,
+          "season": 1,
+          "episode": 26
+        },
+        {
+          "name": "27",
+          "filename": "27.mp4",
+          "sizeGB": 0.0666,
+          "season": 1,
+          "episode": 27
+        },
+        {
+          "name": "29",
+          "filename": "29.mp4",
+          "sizeGB": 0.0697,
+          "season": 1,
+          "episode": 28
+        },
+        {
+          "name": "30",
+          "filename": "30.mp4",
+          "sizeGB": 0.0789,
+          "season": 1,
+          "episode": 29
+        },
+        {
+          "name": "31",
+          "filename": "31.mp4",
+          "sizeGB": 0.0585,
+          "season": 1,
+          "episode": 30
+        },
+        {
+          "name": "32",
+          "filename": "32.mp4",
+          "sizeGB": 0.0843,
+          "season": 1,
+          "episode": 31
+        },
+        {
+          "name": "33",
+          "filename": "33.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 32
+        },
+        {
+          "name": "34",
+          "filename": "34.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 33
+        },
+        {
+          "name": "35",
+          "filename": "35.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 34
+        },
+        {
+          "name": "36",
+          "filename": "36.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 35
+        },
+        {
+          "name": "37",
+          "filename": "37.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 36
+        },
+        {
+          "name": "38",
+          "filename": "38.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 37
+        },
+        {
+          "name": "39",
+          "filename": "39.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 38
+        },
+        {
+          "name": "40",
+          "filename": "40.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 39
+        },
+        {
+          "name": "41",
+          "filename": "41.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 40
+        },
+        {
+          "name": "42",
+          "filename": "42.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 41
+        },
+        {
+          "name": "43",
+          "filename": "43.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 42
+        },
+        {
+          "name": "44",
+          "filename": "44.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 43
+        },
+        {
+          "name": "45",
+          "filename": "45.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 44
+        },
+        {
+          "name": "46",
+          "filename": "46.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 45
+        },
+        {
+          "name": "47",
+          "filename": "47.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 46
+        },
+        {
+          "name": "48",
+          "filename": "48.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 47
+        },
+        {
+          "name": "49",
+          "filename": "49.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 48
+        },
+        {
+          "name": "50",
+          "filename": "50.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 49
+        },
+        {
+          "name": "51",
+          "filename": "51.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 50
+        },
+        {
+          "name": "52",
+          "filename": "52.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 51
+        },
+        {
+          "name": "53",
+          "filename": "53.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 52
+        },
+        {
+          "name": "54",
+          "filename": "54.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 53
+        },
+        {
+          "name": "55",
+          "filename": "55.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 54
+        },
+        {
+          "name": "56",
+          "filename": "56.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 55
+        },
+        {
+          "name": "57",
+          "filename": "57.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 56
+        },
+        {
+          "name": "58",
+          "filename": "58.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 57
+        },
+        {
+          "name": "59",
+          "filename": "59.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 58
+        },
+        {
+          "name": "60",
+          "filename": "60.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 59
+        },
+        {
+          "name": "61",
+          "filename": "61.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 60
+        },
+        {
+          "name": "62",
+          "filename": "62.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 61
+        },
+        {
+          "name": "63",
+          "filename": "63.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 62
+        },
+        {
+          "name": "64",
+          "filename": "64.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 63
+        },
+        {
+          "name": "65",
+          "filename": "65.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 64
+        },
+        {
+          "name": "66",
+          "filename": "66.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 65
+        },
+        {
+          "name": "67",
+          "filename": "67.mp4",
+          "sizeGB": 0.1213,
+          "season": 1,
+          "episode": 66
+        },
+        {
+          "name": "68",
+          "filename": "68.mp4",
+          "sizeGB": 0.0734,
+          "season": 1,
+          "episode": 67
+        },
+        {
+          "name": "69",
+          "filename": "69.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 68
+        },
+        {
+          "name": "70",
+          "filename": "70.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 69
+        },
+        {
+          "name": "72",
+          "filename": "72.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 70
+        },
+        {
+          "name": "73",
+          "filename": "73.mp4",
+          "sizeGB": 0.0733,
+          "season": 1,
+          "episode": 71
+        },
+        {
+          "name": "74",
+          "filename": "74.mp4",
+          "sizeGB": 0.0732,
+          "season": 1,
+          "episode": 72
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 72
+        }
+      ],
+      "seasons": 1,
+      "episodes": 72
+    },
+    {
       "id": "auto-a9f7a716c8cc",
       "title": "Nanatsu no Taizai",
       "category": "series",
@@ -9443,6 +10354,880 @@
       "episodes": 48
     },
     {
+      "id": "auto-51a894cde74f",
+      "title": "Drake y Josh",
+      "category": "series",
+      "genre": "Comedia",
+      "dubbing": "Latino",
+      "sizeGB": 22.72,
+      "status": "Finalizada",
+      "synopsis": "Sitcom que narra la historia de dos hermanastros adolescentes de personalidades muy diferentes. Sin haber cruzado antes una palabra en el instituto, Drake y Josh se convierten en hermanastros de la noche a la mañana. Viven con la madre de Drake y el padre de Josh y Megan, la hermana de Drake, a quien le gusta hacer bromas pesadas a los chicos. Todos forman una familia, con sus diferencias y sus distintas formas de ser.",
+      "cover": "images/auto-51a894cde74f.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.4496,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.3496,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.3297,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.2744,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.6398,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.3279,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.6013,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.5545,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.4869,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.2602,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.2734,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.2626,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.2738,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.2927,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.5595,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.3101,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.5702,
+          "season": 2,
+          "episode": 11
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.3855,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "14",
+          "filename": "14.mp4",
+          "sizeGB": 0.5143,
+          "season": 2,
+          "episode": 13
+        },
+        {
+          "name": "15",
+          "filename": "15.mp4",
+          "sizeGB": 0.1606,
+          "season": 2,
+          "episode": 14
+        },
+        {
+          "name": "'Drake & Josh' 3x5 La aventura RetroTVE com",
+          "filename": "'Drake & Josh' 3x5 La aventura.RetroTVE.com.mp4",
+          "sizeGB": 0.2863,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "name": "'Drake & Josh' 3x6 De cacería RetroTVE com",
+          "filename": "'Drake & Josh' 3x6 De cacería.RetroTVE.com.mp4",
+          "sizeGB": 0.2279,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "name": "'Drake & Josh' 3x10 El poder de las chicas SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x10_El_poder_de_las_chicas_SeriesRetro_com.mp4",
+          "sizeGB": 0.2517,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "name": "'Drake & Josh' 3x11 Suerte ovejuna SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x11_Suerte_ovejuna_SeriesRetro_com.mp4",
+          "sizeGB": 0.2497,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "name": "'Drake & Josh' 3x13 El nuevo profesor de Megan SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x13_El_nuevo_profesor_de_Megan_SeriesRetro_com.mp4",
+          "sizeGB": 0.2645,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "name": "'Drake & Josh' 3x15 El ladrón de cine SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x15_El_ladrón_de_cine_SeriesRetro_com.mp4",
+          "sizeGB": 0.2889,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "name": "'Drake & Josh' 3x16 El demonizador SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x16_El_demonizador_SeriesRetro_com.mp4",
+          "sizeGB": 0.252,
+          "season": 3,
+          "episode": 7
+        },
+        {
+          "name": "'Drake & Josh' 3x17 La doctora Phyllis SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x17_La_doctora_Phyllis_SeriesRetro_com.mp4",
+          "sizeGB": 0.3027,
+          "season": 3,
+          "episode": 8
+        },
+        {
+          "name": "'Drake & Josh' 3x1 El Drake & Josh RetroTVE com",
+          "filename": "'Drake_&_Josh'_3x1_El_Drake_&_Josh_RetroTVE_com.mp4",
+          "sizeGB": 0.3429,
+          "season": 3,
+          "episode": 9
+        },
+        {
+          "name": "'Drake & Josh' 3x2 La poderosa pimienta RetroTVE com",
+          "filename": "'Drake_&_Josh'_3x2_La_poderosa_pimienta_RetroTVE_com.mp4",
+          "sizeGB": 0.2394,
+          "season": 3,
+          "episode": 10
+        },
+        {
+          "name": "'Drake & Josh' 3x3 ¿Estamos casados RetroTVE com",
+          "filename": "'Drake_&_Josh'_3x3_¿Estamos_casados_RetroTVE_com.mp4",
+          "sizeGB": 0.2991,
+          "season": 3,
+          "episode": 11
+        },
+        {
+          "name": "'Drake & Josh' 3x4 El regreso de Mindy SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x4_El_regreso_de_Mindy_SeriesRetro_com.mp4",
+          "sizeGB": 0.2282,
+          "season": 3,
+          "episode": 12
+        },
+        {
+          "name": "'Drake & Josh' 3x7 La cirugía de Helen RetroTVE com",
+          "filename": "'Drake_&_Josh'_3x7_La_cirugía_de_Helen_RetroTVE_com.mp4",
+          "sizeGB": 0.3131,
+          "season": 3,
+          "episode": 13
+        },
+        {
+          "name": "'Drake & Josh' 3x8 Llamando al doctor Drake SeriesRetro com",
+          "filename": "'Drake_&_Josh'_3x8_Llamando_al_doctor_Drake_SeriesRetro_com.mp4",
+          "sizeGB": 0.2991,
+          "season": 3,
+          "episode": 14
+        },
+        {
+          "name": "'Drake & Josh' 3x9 El dedo de espuma RetroTVE com",
+          "filename": "'Drake_&_Josh'_3x9_El_dedo_de_espuma_RetroTVE_com.mp4",
+          "sizeGB": 0.2993,
+          "season": 3,
+          "episode": 15
+        },
+        {
+          "name": "RetroTVE com",
+          "filename": "12 RetroTVE.com.mp4",
+          "sizeGB": 0.1201,
+          "season": 3,
+          "episode": 16
+        },
+        {
+          "name": "el otro 16 es 15r",
+          "filename": "el otro 16 es 15r.mp4",
+          "sizeGB": 0.4717,
+          "season": 3,
+          "episode": 17
+        },
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.5494,
+          "season": 4,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.4829,
+          "season": 4,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.4364,
+          "season": 4,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.1534,
+          "season": 4,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.4948,
+          "season": 4,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.5211,
+          "season": 4,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.498,
+          "season": 4,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.4836,
+          "season": 4,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.5226,
+          "season": 4,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.4432,
+          "season": 4,
+          "episode": 10
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.4936,
+          "season": 4,
+          "episode": 11
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.5654,
+          "season": 4,
+          "episode": 12
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.169,
+          "season": 4,
+          "episode": 13
+        },
+        {
+          "name": "14",
+          "filename": "14.mp4",
+          "sizeGB": 0.439,
+          "season": 4,
+          "episode": 14
+        },
+        {
+          "name": "15",
+          "filename": "15.mp4",
+          "sizeGB": 0.5713,
+          "season": 4,
+          "episode": 15
+        },
+        {
+          "name": "16",
+          "filename": "16.mp4",
+          "sizeGB": 1.7189,
+          "season": 4,
+          "episode": 16
+        },
+        {
+          "name": "17",
+          "filename": "17.mp4",
+          "sizeGB": 0.5808,
+          "season": 4,
+          "episode": 17
+        },
+        {
+          "name": "18",
+          "filename": "18.mp4",
+          "sizeGB": 0.2179,
+          "season": 4,
+          "episode": 18
+        },
+        {
+          "name": "19",
+          "filename": "19.mp4",
+          "sizeGB": 0.1977,
+          "season": 4,
+          "episode": 19
+        },
+        {
+          "name": "20",
+          "filename": "20.mp4",
+          "sizeGB": 0.571,
+          "season": 4,
+          "episode": 20
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 6
+        },
+        {
+          "number": 2,
+          "episodes": 14
+        },
+        {
+          "number": 3,
+          "episodes": 17
+        },
+        {
+          "number": 4,
+          "episodes": 20
+        }
+      ],
+      "seasons": 4,
+      "episodes": 57
+    },
+    {
+      "id": "auto-8ee0d1943ac6",
+      "title": "Victorious",
+      "category": "series",
+      "genre": "Comedia",
+      "dubbing": "Latino",
+      "sizeGB": 16.18,
+      "status": "Finalizada",
+      "synopsis": "El caos empieza a reinar en la vida de Tori Vega, cuando con 16 años es admitida en un nuevo instituto. Pero no en uno cualquiera, sino Hollywood Arts, una escuela de artes escénicas donde locos con talento estudian para convertirse en verdaderos artistas. Hasta ahora, Tori no creía tener mucho talento, y se contentaba con vivir a la sombra de su hermana mayor, Trina. Ahora, todo está a punto de cambiar... Sin embargo, Hollywood Arts sigue siendo un instituto, y Tori sigue siendo la chica nueva: tendrá que encontrar nuevos amigos, hacer los deberes, y simplemente tratar de encajar. ¿Conseguirá Tori cazar un papel protagonista en su nueva vida?",
+      "cover": "images/auto-8ee0d1943ac6.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.2829,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "010",
+          "filename": "010.mp4",
+          "sizeGB": 0.2817,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.2871,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.2868,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.2716,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.2693,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.2747,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.2788,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.2813,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.2293,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.2763,
+          "season": 1,
+          "episode": 11
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.2783,
+          "season": 1,
+          "episode": 12
+        },
+        {
+          "name": "14",
+          "filename": "13-14.mp4",
+          "sizeGB": 0.5525,
+          "season": 1,
+          "episode": 13
+        },
+        {
+          "name": "15",
+          "filename": "15.mp4",
+          "sizeGB": 0.2677,
+          "season": 1,
+          "episode": 14
+        },
+        {
+          "name": "16",
+          "filename": "16.mp4",
+          "sizeGB": 0.2838,
+          "season": 1,
+          "episode": 15
+        },
+        {
+          "name": "17",
+          "filename": "17.mp4",
+          "sizeGB": 0.2704,
+          "season": 1,
+          "episode": 16
+        },
+        {
+          "name": "18",
+          "filename": "18.mp4",
+          "sizeGB": 0.2855,
+          "season": 1,
+          "episode": 17
+        },
+        {
+          "name": "19",
+          "filename": "19.mp4",
+          "sizeGB": 0.2814,
+          "season": 1,
+          "episode": 18
+        },
+        {
+          "name": "20",
+          "filename": "20.mp4",
+          "sizeGB": 0.2801,
+          "season": 1,
+          "episode": 19
+        },
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.2692,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.2695,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.2781,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.282,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.2843,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "name": "07",
+          "filename": "06-07.mp4",
+          "sizeGB": 0.5395,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.2672,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.2625,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.2602,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.259,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.2753,
+          "season": 2,
+          "episode": 11
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.2066,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.2925,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.2381,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.2731,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.2633,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.2777,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.2634,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.2866,
+          "season": 3,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.294,
+          "season": 3,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.2817,
+          "season": 3,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.2666,
+          "season": 3,
+          "episode": 10
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.5239,
+          "season": 3,
+          "episode": 11
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.2723,
+          "season": 3,
+          "episode": 12
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.2606,
+          "season": 3,
+          "episode": 13
+        },
+        {
+          "name": "01",
+          "filename": "01.mp4",
+          "sizeGB": 0.2533,
+          "season": 4,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mp4",
+          "sizeGB": 0.2576,
+          "season": 4,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mp4",
+          "sizeGB": 0.2883,
+          "season": 4,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mp4",
+          "sizeGB": 0.2661,
+          "season": 4,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mp4",
+          "sizeGB": 0.2478,
+          "season": 4,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mp4",
+          "sizeGB": 0.264,
+          "season": 4,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mp4",
+          "sizeGB": 0.2917,
+          "season": 4,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mp4",
+          "sizeGB": 0.2566,
+          "season": 4,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mp4",
+          "sizeGB": 0.259,
+          "season": 4,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mp4",
+          "sizeGB": 0.2716,
+          "season": 4,
+          "episode": 10
+        },
+        {
+          "name": "11",
+          "filename": "11.mp4",
+          "sizeGB": 0.2597,
+          "season": 4,
+          "episode": 11
+        },
+        {
+          "name": "12",
+          "filename": "12.mp4",
+          "sizeGB": 0.2487,
+          "season": 4,
+          "episode": 12
+        },
+        {
+          "name": "13",
+          "filename": "13.mp4",
+          "sizeGB": 0.25,
+          "season": 4,
+          "episode": 13
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 19
+        },
+        {
+          "number": 2,
+          "episodes": 12
+        },
+        {
+          "number": 3,
+          "episodes": 13
+        },
+        {
+          "number": 4,
+          "episodes": 13
+        }
+      ],
+      "seasons": 4,
+      "episodes": 57
+    },
+    {
       "id": "auto-6021d2160330",
       "title": "La Emperatriz Divorciada",
       "category": "series",
@@ -9682,7 +11467,7 @@
       "category": "series",
       "genre": "Dorama",
       "dubbing": "Latino",
-      "sizeGB": 10.03,
+      "sizeGB": 7.86,
       "status": "Finalizada",
       "synopsis": "Yeon Shi-eun es un estudiante ejemplar, que ocupa los primeros puestos en su escuela. Parece un chico débil, pero, utiliza su inteligencia, sus herramientas y su psicología, para luchar contra la violencia presente en su colegio.",
       "cover": "images/auto-6d58d4af0153.webp",
@@ -9690,63 +11475,49 @@
         "Novedades"
       ],
       "stock": true,
-      "completa": false,
+      "completa": true,
       "files": [
         {
           "name": "Un héroe débil S01E01",
           "filename": "Un héroe débil_S01E01.mp4",
-          "sizeGB": 0.2029,
+          "sizeGB": 0.0668,
           "season": 1,
           "episode": 1
         },
         {
           "name": "Un héroe débil S01E02",
           "filename": "Un héroe débil_S01E02.mp4",
-          "sizeGB": 0.6213,
+          "sizeGB": 0.2115,
           "season": 1,
           "episode": 2
         },
         {
           "name": "Un héroe débil S01E03",
           "filename": "Un héroe débil_S01E03.mp4",
-          "sizeGB": 0.299,
+          "sizeGB": 0.103,
           "season": 1,
           "episode": 3
         },
         {
           "name": "Un héroe débil S01E04",
           "filename": "Un héroe débil_S01E04.mp4",
-          "sizeGB": 0.657,
+          "sizeGB": 0.226,
           "season": 1,
           "episode": 4
         },
         {
-          "name": "Un héroe débil S01E05",
-          "filename": "Un héroe débil_S01E05.mp4",
-          "sizeGB": 0.0942,
+          "name": "Un héroe débil S01E06",
+          "filename": "Un héroe débil_S01E06.mp4",
+          "sizeGB": 0.1762,
           "season": 1,
           "episode": 5
         },
         {
-          "name": "Un héroe débil S01E06",
-          "filename": "Un héroe débil_S01E06.mp4",
-          "sizeGB": 0.523,
-          "season": 1,
-          "episode": 6
-        },
-        {
-          "name": "Un héroe débil S01E07",
-          "filename": "Un héroe débil_S01E07.mp4",
-          "sizeGB": 0.102,
-          "season": 1,
-          "episode": 7
-        },
-        {
           "name": "Un héroe débil S01E08",
           "filename": "Un héroe débil_S01E08.mp4",
-          "sizeGB": 0.6292,
+          "sizeGB": 0.171,
           "season": 1,
-          "episode": 8
+          "episode": 6
         },
         {
           "name": "Lat",
@@ -9808,7 +11579,7 @@
       "seasonsData": [
         {
           "number": 1,
-          "episodes": 8
+          "episodes": 6
         },
         {
           "number": 2,
@@ -9816,89 +11587,399 @@
         }
       ],
       "seasons": 2,
-      "episodes": 16
+      "episodes": 14
     },
     {
-      "id": "auto-7038df33e858",
-      "title": "A Gentleman in Moscow",
+      "id": "auto-20c5da01b906",
+      "title": "Better Call Saul",
       "category": "series",
       "genre": "Drama",
-      "dubbing": "Subtitulado",
-      "sizeGB": 8.6,
+      "dubbing": "Latino",
+      "sizeGB": 18.9,
       "status": "Finalizada",
-      "synopsis": "Tras la Revolución Rusa, el conde Alexander Rostov es condenado a arresto domiciliario de por vida en el lujoso Hotel Metropol. A pesar de su confinamiento, pasa las décadas descubriendo el valor de la amistad, la familia y el amor entre las paredes del hotel, mientras observa los cambios del régimen soviético.",
-      "cover": "images/auto-7038df33e858.jpeg",
+      "synopsis": "Precuela de la serie \"Breaking Bad\", centrada en el personaje del abogado Saul Goodman (Bob Odenkirk), seis años antes de conocer a Walter White. La serie cuenta cómo un picapleitos de poca monta llamado Jimmy McGill, con problemas para llegar a fin de mes, se convierte en el abogado criminalista Saul Goodman.",
+      "cover": "images/auto-20c5da01b906.jpg",
       "tags": [
-        "Novedades"
+        "Recomendados"
       ],
       "stock": true,
       "completa": true,
       "files": [
         {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 1.2003,
+          "name": "Better Call Saul S01E01",
+          "filename": "Better.Call.Saul.S01E01.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.4643,
           "season": 1,
           "episode": 1
         },
         {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 1.2665,
+          "name": "Better Call Saul S01E02",
+          "filename": "Better.Call.Saul.S01E02.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.4742,
           "season": 1,
           "episode": 2
         },
         {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 1.1747,
+          "name": "Better Call Saul S01E03",
+          "filename": "Better.Call.Saul.S01E03.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3949,
           "season": 1,
           "episode": 3
         },
         {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 1.2658,
+          "name": "Better Call Saul S01E04",
+          "filename": "Better.Call.Saul.S01E04.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.4054,
           "season": 1,
           "episode": 4
         },
         {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.4037,
+          "name": "Better Call Saul S01E05",
+          "filename": "Better.Call.Saul.S01E05.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3595,
           "season": 1,
           "episode": 5
         },
         {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 1.0555,
+          "name": "Better Call Saul S01E06",
+          "filename": "Better.Call.Saul.S01E06.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3248,
           "season": 1,
           "episode": 6
         },
         {
-          "name": "07",
-          "filename": "07.mp4",
-          "sizeGB": 1.054,
+          "name": "Better Call Saul S01E07",
+          "filename": "Better.Call.Saul.S01E07.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.36,
           "season": 1,
           "episode": 7
         },
         {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 1.1825,
+          "name": "Better Call Saul S01E08",
+          "filename": "Better.Call.Saul.S01E08.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3997,
           "season": 1,
           "episode": 8
+        },
+        {
+          "name": "Better Call Saul S01E09",
+          "filename": "Better.Call.Saul.S01E09.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3682,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "Better Call Saul S01E10",
+          "filename": "Better.Call.Saul.S01E10.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.4232,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "01",
+          "filename": "01.mkv",
+          "sizeGB": 0.4264,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mkv",
+          "sizeGB": 0.3106,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mkv",
+          "sizeGB": 0.3423,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mkv",
+          "sizeGB": 0.3386,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mkv",
+          "sizeGB": 0.3302,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mkv",
+          "sizeGB": 0.356,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mkv",
+          "sizeGB": 0.3295,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mkv",
+          "sizeGB": 0.3795,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mkv",
+          "sizeGB": 0.3836,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mkv",
+          "sizeGB": 0.3426,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "01",
+          "filename": "01.mkv",
+          "sizeGB": 0.3784,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mkv",
+          "sizeGB": 0.3814,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mkv",
+          "sizeGB": 0.3428,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mkv",
+          "sizeGB": 0.3459,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mkv",
+          "sizeGB": 0.3581,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mkv",
+          "sizeGB": 0.3583,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mkv",
+          "sizeGB": 0.3671,
+          "season": 3,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mkv",
+          "sizeGB": 0.4326,
+          "season": 3,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mkv",
+          "sizeGB": 0.4295,
+          "season": 3,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mkv",
+          "sizeGB": 0.4252,
+          "season": 3,
+          "episode": 10
+        },
+        {
+          "name": "Better Call Saul S04E01",
+          "filename": "Better.Call.Saul.S04E01.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3407,
+          "season": 4,
+          "episode": 1
+        },
+        {
+          "name": "Better Call Saul S04E02",
+          "filename": "Better.Call.Saul.S04E02.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.2915,
+          "season": 4,
+          "episode": 2
+        },
+        {
+          "name": "Better Call Saul S04E03",
+          "filename": "Better.Call.Saul.S04E03.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3827,
+          "season": 4,
+          "episode": 3
+        },
+        {
+          "name": "Better Call Saul S04E04",
+          "filename": "Better.Call.Saul.S04E04.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3722,
+          "season": 4,
+          "episode": 4
+        },
+        {
+          "name": "Better Call Saul S04E05",
+          "filename": "Better.Call.Saul.S04E05.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.388,
+          "season": 4,
+          "episode": 5
+        },
+        {
+          "name": "Better Call Saul S04E06",
+          "filename": "Better.Call.Saul.S04E06.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3293,
+          "season": 4,
+          "episode": 6
+        },
+        {
+          "name": "Better Call Saul S04E07",
+          "filename": "Better.Call.Saul.S04E07.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3496,
+          "season": 4,
+          "episode": 7
+        },
+        {
+          "name": "Better Call Saul S04E08",
+          "filename": "Better.Call.Saul.S04E08.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3859,
+          "season": 4,
+          "episode": 8
+        },
+        {
+          "name": "Better Call Saul S04E09",
+          "filename": "Better.Call.Saul.S04E09.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.3484,
+          "season": 4,
+          "episode": 9
+        },
+        {
+          "name": "Better Call Saul S04E10",
+          "filename": "Better.Call.Saul.S04E10.720p.WEBRip.Dual.Latino.mkv",
+          "sizeGB": 0.5098,
+          "season": 4,
+          "episode": 10
+        },
+        {
+          "name": "01",
+          "filename": "01.mkv",
+          "sizeGB": 0.4327,
+          "season": 5,
+          "episode": 1
+        },
+        {
+          "name": "02",
+          "filename": "02.mkv",
+          "sizeGB": 0.3902,
+          "season": 5,
+          "episode": 2
+        },
+        {
+          "name": "03",
+          "filename": "03.mkv",
+          "sizeGB": 0.3251,
+          "season": 5,
+          "episode": 3
+        },
+        {
+          "name": "04",
+          "filename": "04.mkv",
+          "sizeGB": 0.2982,
+          "season": 5,
+          "episode": 4
+        },
+        {
+          "name": "05",
+          "filename": "05.mkv",
+          "sizeGB": 0.3802,
+          "season": 5,
+          "episode": 5
+        },
+        {
+          "name": "06",
+          "filename": "06.mkv",
+          "sizeGB": 0.3716,
+          "season": 5,
+          "episode": 6
+        },
+        {
+          "name": "07",
+          "filename": "07.mkv",
+          "sizeGB": 0.2788,
+          "season": 5,
+          "episode": 7
+        },
+        {
+          "name": "08",
+          "filename": "08.mkv",
+          "sizeGB": 0.4803,
+          "season": 5,
+          "episode": 8
+        },
+        {
+          "name": "09",
+          "filename": "09.mkv",
+          "sizeGB": 0.4038,
+          "season": 5,
+          "episode": 9
+        },
+        {
+          "name": "10",
+          "filename": "10.mkv",
+          "sizeGB": 0.5066,
+          "season": 5,
+          "episode": 10
         }
       ],
       "seasonsData": [
         {
           "number": 1,
-          "episodes": 8
+          "episodes": 10
+        },
+        {
+          "number": 2,
+          "episodes": 10
+        },
+        {
+          "number": 3,
+          "episodes": 10
+        },
+        {
+          "number": 4,
+          "episodes": 10
+        },
+        {
+          "number": 5,
+          "episodes": 10
         }
       ],
-      "seasons": 1,
-      "episodes": 8
+      "seasons": 5,
+      "episodes": 50
     },
     {
       "id": "auto-45216a880368",
@@ -11903,482 +13984,461 @@
       "episodes": 24
     },
     {
-      "id": "auto-a9ae2c5c81ed",
-      "title": "Dragon Occidental",
+      "id": "auto-19f86f3c9fa9",
+      "title": "Tokyo Revengers",
       "category": "series",
-      "genre": "Animados",
+      "genre": "",
       "dubbing": "Latino",
-      "sizeGB": 6.88,
+      "sizeGB": 10.76,
       "status": "Finalizada",
-      "synopsis": "Jake Long es un adolescente neoyorquino que lleva una doble vida: es un estudiante normal y, en secreto, el Dragón Americano, el protector de las criaturas mágicas que viven ocultas en la ciudad.",
-      "cover": "images/auto-a9ae2c5c81ed.jpeg",
-      "tags": [
-        "Recomendados",
-        "Novedades"
-      ],
+      "synopsis": "",
+      "cover": "images/auto-19f86f3c9fa9.jpeg",
+      "tags": [],
       "stock": true,
-      "completa": false,
+      "completa": true,
       "files": [
         {
-          "name": "1x01 Entrenamiento a la antigua",
-          "filename": "1x01.Entrenamiento.a.la.antigua.mp4",
-          "sizeGB": 0.1946,
+          "name": "Tokyo Revengers 01",
+          "filename": "[DSAM] Tokyo Revengers - 01 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1573,
           "season": 1,
           "episode": 1
         },
         {
-          "name": "1x02 El Cambiaformas",
-          "filename": "1x02.El.Cambiaformas.mp4",
-          "sizeGB": 0.1692,
+          "name": "Tokyo Revengers 02",
+          "filename": "[DSAM] Tokyo Revengers - 02 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 2
         },
         {
-          "name": "1x03 Aliento de dragon",
-          "filename": "1x03.Aliento.de.dragon.mp4",
-          "sizeGB": 0.228,
+          "name": "Tokyo Revengers 03",
+          "filename": "[DSAM] Tokyo Revengers - 03 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1574,
           "season": 1,
           "episode": 3
         },
         {
-          "name": "1x04 La aventura de ubicar a un troll & Perro Fu da un paseo",
-          "filename": "1x04_La_aventura_de_ubicar_a_un_troll_&_Perro_Fu_da_un_paseo.mp4",
-          "sizeGB": 0.1858,
+          "name": "Tokyo Revengers 04",
+          "filename": "[DSAM] Tokyo Revengers - 04 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 4
         },
         {
-          "name": "1x05 La leyenda del diente de dragon",
-          "filename": "1x05.La.leyenda.del.diente.de.dragon.mp4",
-          "sizeGB": 0.2152,
+          "name": "Tokyo Revengers 05",
+          "filename": "[DSAM] Tokyo Revengers - 05 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 5
         },
         {
-          "name": "1x06 Trabajo de guardaespaldas",
-          "filename": "1x06.Trabajo de guardaespaldas.mp4",
-          "sizeGB": 0.2108,
+          "name": "Tokyo Revengers 06",
+          "filename": "[DSAM] Tokyo Revengers - 06 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 6
         },
         {
-          "name": "1x07 El talentoso Sr Long",
-          "filename": "1x07.El talentoso Sr. Long.mp4",
-          "sizeGB": 0.1801,
+          "name": "Tokyo Revengers 07",
+          "filename": "[DSAM] Tokyo Revengers - 07 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 7
         },
         {
-          "name": "1x08 Acto 4, Escena 15",
-          "filename": "1x08.Acto 4, Escena 15.mp4",
-          "sizeGB": 0.178,
+          "name": "Tokyo Revengers 08",
+          "filename": "[DSAM] Tokyo Revengers - 08 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 8
         },
         {
-          "name": "1x09 La tesis del profesor Rotwood",
-          "filename": "1x09.La tesis del profesor Rotwood.mp4",
-          "sizeGB": 0.1733,
+          "name": "Tokyo Revengers 09",
+          "filename": "[DSAM] Tokyo Revengers - 09 [BD 720p][SUB].mp4",
+          "sizeGB": 0.157,
           "season": 1,
           "episode": 9
         },
         {
-          "name": "1x10 El huevo El robo",
-          "filename": "1x10.El huevo.El robo.mp4",
-          "sizeGB": 0.2131,
+          "name": "Tokyo Revengers 10",
+          "filename": "[DSAM] Tokyo Revengers - 10 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1569,
           "season": 1,
           "episode": 10
         },
         {
-          "name": "1x11 Cumbre Dragon",
-          "filename": "1x11.Cumbre Dragon.mp4",
-          "sizeGB": 0.2247,
+          "name": "Tokyo Revengers 11",
+          "filename": "[DSAM] Tokyo Revengers - 11 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 11
         },
         {
-          "name": "1x12 El fin de semana de los Long Invictus",
-          "filename": "1x12.El fin de semana de los Long Invictus.mp4",
-          "sizeGB": 0.2021,
+          "name": "Tokyo Revengers 12",
+          "filename": "[DSAM] Tokyo Revengers - 12 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 12
         },
         {
-          "name": "1x13 Fu y cuenta El vuelo del unicornio Invictus",
-          "filename": "1x13.Fu y cuenta.El vuelo del unicornio Invictus.mp4",
-          "sizeGB": 0.2387,
+          "name": "Tokyo Revengers 13",
+          "filename": "[DSAM] Tokyo Revengers - 13 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 13
         },
         {
-          "name": "1x14 El ojo del observador Invictus",
-          "filename": "1x14.El ojo del observador Invictus.mp4",
-          "sizeGB": 0.1864,
+          "name": "Tokyo Revengers 14",
+          "filename": "[DSAM] Tokyo Revengers - 14 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 14
         },
         {
-          "name": "1x15 El viaje de esqui Invictus",
-          "filename": "1x15.El viaje de esqui Invictus.mp4",
-          "sizeGB": 0.2848,
+          "name": "Tokyo Revengers 15",
+          "filename": "[DSAM] Tokyo Revengers - 15 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 15
         },
         {
-          "name": "1x16 Jake recoge el pastel Invictus",
-          "filename": "1x16.Jake recoge el pastel Invictus.mp4",
-          "sizeGB": 0.2034,
+          "name": "Tokyo Revengers 16",
+          "filename": "[DSAM] Tokyo Revengers - 16 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 16
         },
         {
-          "name": "1x17 Cuadrilatero alrededor del dragon",
-          "filename": "1x17.Cuadrilatero alrededor del dragon.mp4",
-          "sizeGB": 0.2131,
+          "name": "Tokyo Revengers 17",
+          "filename": "[DSAM] Tokyo Revengers - 17 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 17
         },
         {
-          "name": "1x18 La fiesta de noche de brujas",
-          "filename": "1x18.La fiesta de noche de brujas.mp4",
-          "sizeGB": 0.2389,
+          "name": "Tokyo Revengers 18",
+          "filename": "[DSAM] Tokyo Revengers - 18 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 18
         },
         {
-          "name": "1x19 Cuidando la tienda",
-          "filename": "1x19.Cuidando la tienda.mp4",
-          "sizeGB": 0.1853,
+          "name": "Tokyo Revengers 19",
+          "filename": "[DSAM] Tokyo Revengers - 19 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 19
         },
         {
-          "name": "1x20 Cazado",
-          "filename": "1x20.Cazado.mp4",
-          "sizeGB": 0.2088,
+          "name": "Tokyo Revengers 20",
+          "filename": "[DSAM] Tokyo Revengers - 20 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
           "season": 1,
           "episode": 20
         },
         {
-          "name": "1x21 Noches de Hong Kong",
-          "filename": "1x21.Noches de Hong Kong.mp4",
-          "sizeGB": 0.2277,
+          "name": "Tokyo Revengers 21",
+          "filename": "[DSAM] Tokyo Revengers - 21 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 1,
           "episode": 21
         },
         {
-          "name": "2x03 Ponlo en",
-          "filename": "2x03.Ponlo en.mp4",
-          "sizeGB": 0.0884,
-          "season": 2,
-          "episode": 1
-        },
-        {
-          "name": "2x04 La academia",
-          "filename": "2x04.La academia.mp4",
-          "sizeGB": 0.0805,
-          "season": 2,
-          "episode": 2
-        },
-        {
-          "name": "2x05 Negocio familiar",
-          "filename": "2x05.Negocio familiar.mp4",
-          "sizeGB": 0.0863,
-          "season": 2,
-          "episode": 3
-        },
-        {
-          "name": "2x06 Se viene algo escamoso",
-          "filename": "2x06.Se viene algo escamoso.mp4",
-          "sizeGB": 0.081,
-          "season": 2,
-          "episode": 4
-        },
-        {
-          "name": "2x07 Navidad peluda",
-          "filename": "2x07.Navidad peluda.mp4",
-          "sizeGB": 0.095,
-          "season": 2,
-          "episode": 5
-        },
-        {
-          "name": "2x08 A escondidas",
-          "filename": "2x08.A escondidas.mp4",
-          "sizeGB": 0.0852,
-          "season": 2,
-          "episode": 6
-        },
-        {
-          "name": "2x09 La pesadilla de dobles",
-          "filename": "2x09.La pesadilla de dobles.mp4",
-          "sizeGB": 0.0956,
-          "season": 2,
-          "episode": 7
-        },
-        {
-          "name": "2x10 Sueñoscape",
-          "filename": "2x10.Sueñoscape.mp4",
-          "sizeGB": 0.0893,
-          "season": 2,
-          "episode": 8
-        },
-        {
-          "name": "2x11 El oro del tonto",
-          "filename": "2x11.El oro del tonto.mp4",
-          "sizeGB": 0.0873,
-          "season": 2,
-          "episode": 9
-        },
-        {
-          "name": "2x12 El crucero del amor",
-          "filename": "2x12.El crucero del amor.mp4",
-          "sizeGB": 0.0999,
-          "season": 2,
-          "episode": 10
-        },
-        {
-          "name": "2x13 Alimentando a frenesi",
-          "filename": "2x13.Alimentando a frenesi.mp4",
-          "sizeGB": 0.0866,
-          "season": 2,
-          "episode": 11
-        },
-        {
-          "name": "2x14 Una mente confundida",
-          "filename": "2x14.Una mente confundida.mp4",
-          "sizeGB": 0.0836,
-          "season": 2,
-          "episode": 12
-        },
-        {
-          "name": "2x15 Los expedientes de Rotwood",
-          "filename": "2x15.Los expedientes de Rotwood.mp4",
-          "sizeGB": 0.077,
-          "season": 2,
-          "episode": 13
-        },
-        {
-          "name": "2x16 Haley se revela",
-          "filename": "2x16.Haley se revela.mp4",
-          "sizeGB": 0.0935,
-          "season": 2,
-          "episode": 14
-        },
-        {
-          "name": "2x17 Un cambio inesperado",
-          "filename": "2x17.Un cambio inesperado.mp4",
-          "sizeGB": 0.0858,
-          "season": 2,
-          "episode": 15
-        },
-        {
-          "name": "2x18 La fiesta de bienvenida",
-          "filename": "2x18.La fiesta de bienvenida.mp4",
-          "sizeGB": 0.0928,
-          "season": 2,
-          "episode": 16
-        },
-        {
-          "name": "2x19 Una historia de fantasmas",
-          "filename": "2x19.Una historia de fantasmas.mp4",
-          "sizeGB": 0.0905,
-          "season": 2,
-          "episode": 17
-        },
-        {
-          "name": "2x20 Joven de corazon",
-          "filename": "2x20.Joven de corazon.mp4",
-          "sizeGB": 0.0864,
-          "season": 2,
-          "episode": 18
-        },
-        {
-          "name": "2x21 Martes supernatural",
-          "filename": "2x21.Martes supernatural.mp4",
-          "sizeGB": 0.0861,
-          "season": 2,
-          "episode": 19
-        },
-        {
-          "name": "2x22 La sirena dice",
-          "filename": "2x22.La sirena dice.mp4",
-          "sizeGB": 0.0788,
-          "season": 2,
-          "episode": 20
-        },
-        {
-          "name": "2x23 La rana desgreada",
-          "filename": "2x23.La rana desgreada.mp4",
-          "sizeGB": 0.0955,
-          "season": 2,
-          "episode": 21
-        },
-        {
-          "name": "2x24 El año de Jake",
-          "filename": "2x24.El año de Jake.mp4",
-          "sizeGB": 0.0984,
-          "season": 2,
+          "name": "Tokyo Revengers 22",
+          "filename": "[DSAM] Tokyo Revengers - 22 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 1,
           "episode": 22
         },
         {
-          "name": "2x25 Fu no es nadie",
-          "filename": "2x25.Fu no es nadie.mp4",
-          "sizeGB": 0.0547,
-          "season": 2,
+          "name": "Tokyo Revengers 23",
+          "filename": "[DSAM] Tokyo Revengers - 23 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 1,
           "episode": 23
         },
         {
-          "name": "2x26 A jugar",
-          "filename": "2x26.A jugar.mp4",
-          "sizeGB": 0.0973,
-          "season": 2,
+          "name": "Tokyo Revengers 24 END",
+          "filename": "[DSAM] Tokyo Revengers - 24 END [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 1,
           "episode": 24
         },
         {
-          "name": "2x27 Muerde al padre muerde al hijo",
-          "filename": "2x27.Muerde al padre muerde al hijo.mp4",
-          "sizeGB": 0.0817,
+          "name": "Tokyo Revengers S2 01",
+          "filename": "[DSAM] Tokyo Revengers S2 - 01 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1569,
           "season": 2,
-          "episode": 25
+          "episode": 1
         },
         {
-          "name": "2x28 Enemigo magico",
-          "filename": "2x28.Enemigo magico.mp4",
-          "sizeGB": 0.083,
+          "name": "Tokyo Revengers S2 02",
+          "filename": "[DSAM] Tokyo Revengers S2 - 02 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 2,
-          "episode": 26
+          "episode": 2
         },
         {
-          "name": "2x29 Celos de furia",
-          "filename": "2x29.Celos de furia.mp4",
-          "sizeGB": 0.0797,
+          "name": "Tokyo Revengers S2 03",
+          "filename": "[DSAM] Tokyo Revengers S2 - 03 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 2,
-          "episode": 27
+          "episode": 3
         },
         {
-          "name": "2x30 Siendo humano",
-          "filename": "2x30.Siendo humano.mp4",
-          "sizeGB": 0.0823,
+          "name": "Tokyo Revengers S2 04",
+          "filename": "[DSAM] Tokyo Revengers S2 - 04 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 2,
-          "episode": 28
+          "episode": 4
         },
         {
-          "name": "2x31 Los Long van a Hong Kong",
-          "filename": "2x31.Los Long van a Hong Kong.mp4",
-          "sizeGB": 0.0943,
+          "name": "Tokyo Revengers S2 05",
+          "filename": "[DSAM] Tokyo Revengers S2 - 05 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
           "season": 2,
-          "episode": 29
-        }
-      ],
-      "seasonsData": [
-        {
-          "number": 1,
-          "episodes": 21
+          "episode": 5
         },
         {
-          "number": 2,
-          "episodes": 29
-        }
-      ],
-      "seasons": 2,
-      "episodes": 50
-    },
-    {
-      "id": "auto-3c48c55f0fd4",
-      "title": "Tokyo Revengers",
-      "category": "series",
-      "genre": "Anime",
-      "dubbing": "Subtitulado",
-      "sizeGB": 2.91,
-      "status": "En emisión",
-      "synopsis": "Takemichi Hanagaki es un profesional independiente que ha llegado al abismo absoluto de la desesperación en su vida. Descubre que la única novia que ha tenido, en el instituto, Hinata Tachibana, fue asesinada por la despiadada Tokyo Manji Gang. Al día siguiente de enterarse de su muerte, está de pie en el andén de la estación y termina siendo empujado a las vías por una manada de personas. Cierra los ojos pensando que está a punto de morir, pero cuando vuelve a abrir los ojos, de alguna manera había retrocedido en el tiempo 12 años. Ahora que ha vuelto a vivir los mejores días de su vida, Takemichi decide vengarse de su vida.",
-      "cover": "images/auto-3c48c55f0fd4.webp",
-      "tags": [
-        "Novedades"
-      ],
-      "stock": true,
-      "completa": false,
-      "files": [
+          "name": "Tokyo Revengers S2 06",
+          "filename": "[DSAM] Tokyo Revengers S2 - 06 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "Tokyo Revengers S2 07",
+          "filename": "[DSAM] Tokyo Revengers S2 - 07 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "Tokyo Revengers S2 08",
+          "filename": "[DSAM] Tokyo Revengers S2 - 08 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "Tokyo Revengers S2 09",
+          "filename": "[DSAM] Tokyo Revengers S2 - 09 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "Tokyo Revengers S2 10",
+          "filename": "[DSAM] Tokyo Revengers S2 - 10 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "Tokyo Revengers S2 11",
+          "filename": "[DSAM] Tokyo Revengers S2 - 11 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 11
+        },
+        {
+          "name": "Tokyo Revengers S2 12",
+          "filename": "[DSAM] Tokyo Revengers S2 - 12 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "Tokyo Revengers S2 13 END",
+          "filename": "[DSAM] Tokyo Revengers S2 - 13 END [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 2,
+          "episode": 13
+        },
+        {
+          "name": "Tokyo Revengers S2 01",
+          "filename": "[DSAM] Tokyo Revengers S2 - 01 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "name": "Tokyo Revengers S2P2 02",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 02 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1573,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "name": "Tokyo Revengers S2P2 03",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 03 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "name": "Tokyo Revengers S2P2 04",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 04 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1573,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "name": "Tokyo Revengers S2P2 05",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 05 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "name": "Tokyo Revengers S2P2 06",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 06 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "name": "Tokyo Revengers S2P2 07",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 07 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 3,
+          "episode": 7
+        },
+        {
+          "name": "Tokyo Revengers S2P2 08",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 08 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1572,
+          "season": 3,
+          "episode": 8
+        },
+        {
+          "name": "Tokyo Revengers S2P2 09",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 09 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 3,
+          "episode": 9
+        },
+        {
+          "name": "Tokyo Revengers S2P2 10",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 10 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 3,
+          "episode": 10
+        },
+        {
+          "name": "Tokyo Revengers S2P2 11",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 11 [BD 720p][SUB].mp4",
+          "sizeGB": 0.1571,
+          "season": 3,
+          "episode": 11
+        },
+        {
+          "name": "Tokyo Revengers S2P2 12",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 12 [BD 720p][SUB].mp4",
+          "sizeGB": 0.157,
+          "season": 3,
+          "episode": 12
+        },
+        {
+          "name": "Tokyo Revengers S2P2 13 END",
+          "filename": "[DSAM] Tokyo Revengers S2P2 - 13 END [BD 720p][SUB].mp4",
+          "sizeGB": 0.157,
+          "season": 3,
+          "episode": 13
+        },
         {
           "name": "Tokyo Revengers Santen Sensou hen 1 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 1 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.2344,
-          "season": 1,
+          "season": 4,
           "episode": 1
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 2 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 2 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.4309,
-          "season": 1,
+          "season": 4,
           "episode": 2
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 2 Español Online gratis — JkAnime 2",
           "filename": "Tokyo Revengers- Santen Sensou-hen 2 Sub Español Online gratis — JkAnime_2.mp4",
           "sizeGB": 0.431,
-          "season": 1,
+          "season": 4,
           "episode": 3
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 3 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 3 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.1929,
-          "season": 1,
+          "season": 4,
           "episode": 4
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 4 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 4 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.4822,
-          "season": 1,
+          "season": 4,
           "episode": 5
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 5 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 5 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.4455,
-          "season": 1,
+          "season": 4,
           "episode": 6
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 6 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 6 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.2372,
-          "season": 1,
+          "season": 4,
           "episode": 7
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 7 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 7 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.2113,
-          "season": 1,
+          "season": 4,
           "episode": 8
         },
         {
           "name": "Tokyo Revengers Santen Sensou hen 8 Español Online gratis — JkAnime",
           "filename": "Tokyo Revengers- Santen Sensou-hen 8 Sub Español Online gratis — JkAnime.mp4",
           "sizeGB": 0.2424,
-          "season": 1,
+          "season": 4,
           "episode": 9
         }
       ],
       "seasonsData": [
         {
           "number": 1,
+          "episodes": 24
+        },
+        {
+          "number": 2,
+          "episodes": 13
+        },
+        {
+          "number": 3,
+          "episodes": 13
+        },
+        {
+          "number": 4,
           "episodes": 9
         }
       ],
-      "seasons": 1,
-      "episodes": 9
+      "seasons": 4,
+      "episodes": 59
     },
     {
       "id": "auto-19226b70174d",
       "title": "Boku no Hero Academia",
       "category": "series",
       "genre": "Anime",
-      "dubbing": "Latino",
-      "sizeGB": 6.53,
+      "dubbing": "Subtitulado",
+      "sizeGB": 4.78,
       "status": "Finalizada",
       "synopsis": "Las personas no nacen igual. El protagonista de esta historia es uno de esos casos raros que nacen sin superpoderes, pero esto no le impedirá perseguir su sueño: ser un gran héroe como el legendario All-Might. Para convertirse en el héroe que quiere ser, se apuntará a una de las academias de héroes más prestigiosas del país: Yueiko. Con la ayuda de su ídolo, All-Might, ¿podrá convertirse en un verdadero héroe?",
       "cover": "images/auto-19226b70174d.jpeg",
@@ -12389,296 +14449,103 @@
         {
           "name": "01",
           "filename": "01.mp4",
-          "sizeGB": 0.1662,
+          "sizeGB": 0.3676,
           "season": 1,
           "episode": 1
         },
         {
           "name": "02",
           "filename": "02.mp4",
-          "sizeGB": 0.1652,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 2
         },
         {
           "name": "03",
           "filename": "03.mp4",
-          "sizeGB": 0.1664,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 3
         },
         {
           "name": "04",
           "filename": "04.mp4",
-          "sizeGB": 0.1647,
+          "sizeGB": 0.3677,
           "season": 1,
           "episode": 4
         },
         {
           "name": "05",
           "filename": "05.mp4",
-          "sizeGB": 0.1664,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 5
         },
         {
           "name": "06",
           "filename": "06.mp4",
-          "sizeGB": 0.1654,
+          "sizeGB": 0.3675,
           "season": 1,
           "episode": 6
         },
         {
           "name": "07",
           "filename": "07.mp4",
-          "sizeGB": 0.1631,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 7
         },
         {
           "name": "08",
           "filename": "08.mp4",
-          "sizeGB": 0.1625,
+          "sizeGB": 0.3676,
           "season": 1,
           "episode": 8
         },
         {
           "name": "09",
           "filename": "09.mp4",
-          "sizeGB": 0.1646,
+          "sizeGB": 0.3675,
           "season": 1,
           "episode": 9
         },
         {
           "name": "10",
           "filename": "10.mp4",
-          "sizeGB": 0.1644,
+          "sizeGB": 0.3672,
           "season": 1,
           "episode": 10
         },
         {
           "name": "11",
           "filename": "11.mp4",
-          "sizeGB": 0.1626,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 11
         },
         {
           "name": "12",
           "filename": "12.mp4",
-          "sizeGB": 0.1628,
+          "sizeGB": 0.3674,
           "season": 1,
           "episode": 12
         },
         {
           "name": "13",
           "filename": "13.mp4",
-          "sizeGB": 0.1643,
+          "sizeGB": 0.3675,
           "season": 1,
           "episode": 13
-        },
-        {
-          "name": "14",
-          "filename": "14.ts",
-          "sizeGB": 0.1163,
-          "season": 1,
-          "episode": 14
-        },
-        {
-          "name": "15",
-          "filename": "15.ts",
-          "sizeGB": 0.087,
-          "season": 1,
-          "episode": 15
-        },
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.1614,
-          "season": 2,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.1605,
-          "season": 2,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.1591,
-          "season": 2,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mkv",
-          "sizeGB": 0.2072,
-          "season": 2,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mkv",
-          "sizeGB": 0.2071,
-          "season": 2,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.1615,
-          "season": 2,
-          "episode": 6
-        },
-        {
-          "name": "07",
-          "filename": "07.mkv",
-          "sizeGB": 0.2072,
-          "season": 2,
-          "episode": 7
-        },
-        {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.1603,
-          "season": 2,
-          "episode": 8
-        },
-        {
-          "name": "09",
-          "filename": "09.mp4",
-          "sizeGB": 0.1618,
-          "season": 2,
-          "episode": 9
-        },
-        {
-          "name": "10",
-          "filename": "10.mp4",
-          "sizeGB": 0.1605,
-          "season": 2,
-          "episode": 10
-        },
-        {
-          "name": "11",
-          "filename": "11.mp4",
-          "sizeGB": 0.1604,
-          "season": 2,
-          "episode": 11
-        },
-        {
-          "name": "12",
-          "filename": "12.mkv",
-          "sizeGB": 0.1882,
-          "season": 2,
-          "episode": 12
-        },
-        {
-          "name": "13",
-          "filename": "13.mp4",
-          "sizeGB": 0.1612,
-          "season": 2,
-          "episode": 13
-        },
-        {
-          "name": "14",
-          "filename": "14.mp4",
-          "sizeGB": 0.162,
-          "season": 2,
-          "episode": 14
-        },
-        {
-          "name": "15",
-          "filename": "15.mp4",
-          "sizeGB": 0.1617,
-          "season": 2,
-          "episode": 15
-        },
-        {
-          "name": "16",
-          "filename": "16.mp4",
-          "sizeGB": 0.1615,
-          "season": 2,
-          "episode": 16
-        },
-        {
-          "name": "17",
-          "filename": "17.mp4",
-          "sizeGB": 0.1608,
-          "season": 2,
-          "episode": 17
-        },
-        {
-          "name": "18",
-          "filename": "18.mp4",
-          "sizeGB": 0.162,
-          "season": 2,
-          "episode": 18
-        },
-        {
-          "name": "19",
-          "filename": "19.mp4",
-          "sizeGB": 0.1626,
-          "season": 2,
-          "episode": 19
-        },
-        {
-          "name": "20",
-          "filename": "20.mp4",
-          "sizeGB": 0.159,
-          "season": 2,
-          "episode": 20
-        },
-        {
-          "name": "21",
-          "filename": "21.mp4",
-          "sizeGB": 0.161,
-          "season": 2,
-          "episode": 21
-        },
-        {
-          "name": "22",
-          "filename": "22.mp4",
-          "sizeGB": 0.1619,
-          "season": 2,
-          "episode": 22
-        },
-        {
-          "name": "23",
-          "filename": "23.mp4",
-          "sizeGB": 0.1607,
-          "season": 2,
-          "episode": 23
-        },
-        {
-          "name": "24",
-          "filename": "24.mp4",
-          "sizeGB": 0.1599,
-          "season": 2,
-          "episode": 24
-        },
-        {
-          "name": "25",
-          "filename": "25.mp4",
-          "sizeGB": 0.1563,
-          "season": 2,
-          "episode": 25
         }
       ],
       "seasonsData": [
         {
           "number": 1,
-          "episodes": 15
-        },
-        {
-          "number": 2,
-          "episodes": 25
+          "episodes": 13
         }
       ],
-      "seasons": 2,
-      "episodes": 40
+      "seasons": 1,
+      "episodes": 13
     },
     {
       "id": "auto-6075dc8c4010",
@@ -12686,7 +14553,7 @@
       "category": "series",
       "genre": "Anime",
       "dubbing": "Subtitulado",
-      "sizeGB": 2.1,
+      "sizeGB": 3.22,
       "status": "Finalizada",
       "synopsis": "Cuando un popular MMORPG anuncia su cierre definitivo, el veterano jugador Momonoga decide quedarse en él hasta el mismo cierre, sin salir. El problema es que pasa la hora de cierre y él no se desconecta, pero los NPC han ganado conciencia propia. ¿Está atrapado?",
       "cover": "images/auto-6075dc8c4010.jpg",
@@ -12788,25 +14655,95 @@
           "episode": 13
         },
         {
+          "name": "Capitulo 1",
+          "filename": "Capitulo-1.mp4",
+          "sizeGB": 0.11,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "Capitulo 10",
+          "filename": "Capitulo-10.mp4",
+          "sizeGB": 0.1456,
+          "season": 2,
+          "episode": 2
+        },
+        {
           "name": "Capitulo 11",
           "filename": "Capitulo-11.mp4",
           "sizeGB": 0.0794,
           "season": 2,
-          "episode": 1
+          "episode": 3
+        },
+        {
+          "name": "Capitulo 12",
+          "filename": "Capitulo-12.mp4",
+          "sizeGB": 0.0873,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "Capitulo 13",
+          "filename": "Capitulo-13.mp4",
+          "sizeGB": 0.0852,
+          "season": 2,
+          "episode": 5
         },
         {
           "name": "Capitulo 2",
           "filename": "Capitulo-2.mp4",
           "sizeGB": 0.0876,
           "season": 2,
-          "episode": 2
+          "episode": 6
+        },
+        {
+          "name": "Capitulo 3",
+          "filename": "Capitulo-3.mp4",
+          "sizeGB": 0.1129,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "Capitulo 4",
+          "filename": "Capitulo-4.mp4",
+          "sizeGB": 0.1131,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "Capitulo 5",
+          "filename": "Capitulo-5.mp4",
+          "sizeGB": 0.1557,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "Capitulo 6",
+          "filename": "Capitulo-6.mp4",
+          "sizeGB": 0.0831,
+          "season": 2,
+          "episode": 10
         },
         {
           "name": "Capitulo 7",
           "filename": "Capitulo-7.mp4",
           "sizeGB": 0.1448,
           "season": 2,
-          "episode": 3
+          "episode": 11
+        },
+        {
+          "name": "Capitulo 8",
+          "filename": "Capitulo-8.mp4",
+          "sizeGB": 0.1488,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "Capitulo 9",
+          "filename": "Capitulo-9.mp4",
+          "sizeGB": 0.0826,
+          "season": 2,
+          "episode": 13
         }
       ],
       "seasonsData": [
@@ -12816,771 +14753,11 @@
         },
         {
           "number": 2,
-          "episodes": 3
+          "episodes": 13
         }
       ],
       "seasons": 2,
-      "episodes": 16
-    },
-    {
-      "id": "auto-51a894cde74f",
-      "title": "Drake y Josh",
-      "category": "series",
-      "genre": "Comedia",
-      "dubbing": "Latino",
-      "sizeGB": 2.97,
-      "status": "Finalizada",
-      "synopsis": "Sitcom que narra la historia de dos hermanastros adolescentes de personalidades muy diferentes. Sin haber cruzado antes una palabra en el instituto, Drake y Josh se convierten en hermanastros de la noche a la mañana. Viven con la madre de Drake y el padre de Josh y Megan, la hermana de Drake, a quien le gusta hacer bromas pesadas a los chicos. Todos forman una familia, con sus diferencias y sus distintas formas de ser.",
-      "cover": "images/auto-51a894cde74f.jpg",
-      "tags": [
-        "Recomendados"
-      ],
-      "stock": true,
-      "completa": false,
-      "files": [
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.4496,
-          "season": 1,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.3496,
-          "season": 1,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.3297,
-          "season": 1,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.2744,
-          "season": 1,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.6398,
-          "season": 1,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.3279,
-          "season": 1,
-          "episode": 6
-        },
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.6013,
-          "season": 2,
-          "episode": 1
-        }
-      ],
-      "seasonsData": [
-        {
-          "number": 1,
-          "episodes": 6
-        },
-        {
-          "number": 2,
-          "episodes": 1
-        }
-      ],
-      "seasons": 2,
-      "episodes": 7
-    },
-    {
-      "id": "auto-8ee0d1943ac6",
-      "title": "Victorious",
-      "category": "series",
-      "genre": "Comedia",
-      "dubbing": "Latino",
-      "sizeGB": 16.18,
-      "status": "Finalizada",
-      "synopsis": "El caos empieza a reinar en la vida de Tori Vega, cuando con 16 años es admitida en un nuevo instituto. Pero no en uno cualquiera, sino Hollywood Arts, una escuela de artes escénicas donde locos con talento estudian para convertirse en verdaderos artistas. Hasta ahora, Tori no creía tener mucho talento, y se contentaba con vivir a la sombra de su hermana mayor, Trina. Ahora, todo está a punto de cambiar... Sin embargo, Hollywood Arts sigue siendo un instituto, y Tori sigue siendo la chica nueva: tendrá que encontrar nuevos amigos, hacer los deberes, y simplemente tratar de encajar. ¿Conseguirá Tori cazar un papel protagonista en su nueva vida?",
-      "cover": "images/auto-8ee0d1943ac6.jpg",
-      "tags": [
-        "Recomendados"
-      ],
-      "stock": true,
-      "completa": true,
-      "files": [
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.2829,
-          "season": 1,
-          "episode": 1
-        },
-        {
-          "name": "010",
-          "filename": "010.mp4",
-          "sizeGB": 0.2817,
-          "season": 1,
-          "episode": 2
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.2871,
-          "season": 1,
-          "episode": 3
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.2868,
-          "season": 1,
-          "episode": 4
-        },
-        {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.2716,
-          "season": 1,
-          "episode": 5
-        },
-        {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.2693,
-          "season": 1,
-          "episode": 6
-        },
-        {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.2747,
-          "season": 1,
-          "episode": 7
-        },
-        {
-          "name": "07",
-          "filename": "07.mp4",
-          "sizeGB": 0.2788,
-          "season": 1,
-          "episode": 8
-        },
-        {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.2813,
-          "season": 1,
-          "episode": 9
-        },
-        {
-          "name": "09",
-          "filename": "09.mp4",
-          "sizeGB": 0.2293,
-          "season": 1,
-          "episode": 10
-        },
-        {
-          "name": "11",
-          "filename": "11.mp4",
-          "sizeGB": 0.2763,
-          "season": 1,
-          "episode": 11
-        },
-        {
-          "name": "12",
-          "filename": "12.mp4",
-          "sizeGB": 0.2783,
-          "season": 1,
-          "episode": 12
-        },
-        {
-          "name": "14",
-          "filename": "13-14.mp4",
-          "sizeGB": 0.5525,
-          "season": 1,
-          "episode": 13
-        },
-        {
-          "name": "15",
-          "filename": "15.mp4",
-          "sizeGB": 0.2677,
-          "season": 1,
-          "episode": 14
-        },
-        {
-          "name": "16",
-          "filename": "16.mp4",
-          "sizeGB": 0.2838,
-          "season": 1,
-          "episode": 15
-        },
-        {
-          "name": "17",
-          "filename": "17.mp4",
-          "sizeGB": 0.2704,
-          "season": 1,
-          "episode": 16
-        },
-        {
-          "name": "18",
-          "filename": "18.mp4",
-          "sizeGB": 0.2855,
-          "season": 1,
-          "episode": 17
-        },
-        {
-          "name": "19",
-          "filename": "19.mp4",
-          "sizeGB": 0.2814,
-          "season": 1,
-          "episode": 18
-        },
-        {
-          "name": "20",
-          "filename": "20.mp4",
-          "sizeGB": 0.2801,
-          "season": 1,
-          "episode": 19
-        },
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.2692,
-          "season": 2,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.2695,
-          "season": 2,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.2781,
-          "season": 2,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.282,
-          "season": 2,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.2843,
-          "season": 2,
-          "episode": 5
-        },
-        {
-          "name": "07",
-          "filename": "06-07.mp4",
-          "sizeGB": 0.5395,
-          "season": 2,
-          "episode": 6
-        },
-        {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.2672,
-          "season": 2,
-          "episode": 7
-        },
-        {
-          "name": "09",
-          "filename": "09.mp4",
-          "sizeGB": 0.2625,
-          "season": 2,
-          "episode": 8
-        },
-        {
-          "name": "10",
-          "filename": "10.mp4",
-          "sizeGB": 0.2602,
-          "season": 2,
-          "episode": 9
-        },
-        {
-          "name": "11",
-          "filename": "11.mp4",
-          "sizeGB": 0.259,
-          "season": 2,
-          "episode": 10
-        },
-        {
-          "name": "12",
-          "filename": "12.mp4",
-          "sizeGB": 0.2753,
-          "season": 2,
-          "episode": 11
-        },
-        {
-          "name": "13",
-          "filename": "13.mp4",
-          "sizeGB": 0.2066,
-          "season": 2,
-          "episode": 12
-        },
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.2925,
-          "season": 3,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.2381,
-          "season": 3,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.2731,
-          "season": 3,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.2633,
-          "season": 3,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.2777,
-          "season": 3,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.2634,
-          "season": 3,
-          "episode": 6
-        },
-        {
-          "name": "07",
-          "filename": "07.mp4",
-          "sizeGB": 0.2866,
-          "season": 3,
-          "episode": 7
-        },
-        {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.294,
-          "season": 3,
-          "episode": 8
-        },
-        {
-          "name": "09",
-          "filename": "09.mp4",
-          "sizeGB": 0.2817,
-          "season": 3,
-          "episode": 9
-        },
-        {
-          "name": "10",
-          "filename": "10.mp4",
-          "sizeGB": 0.2666,
-          "season": 3,
-          "episode": 10
-        },
-        {
-          "name": "11",
-          "filename": "11.mp4",
-          "sizeGB": 0.5239,
-          "season": 3,
-          "episode": 11
-        },
-        {
-          "name": "12",
-          "filename": "12.mp4",
-          "sizeGB": 0.2723,
-          "season": 3,
-          "episode": 12
-        },
-        {
-          "name": "13",
-          "filename": "13.mp4",
-          "sizeGB": 0.2606,
-          "season": 3,
-          "episode": 13
-        },
-        {
-          "name": "01",
-          "filename": "01.mp4",
-          "sizeGB": 0.2533,
-          "season": 4,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mp4",
-          "sizeGB": 0.2576,
-          "season": 4,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mp4",
-          "sizeGB": 0.2883,
-          "season": 4,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mp4",
-          "sizeGB": 0.2661,
-          "season": 4,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mp4",
-          "sizeGB": 0.2478,
-          "season": 4,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mp4",
-          "sizeGB": 0.264,
-          "season": 4,
-          "episode": 6
-        },
-        {
-          "name": "07",
-          "filename": "07.mp4",
-          "sizeGB": 0.2917,
-          "season": 4,
-          "episode": 7
-        },
-        {
-          "name": "08",
-          "filename": "08.mp4",
-          "sizeGB": 0.2566,
-          "season": 4,
-          "episode": 8
-        },
-        {
-          "name": "09",
-          "filename": "09.mp4",
-          "sizeGB": 0.259,
-          "season": 4,
-          "episode": 9
-        },
-        {
-          "name": "10",
-          "filename": "10.mp4",
-          "sizeGB": 0.2716,
-          "season": 4,
-          "episode": 10
-        },
-        {
-          "name": "11",
-          "filename": "11.mp4",
-          "sizeGB": 0.2597,
-          "season": 4,
-          "episode": 11
-        },
-        {
-          "name": "12",
-          "filename": "12.mp4",
-          "sizeGB": 0.2487,
-          "season": 4,
-          "episode": 12
-        },
-        {
-          "name": "13",
-          "filename": "13.mp4",
-          "sizeGB": 0.25,
-          "season": 4,
-          "episode": 13
-        }
-      ],
-      "seasonsData": [
-        {
-          "number": 1,
-          "episodes": 19
-        },
-        {
-          "number": 2,
-          "episodes": 12
-        },
-        {
-          "number": 3,
-          "episodes": 13
-        },
-        {
-          "number": 4,
-          "episodes": 13
-        }
-      ],
-      "seasons": 4,
-      "episodes": 57
-    },
-    {
-      "id": "auto-20c5da01b906",
-      "title": "Better Call Saul",
-      "category": "series",
-      "genre": "Drama",
-      "dubbing": "Latino",
-      "sizeGB": 11.33,
-      "status": "Finalizada",
-      "synopsis": "Precuela de la serie \"Breaking Bad\", centrada en el personaje del abogado Saul Goodman (Bob Odenkirk), seis años antes de conocer a Walter White. La serie cuenta cómo un picapleitos de poca monta llamado Jimmy McGill, con problemas para llegar a fin de mes, se convierte en el abogado criminalista Saul Goodman.",
-      "cover": "images/auto-20c5da01b906.jpg",
-      "tags": [
-        "Recomendados"
-      ],
-      "stock": true,
-      "completa": false,
-      "files": [
-        {
-          "name": "Better Call Saul S01E01",
-          "filename": "Better.Call.Saul.S01E01.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.4643,
-          "season": 1,
-          "episode": 1
-        },
-        {
-          "name": "Better Call Saul S01E02",
-          "filename": "Better.Call.Saul.S01E02.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.4742,
-          "season": 1,
-          "episode": 2
-        },
-        {
-          "name": "Better Call Saul S01E03",
-          "filename": "Better.Call.Saul.S01E03.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.3949,
-          "season": 1,
-          "episode": 3
-        },
-        {
-          "name": "Better Call Saul S01E04",
-          "filename": "Better.Call.Saul.S01E04.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.4054,
-          "season": 1,
-          "episode": 4
-        },
-        {
-          "name": "Better Call Saul S01E05",
-          "filename": "Better.Call.Saul.S01E05.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.3595,
-          "season": 1,
-          "episode": 5
-        },
-        {
-          "name": "Better Call Saul S01E06",
-          "filename": "Better.Call.Saul.S01E06.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.3248,
-          "season": 1,
-          "episode": 6
-        },
-        {
-          "name": "Better Call Saul S01E07",
-          "filename": "Better.Call.Saul.S01E07.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.36,
-          "season": 1,
-          "episode": 7
-        },
-        {
-          "name": "Better Call Saul S01E08",
-          "filename": "Better.Call.Saul.S01E08.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.3997,
-          "season": 1,
-          "episode": 8
-        },
-        {
-          "name": "Better Call Saul S01E09",
-          "filename": "Better.Call.Saul.S01E09.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.3682,
-          "season": 1,
-          "episode": 9
-        },
-        {
-          "name": "Better Call Saul S01E10",
-          "filename": "Better.Call.Saul.S01E10.720p.WEBRip.Dual.Latino.mkv",
-          "sizeGB": 0.4232,
-          "season": 1,
-          "episode": 10
-        },
-        {
-          "name": "01",
-          "filename": "01.mkv",
-          "sizeGB": 0.4264,
-          "season": 2,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mkv",
-          "sizeGB": 0.3106,
-          "season": 2,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mkv",
-          "sizeGB": 0.3423,
-          "season": 2,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mkv",
-          "sizeGB": 0.3386,
-          "season": 2,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mkv",
-          "sizeGB": 0.3302,
-          "season": 2,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mkv",
-          "sizeGB": 0.356,
-          "season": 2,
-          "episode": 6
-        },
-        {
-          "name": "07",
-          "filename": "07.mkv",
-          "sizeGB": 0.3295,
-          "season": 2,
-          "episode": 7
-        },
-        {
-          "name": "08",
-          "filename": "08.mkv",
-          "sizeGB": 0.3795,
-          "season": 2,
-          "episode": 8
-        },
-        {
-          "name": "09",
-          "filename": "09.mkv",
-          "sizeGB": 0.3836,
-          "season": 2,
-          "episode": 9
-        },
-        {
-          "name": "10",
-          "filename": "10.mkv",
-          "sizeGB": 0.3426,
-          "season": 2,
-          "episode": 10
-        },
-        {
-          "name": "01",
-          "filename": "01.mkv",
-          "sizeGB": 0.3784,
-          "season": 3,
-          "episode": 1
-        },
-        {
-          "name": "02",
-          "filename": "02.mkv",
-          "sizeGB": 0.3814,
-          "season": 3,
-          "episode": 2
-        },
-        {
-          "name": "03",
-          "filename": "03.mkv",
-          "sizeGB": 0.3428,
-          "season": 3,
-          "episode": 3
-        },
-        {
-          "name": "04",
-          "filename": "04.mkv",
-          "sizeGB": 0.3459,
-          "season": 3,
-          "episode": 4
-        },
-        {
-          "name": "05",
-          "filename": "05.mkv",
-          "sizeGB": 0.3581,
-          "season": 3,
-          "episode": 5
-        },
-        {
-          "name": "06",
-          "filename": "06.mkv",
-          "sizeGB": 0.3583,
-          "season": 3,
-          "episode": 6
-        },
-        {
-          "name": "07",
-          "filename": "07.mkv",
-          "sizeGB": 0.3671,
-          "season": 3,
-          "episode": 7
-        },
-        {
-          "name": "08",
-          "filename": "08.mkv",
-          "sizeGB": 0.4326,
-          "season": 3,
-          "episode": 8
-        },
-        {
-          "name": "09",
-          "filename": "09.mkv",
-          "sizeGB": 0.4295,
-          "season": 3,
-          "episode": 9
-        },
-        {
-          "name": "10",
-          "filename": "10.mkv",
-          "sizeGB": 0.4252,
-          "season": 3,
-          "episode": 10
-        }
-      ],
-      "seasonsData": [
-        {
-          "number": 1,
-          "episodes": 10
-        },
-        {
-          "number": 2,
-          "episodes": 10
-        },
-        {
-          "number": 3,
-          "episodes": 10
-        }
-      ],
-      "seasons": 3,
-      "episodes": 30
+      "episodes": 26
     },
     {
       "id": "auto-445b57972a0e",
@@ -13903,1503 +15080,6 @@
       ],
       "seasons": 2,
       "episodes": 20
-    },
-    {
-      "id": "auto-68be4dd0795c",
-      "title": "El Señor de los cielos",
-      "category": "series",
-      "genre": "Accion",
-      "dubbing": "Latino",
-      "sizeGB": 80.73,
-      "status": "Finalizada",
-      "synopsis": "Narra el ascenso de Aurelio Casillas, un hombre de origen humilde que se convierte en uno de los narcotraficantes más poderosos de México. Su imperio, construido sobre el tráfico de drogas y la traición, lo lleva a enfrentarse a cárteles rivales y a las autoridades.",
-      "cover": "images/auto-68be4dd0795c.jpg",
-      "tags": [
-        "Recomendados"
-      ],
-      "stock": true,
-      "completa": false,
-      "files": [
-        {
-          "name": "039El Señor de Los Cielos 039",
-          "filename": "039El Señor de Los Cielos [T8] - 039.avi",
-          "sizeGB": 0.3491,
-          "season": 8,
-          "episode": 1
-        },
-        {
-          "name": "042El Señor de Los Cielos 8 042",
-          "filename": "042El Señor de Los Cielos 8 - 042.avi",
-          "sizeGB": 0.3673,
-          "season": 8,
-          "episode": 2
-        },
-        {
-          "name": "043El Señor de Los Cielos 8 043",
-          "filename": "043El Señor de Los Cielos 8 - 043.avi",
-          "sizeGB": 0.3384,
-          "season": 8,
-          "episode": 3
-        },
-        {
-          "name": "044El Señor de Los Cielos 8 044",
-          "filename": "044El Señor de Los Cielos 8 - 044.avi",
-          "sizeGB": 0.3628,
-          "season": 8,
-          "episode": 4
-        },
-        {
-          "name": "045El Señor de Los Cielos 8 045",
-          "filename": "045El Señor de Los Cielos 8 - 045.avi",
-          "sizeGB": 0.3666,
-          "season": 8,
-          "episode": 5
-        },
-        {
-          "name": "046El Señor de Los Cielos 8 046",
-          "filename": "046El Señor de Los Cielos 8 - 046.avi",
-          "sizeGB": 0.3607,
-          "season": 8,
-          "episode": 6
-        },
-        {
-          "name": "047El Señor de Los Cielos 8 047",
-          "filename": "047El Señor de Los Cielos 8 - 047.avi",
-          "sizeGB": 0.3623,
-          "season": 8,
-          "episode": 7
-        },
-        {
-          "name": "048El Señor de Los Cielos 8 048",
-          "filename": "048El Señor de Los Cielos 8 - 048.avi",
-          "sizeGB": 0.3463,
-          "season": 8,
-          "episode": 8
-        },
-        {
-          "name": "049El Señor de Los Cielos 8 049",
-          "filename": "049El Señor de Los Cielos 8 - 049.avi",
-          "sizeGB": 0.3434,
-          "season": 8,
-          "episode": 9
-        },
-        {
-          "name": "050El Señor de Los Cielos 8 050",
-          "filename": "050El Señor de Los Cielos 8 - 050.avi",
-          "sizeGB": 0.3426,
-          "season": 8,
-          "episode": 10
-        },
-        {
-          "name": "051El Señor de Los Cielos 8 051",
-          "filename": "051El Señor de Los Cielos 8 - 051.avi",
-          "sizeGB": 0.3427,
-          "season": 8,
-          "episode": 11
-        },
-        {
-          "name": "052El Señor de Los Cielos 8 052",
-          "filename": "052El Señor de Los Cielos 8 - 052.avi",
-          "sizeGB": 0.3438,
-          "season": 8,
-          "episode": 12
-        },
-        {
-          "name": "053El Señor de Los Cielos 8 053",
-          "filename": "053El Señor de Los Cielos 8 - 053.avi",
-          "sizeGB": 0.4011,
-          "season": 8,
-          "episode": 13
-        },
-        {
-          "name": "054El Señor de los Cielos 8 054",
-          "filename": "054El Señor de los Cielos  8 - 054.avi",
-          "sizeGB": 0.6574,
-          "season": 8,
-          "episode": 14
-        },
-        {
-          "name": "055El Señor de Los Cielos 8 055",
-          "filename": "055El Señor de Los Cielos 8 - 055.avi",
-          "sizeGB": 0.3711,
-          "season": 8,
-          "episode": 15
-        },
-        {
-          "name": "056El Señor de los Cielos 8 056",
-          "filename": "056El Señor de los Cielos 8 - 056.avi",
-          "sizeGB": 0.3559,
-          "season": 8,
-          "episode": 16
-        },
-        {
-          "name": "057El Señor de Los Cielos 8 057",
-          "filename": "057El Señor de Los Cielos 8 - 057.avi",
-          "sizeGB": 0.3642,
-          "season": 8,
-          "episode": 17
-        },
-        {
-          "name": "058El Señor de Los Cielos 8 058",
-          "filename": "058El Señor de Los Cielos 8 - 058.avi",
-          "sizeGB": 0.3608,
-          "season": 8,
-          "episode": 18
-        },
-        {
-          "name": "059El Señor de Los Cielos 8 059",
-          "filename": "059El Señor de Los Cielos 8 - 059.avi",
-          "sizeGB": 0.3675,
-          "season": 8,
-          "episode": 19
-        },
-        {
-          "name": "060El Señor de Los Cielos 8 060",
-          "filename": "060El Señor de Los Cielos 8 - 060.avi",
-          "sizeGB": 0.3625,
-          "season": 8,
-          "episode": 20
-        },
-        {
-          "name": "061El Señor de los Cielos 8 061",
-          "filename": "061El Señor de los Cielos 8 - 061.avi",
-          "sizeGB": 0.3575,
-          "season": 8,
-          "episode": 21
-        },
-        {
-          "name": "062El Señor de Los Cielos 8 062",
-          "filename": "062El Señor de Los Cielos 8 - 062.avi",
-          "sizeGB": 0.307,
-          "season": 8,
-          "episode": 22
-        },
-        {
-          "name": "063El Señor de Los Cielos 8 063",
-          "filename": "063El Señor de Los Cielos 8 - 063.avi",
-          "sizeGB": 0.3675,
-          "season": 8,
-          "episode": 23
-        },
-        {
-          "name": "064El Señor de Los Cielos 8 064",
-          "filename": "064El Señor de Los Cielos 8 - 064.avi",
-          "sizeGB": 0.3715,
-          "season": 8,
-          "episode": 24
-        },
-        {
-          "name": "065El Señor de Los Cielos 8 065",
-          "filename": "065El Señor de Los Cielos 8 - 065.avi",
-          "sizeGB": 0.3739,
-          "season": 8,
-          "episode": 25
-        },
-        {
-          "name": "066El Señor de Los Cielos 8 066",
-          "filename": "066El Señor de Los Cielos 8 - 066.avi",
-          "sizeGB": 0.3662,
-          "season": 8,
-          "episode": 26
-        },
-        {
-          "name": "067El Señor de Los Cielos 8 067",
-          "filename": "067El Señor de Los Cielos 8 - 067.avi",
-          "sizeGB": 0.3621,
-          "season": 8,
-          "episode": 27
-        },
-        {
-          "name": "068El Señor de Los Cielos 8 068",
-          "filename": "068El Señor de Los Cielos 8 - 068.avi",
-          "sizeGB": 0.3459,
-          "season": 8,
-          "episode": 28
-        },
-        {
-          "name": "069El Señor de Los Cielos 8 069",
-          "filename": "069El Señor de Los Cielos 8 - 069.avi",
-          "sizeGB": 0.3624,
-          "season": 8,
-          "episode": 29
-        },
-        {
-          "name": "070El Señor de Los Cielos 8 070",
-          "filename": "070El Señor de Los Cielos 8 - 070.avi",
-          "sizeGB": 0.3709,
-          "season": 8,
-          "episode": 30
-        },
-        {
-          "name": "071El Señor de Los Cielos 8 071",
-          "filename": "071El Señor de Los Cielos 8 - 071.avi",
-          "sizeGB": 0.3698,
-          "season": 8,
-          "episode": 31
-        },
-        {
-          "name": "072El Señor de Los Cielos 8 072",
-          "filename": "072El Señor de Los Cielos 8 - 072.avi",
-          "sizeGB": 0.3669,
-          "season": 8,
-          "episode": 32
-        },
-        {
-          "name": "073El Señor de Los Cielos 8 073",
-          "filename": "073El Señor de Los Cielos 8 - 073.avi",
-          "sizeGB": 0.3667,
-          "season": 8,
-          "episode": 33
-        },
-        {
-          "name": "074El Señor de Los Cielos 8 074",
-          "filename": "074El Señor de Los Cielos 8 - 074.avi",
-          "sizeGB": 0.3662,
-          "season": 8,
-          "episode": 34
-        },
-        {
-          "name": "075El Señor de Los Cielos 8 075",
-          "filename": "075El Señor de Los Cielos 8 - 075.avi",
-          "sizeGB": 0.3415,
-          "season": 8,
-          "episode": 35
-        },
-        {
-          "name": "076El Señor de Los Cielos 8 076",
-          "filename": "076El Señor de Los Cielos 8 - 076.avi",
-          "sizeGB": 0.37,
-          "season": 8,
-          "episode": 36
-        },
-        {
-          "name": "077El Señor de Los Cielos 8 077",
-          "filename": "077El Señor de Los Cielos 8 - 077.avi",
-          "sizeGB": 0.3783,
-          "season": 8,
-          "episode": 37
-        },
-        {
-          "name": "078El Señor de Los Cielos 8 078",
-          "filename": "078El Señor de Los Cielos 8 - 078.avi",
-          "sizeGB": 0.3681,
-          "season": 8,
-          "episode": 38
-        },
-        {
-          "name": "079El Señor de Los Cielos 8 079",
-          "filename": "079El Señor de Los Cielos 8 - 079.avi",
-          "sizeGB": 0.3695,
-          "season": 8,
-          "episode": 39
-        },
-        {
-          "name": "080El Señor de Los Cielos 8 080",
-          "filename": "080El Señor de Los Cielos 8 - 080.avi",
-          "sizeGB": 0.365,
-          "season": 8,
-          "episode": 40
-        },
-        {
-          "name": "081El Señor de Los Cielos 8 081",
-          "filename": "081El Señor de Los Cielos 8 - 081.avi",
-          "sizeGB": 0.3719,
-          "season": 8,
-          "episode": 41
-        },
-        {
-          "name": "082El Señor de Los Cielos 8 082",
-          "filename": "082El Señor de Los Cielos 8 - 082.avi",
-          "sizeGB": 0.37,
-          "season": 8,
-          "episode": 42
-        },
-        {
-          "name": "083El Señor de Los Cielos 8 083",
-          "filename": "083El Señor de Los Cielos 8 - 083.avi",
-          "sizeGB": 0.3703,
-          "season": 8,
-          "episode": 43
-        },
-        {
-          "name": "084El Señor de Los Cielos 8 084",
-          "filename": "084El Señor de Los Cielos 8 - 084.avi",
-          "sizeGB": 0.3719,
-          "season": 8,
-          "episode": 44
-        },
-        {
-          "name": "085El Señor de Los Cielos 8 085",
-          "filename": "085El Señor de Los Cielos 8 - 085.avi",
-          "sizeGB": 0.372,
-          "season": 8,
-          "episode": 45
-        },
-        {
-          "name": "086El Señor de Los Cielos 8 086",
-          "filename": "086El Señor de Los Cielos 8 - 086.avi",
-          "sizeGB": 0.3681,
-          "season": 8,
-          "episode": 46
-        },
-        {
-          "name": "087El Señor de Los Cielos 8 087",
-          "filename": "087El Señor de Los Cielos 8 - 087.avi",
-          "sizeGB": 0.4326,
-          "season": 8,
-          "episode": 47
-        },
-        {
-          "name": "088El Señor de Los Cielos 8 088",
-          "filename": "088El Señor de Los Cielos 8 - 088 [FINAL] [Corregido].avi",
-          "sizeGB": 0.7175,
-          "season": 8,
-          "episode": 48
-        },
-        {
-          "name": "40El Señor de los Cielos 8 040",
-          "filename": "40El Señor de los Cielos 8  - 040.avi",
-          "sizeGB": 0.3622,
-          "season": 8,
-          "episode": 49
-        },
-        {
-          "name": "41El Señor de los Cielos 8 041",
-          "filename": "41El Señor de los Cielos 8  - 041.avi",
-          "sizeGB": 0.368,
-          "season": 8,
-          "episode": 50
-        },
-        {
-          "name": "El Señor de Los Cielos 001",
-          "filename": "001 El Señor de Los Cielos [T9] - 001.avi",
-          "sizeGB": 0.5568,
-          "season": 9,
-          "episode": 1
-        },
-        {
-          "name": "El Señor de Los Cielos 002",
-          "filename": "002 El Señor de Los Cielos [T9] - 002.avi",
-          "sizeGB": 0.512,
-          "season": 9,
-          "episode": 2
-        },
-        {
-          "name": "El Señor de Los Cielos 003",
-          "filename": "003 El Señor de Los Cielos [T9] - 003.avi",
-          "sizeGB": 0.5109,
-          "season": 9,
-          "episode": 3
-        },
-        {
-          "name": "004El señor de los cielos 9x4",
-          "filename": "004El señor de los cielos 9x4.avi",
-          "sizeGB": 0.4193,
-          "season": 9,
-          "episode": 4
-        },
-        {
-          "name": "El Señor de Los Cielos 005",
-          "filename": "005 El Señor de Los Cielos [T9] - 005.avi",
-          "sizeGB": 0.4161,
-          "season": 9,
-          "episode": 5
-        },
-        {
-          "name": "El Señor de Los Cielos 006",
-          "filename": "006 El Señor de Los Cielos [T9] - 006.avi",
-          "sizeGB": 0.403,
-          "season": 9,
-          "episode": 6
-        },
-        {
-          "name": "El Señor de Los Cielos 007",
-          "filename": "007 El Señor de Los Cielos [T9] - 007.avi",
-          "sizeGB": 0.4116,
-          "season": 9,
-          "episode": 7
-        },
-        {
-          "name": "El Señor de Los Cielos 010",
-          "filename": "010 El Señor de Los Cielos [T9] - 010.avi",
-          "sizeGB": 0.4583,
-          "season": 9,
-          "episode": 8
-        },
-        {
-          "name": "El Señor de Los Cielos 011",
-          "filename": "011 El Señor de Los Cielos [T9] - 011.avi",
-          "sizeGB": 0.4174,
-          "season": 9,
-          "episode": 9
-        },
-        {
-          "name": "El Señor de Los Cielos 012",
-          "filename": "012 El Señor de Los Cielos [T9] - 012.avi",
-          "sizeGB": 0.4184,
-          "season": 9,
-          "episode": 10
-        },
-        {
-          "name": "El Señor de Los Cielos 013",
-          "filename": "013 El Señor de Los Cielos [T9] - 013.avi",
-          "sizeGB": 0.4182,
-          "season": 9,
-          "episode": 11
-        },
-        {
-          "name": "El Señor de Los Cielos 014",
-          "filename": "014 El Señor de Los Cielos [T9] - 014.avi",
-          "sizeGB": 0.4188,
-          "season": 9,
-          "episode": 12
-        },
-        {
-          "name": "015El Señor de Los Cielos 015",
-          "filename": "015El Señor de Los Cielos [T9] - 015 [Corregido].avi",
-          "sizeGB": 0.3698,
-          "season": 9,
-          "episode": 13
-        },
-        {
-          "name": "016El Señor de Los Cielos 016",
-          "filename": "016El Señor de Los Cielos [T9] - 016 [HD].avi",
-          "sizeGB": 0.3675,
-          "season": 9,
-          "episode": 14
-        },
-        {
-          "name": "El Señor de Los Cielos 017",
-          "filename": "017 El Señor de Los Cielos [T9] - 017.avi",
-          "sizeGB": 0.4186,
-          "season": 9,
-          "episode": 15
-        },
-        {
-          "name": "018El Señor de Los Cielos 018",
-          "filename": "018El Señor de Los Cielos [T9] - 018.avi",
-          "sizeGB": 0.4156,
-          "season": 9,
-          "episode": 16
-        },
-        {
-          "name": "El Señor de Los Cielos 019",
-          "filename": "019 El Señor de Los Cielos [T9] - 019.avi",
-          "sizeGB": 0.4194,
-          "season": 9,
-          "episode": 17
-        },
-        {
-          "name": "020El Señor de Los Cielos 020",
-          "filename": "020El Señor de Los Cielos [T9] - 020.avi",
-          "sizeGB": 0.418,
-          "season": 9,
-          "episode": 18
-        },
-        {
-          "name": "021El Señor de Los Cielos 021",
-          "filename": "021El Señor de Los Cielos [T9] - 021.avi",
-          "sizeGB": 0.4186,
-          "season": 9,
-          "episode": 19
-        },
-        {
-          "name": "022El Señor de Los Cielos 022",
-          "filename": "022El Señor de Los Cielos [T9] - 022.avi",
-          "sizeGB": 0.371,
-          "season": 9,
-          "episode": 20
-        },
-        {
-          "name": "El Señor de Los Cielos 023",
-          "filename": "023 El Señor de Los Cielos [T9] - 023 [Corregido].avi",
-          "sizeGB": 0.4145,
-          "season": 9,
-          "episode": 21
-        },
-        {
-          "name": "El Señor de Los Cielos 024",
-          "filename": "024 El Señor de Los Cielos [T9] - 024.avi",
-          "sizeGB": 0.4111,
-          "season": 9,
-          "episode": 22
-        },
-        {
-          "name": "025El Señor de Los Cielos 025",
-          "filename": "025El Señor de Los Cielos [T9] - 025.avi",
-          "sizeGB": 0.3829,
-          "season": 9,
-          "episode": 23
-        },
-        {
-          "name": "El Señor de Los Cielos 026",
-          "filename": "026 El Señor de Los Cielos [T9] - 026.avi",
-          "sizeGB": 0.4113,
-          "season": 9,
-          "episode": 24
-        },
-        {
-          "name": "El Señor de Los Cielos 027",
-          "filename": "027 El Señor de Los Cielos [T9] - 027.avi",
-          "sizeGB": 0.4065,
-          "season": 9,
-          "episode": 25
-        },
-        {
-          "name": "028El Señor de Los Cielos 028",
-          "filename": "028El Señor de Los Cielos [T9] - 028.avi",
-          "sizeGB": 0.3505,
-          "season": 9,
-          "episode": 26
-        },
-        {
-          "name": "029El Señor de Los Cielos 029",
-          "filename": "029El Señor de Los Cielos [T9] - 029.avi",
-          "sizeGB": 0.4193,
-          "season": 9,
-          "episode": 27
-        },
-        {
-          "name": "030El Señor de Los Cielos 030",
-          "filename": "030El Señor de Los Cielos [T9] - 030.avi",
-          "sizeGB": 0.4172,
-          "season": 9,
-          "episode": 28
-        },
-        {
-          "name": "El Señor de Los Cielos 031",
-          "filename": "031 El Señor de Los Cielos [T9] - 031.avi",
-          "sizeGB": 0.4175,
-          "season": 9,
-          "episode": 29
-        },
-        {
-          "name": "El Señor de Los Cielos 032",
-          "filename": "032 El Señor de Los Cielos [T9] - 032.avi",
-          "sizeGB": 0.4121,
-          "season": 9,
-          "episode": 30
-        },
-        {
-          "name": "033El Señor de Los Cielos 033",
-          "filename": "033El Señor de Los Cielos [T9] - 033.avi",
-          "sizeGB": 0.4155,
-          "season": 9,
-          "episode": 31
-        },
-        {
-          "name": "034El Señor de los Cielos 9x034",
-          "filename": "034El Señor de los Cielos 9x034.avi",
-          "sizeGB": 0.4157,
-          "season": 9,
-          "episode": 32
-        },
-        {
-          "name": "035El Señor de los Cielos 9x035",
-          "filename": "035El Señor de los Cielos 9x035.avi",
-          "sizeGB": 0.4177,
-          "season": 9,
-          "episode": 33
-        },
-        {
-          "name": "036El Señor de Los Cielos 036",
-          "filename": "036El Señor de Los Cielos [T9] - 036.avi",
-          "sizeGB": 0.4124,
-          "season": 9,
-          "episode": 34
-        },
-        {
-          "name": "El Señor de Los Cielos 037",
-          "filename": "037 El Señor de Los Cielos [T9] - 037.avi",
-          "sizeGB": 0.418,
-          "season": 9,
-          "episode": 35
-        },
-        {
-          "name": "038El Señor de Los Cielos 038",
-          "filename": "038El Señor de Los Cielos [T9] - 038.avi",
-          "sizeGB": 0.419,
-          "season": 9,
-          "episode": 36
-        },
-        {
-          "name": "El Señor de Los Cielos 039",
-          "filename": "039 El Señor de Los Cielos [T9] - 039.avi",
-          "sizeGB": 0.4164,
-          "season": 9,
-          "episode": 37
-        },
-        {
-          "name": "El Señor de Los Cielos 040",
-          "filename": "040 El Señor de Los Cielos [T9] - 040.avi",
-          "sizeGB": 0.4157,
-          "season": 9,
-          "episode": 38
-        },
-        {
-          "name": "El Señor de Los Cielos 041",
-          "filename": "041 El Señor de Los Cielos [T9] - 041.avi",
-          "sizeGB": 0.4199,
-          "season": 9,
-          "episode": 39
-        },
-        {
-          "name": "El Señor de Los Cielos 042",
-          "filename": "042 El Señor de Los Cielos [T9] - 042.avi",
-          "sizeGB": 0.4016,
-          "season": 9,
-          "episode": 40
-        },
-        {
-          "name": "El Señor de Los Cielos 043",
-          "filename": "043 El Señor de Los Cielos [T9] - 043.avi",
-          "sizeGB": 0.416,
-          "season": 9,
-          "episode": 41
-        },
-        {
-          "name": "El Señor de Los Cielos 044",
-          "filename": "044 El Señor de Los Cielos [T9] - 044.avi",
-          "sizeGB": 0.4159,
-          "season": 9,
-          "episode": 42
-        },
-        {
-          "name": "El Señor de Los Cielos 045",
-          "filename": "045 El Señor de Los Cielos [T9] - 045.avi",
-          "sizeGB": 0.4198,
-          "season": 9,
-          "episode": 43
-        },
-        {
-          "name": "El Señor de Los Cielos 046",
-          "filename": "046 El Señor de Los Cielos [T9] - 046.avi",
-          "sizeGB": 0.4128,
-          "season": 9,
-          "episode": 44
-        },
-        {
-          "name": "047El Señor de Los Cielos 047",
-          "filename": "047El Señor de Los Cielos [T9] - 047.avi",
-          "sizeGB": 0.4181,
-          "season": 9,
-          "episode": 45
-        },
-        {
-          "name": "El Señor de Los Cielos 048",
-          "filename": "048 El Señor de Los Cielos [T9] - 048.avi",
-          "sizeGB": 0.4163,
-          "season": 9,
-          "episode": 46
-        },
-        {
-          "name": "El Señor de Los Cielos 049",
-          "filename": "049 El Señor de Los Cielos [T9] - 049.avi",
-          "sizeGB": 0.4167,
-          "season": 9,
-          "episode": 47
-        },
-        {
-          "name": "El Señor de Los Cielos 050",
-          "filename": "050 El Señor de Los Cielos [T9] - 050.avi",
-          "sizeGB": 0.4107,
-          "season": 9,
-          "episode": 48
-        },
-        {
-          "name": "El Señor de Los Cielos 051",
-          "filename": "051 El Señor de Los Cielos [T9] - 051.avi",
-          "sizeGB": 0.3946,
-          "season": 9,
-          "episode": 49
-        },
-        {
-          "name": "El Señor de Los Cielos 052",
-          "filename": "052 El Señor de Los Cielos [T9] - 052.avi",
-          "sizeGB": 0.4593,
-          "season": 9,
-          "episode": 50
-        },
-        {
-          "name": "053El Señor de Los Cielos 053",
-          "filename": "053El Señor de Los Cielos [T9] - 053 [Corregido].avi",
-          "sizeGB": 0.3481,
-          "season": 9,
-          "episode": 51
-        },
-        {
-          "name": "054El Señor de Los Cielos 054",
-          "filename": "054El Señor de Los Cielos [T9] - 054 [HD].avi",
-          "sizeGB": 0.3486,
-          "season": 9,
-          "episode": 52
-        },
-        {
-          "name": "El Señor de Los Cielos 055",
-          "filename": "055 El Señor de Los Cielos - 055 [HD].avi",
-          "sizeGB": 0.4195,
-          "season": 9,
-          "episode": 53
-        },
-        {
-          "name": "El Señor de Los Cielos 056",
-          "filename": "056 El Señor de Los Cielos [T9] - 056.avi",
-          "sizeGB": 0.4182,
-          "season": 9,
-          "episode": 54
-        },
-        {
-          "name": "El Señor de Los Cielos 057",
-          "filename": "057 El Señor de Los Cielos [T9] - 057 [HD].avi",
-          "sizeGB": 0.4236,
-          "season": 9,
-          "episode": 55
-        },
-        {
-          "name": "El Señor de Los Cielos 058",
-          "filename": "058 El Señor de Los Cielos [T9] - 058.avi",
-          "sizeGB": 0.416,
-          "season": 9,
-          "episode": 56
-        },
-        {
-          "name": "El Señor de Los Cielos 059",
-          "filename": "059 El Señor de Los Cielos [T9] - 059.avi",
-          "sizeGB": 0.4152,
-          "season": 9,
-          "episode": 57
-        },
-        {
-          "name": "El Señor de Los Cielos 060",
-          "filename": "060 El Señor de Los Cielos [T9] - 060.avi",
-          "sizeGB": 0.4167,
-          "season": 9,
-          "episode": 58
-        },
-        {
-          "name": "El Señor de Los Cielos 061",
-          "filename": "061 El Señor de Los Cielos [T9] - 061.avi",
-          "sizeGB": 0.4166,
-          "season": 9,
-          "episode": 59
-        },
-        {
-          "name": "El Señor de Los Cielos 062",
-          "filename": "062 El Señor de Los Cielos [T9] - 062 [HD].avi",
-          "sizeGB": 0.4159,
-          "season": 9,
-          "episode": 60
-        },
-        {
-          "name": "El Señor de Los Cielos 063",
-          "filename": "063 El Señor de Los Cielos [T9] - 063 [HD].avi",
-          "sizeGB": 0.4135,
-          "season": 9,
-          "episode": 61
-        },
-        {
-          "name": "El Señor de Los Cielos 064",
-          "filename": "064 El Señor de Los Cielos [T9] - 064 [HD].avi",
-          "sizeGB": 0.4148,
-          "season": 9,
-          "episode": 62
-        },
-        {
-          "name": "El Señor de Los Cielos 065",
-          "filename": "065 El Señor de Los Cielos [T9] - 065 [HD].avi",
-          "sizeGB": 0.4131,
-          "season": 9,
-          "episode": 63
-        },
-        {
-          "name": "El Señor de Los Cielos 066",
-          "filename": "066 El Señor de Los Cielos [T9] - 066 [HD].avi",
-          "sizeGB": 0.4152,
-          "season": 9,
-          "episode": 64
-        },
-        {
-          "name": "El Señor de Los Cielos 067",
-          "filename": "067 El Señor de Los Cielos [T9] - 067 [HD].avi",
-          "sizeGB": 0.4172,
-          "season": 9,
-          "episode": 65
-        },
-        {
-          "name": "El Señor de Los Cielos 068",
-          "filename": "068 El Señor de Los Cielos [T9] - 068.avi",
-          "sizeGB": 0.408,
-          "season": 9,
-          "episode": 66
-        },
-        {
-          "name": "El Señor de Los Cielos 069",
-          "filename": "069 El Señor de Los Cielos [T9] - 069 [HD].avi",
-          "sizeGB": 0.4159,
-          "season": 9,
-          "episode": 67
-        },
-        {
-          "name": "El Señor de Los Cielos 070",
-          "filename": "070 El Señor de Los Cielos [T9] - 070 [HD].avi",
-          "sizeGB": 0.3708,
-          "season": 9,
-          "episode": 68
-        },
-        {
-          "name": "El Señor de Los Cielos 071",
-          "filename": "071 El Señor de Los Cielos [T9] - 071 [Corregido].avi",
-          "sizeGB": 0.4199,
-          "season": 9,
-          "episode": 69
-        },
-        {
-          "name": "El Señor de Los Cielos 072",
-          "filename": "072 El Señor de Los Cielos [T9] - 072 [HD].avi",
-          "sizeGB": 0.4199,
-          "season": 9,
-          "episode": 70
-        },
-        {
-          "name": "El Señor de Los Cielos 073",
-          "filename": "073 El Señor de Los Cielos [T9] - 073 [Corregido].avi",
-          "sizeGB": 0.4134,
-          "season": 9,
-          "episode": 71
-        },
-        {
-          "name": "El Señor de Los Cielos 074",
-          "filename": "074 El Señor de Los Cielos [T9] - 074 [HD].avi",
-          "sizeGB": 0.4189,
-          "season": 9,
-          "episode": 72
-        },
-        {
-          "name": "El Señor de Los Cielos 075",
-          "filename": "075 El Señor de Los Cielos [T9] - 075 [HD].avi",
-          "sizeGB": 0.4144,
-          "season": 9,
-          "episode": 73
-        },
-        {
-          "name": "El Señor de Los Cielos 076",
-          "filename": "076 El Señor de Los Cielos [T9] - 076 [HD].avi",
-          "sizeGB": 0.3978,
-          "season": 9,
-          "episode": 74
-        },
-        {
-          "name": "El Señor de Los Cielos 077",
-          "filename": "077 El Señor de Los Cielos [T9] - 077 [HD] (NEW).avi",
-          "sizeGB": 0.3363,
-          "season": 9,
-          "episode": 75
-        },
-        {
-          "name": "El Señor de Los Cielos 078",
-          "filename": "078 El Señor de Los Cielos [T9] - 078.avi",
-          "sizeGB": 0.4153,
-          "season": 9,
-          "episode": 76
-        },
-        {
-          "name": "El Señor de Los Cielos 079",
-          "filename": "079 El Señor de Los Cielos [T9] - 079 [HD].avi",
-          "sizeGB": 0.4153,
-          "season": 9,
-          "episode": 77
-        },
-        {
-          "name": "El Señor de Los Cielos 080",
-          "filename": "080 El Señor de Los Cielos [T9] - 080 [HD].avi",
-          "sizeGB": 0.4154,
-          "season": 9,
-          "episode": 78
-        },
-        {
-          "name": "El Señor de Los Cielos 081",
-          "filename": "081 El Señor de Los Cielos [T9] - 081 [HD].avi",
-          "sizeGB": 0.4137,
-          "season": 9,
-          "episode": 79
-        },
-        {
-          "name": "El Señor de Los Cielos 082",
-          "filename": "082 El Señor de Los Cielos [T9] - 082 [HD].avi",
-          "sizeGB": 0.415,
-          "season": 9,
-          "episode": 80
-        },
-        {
-          "name": "El Señor de Los Cielos 083",
-          "filename": "083 El Señor de Los Cielos [T9] - 083 [HD].avi",
-          "sizeGB": 0.4167,
-          "season": 9,
-          "episode": 81
-        },
-        {
-          "name": "El Señor de Los Cielos 084",
-          "filename": "084 El Señor de Los Cielos [T9] - 084 [HD].avi",
-          "sizeGB": 0.4154,
-          "season": 9,
-          "episode": 82
-        },
-        {
-          "name": "El Señor de Los Cielos 085",
-          "filename": "085 El Señor de Los Cielos [T9] - 085.avi",
-          "sizeGB": 0.3819,
-          "season": 9,
-          "episode": 83
-        },
-        {
-          "name": "El Señor de Los Cielos 086",
-          "filename": "086 El Señor de Los Cielos [T9] - 086 [HD].avi",
-          "sizeGB": 0.419,
-          "season": 9,
-          "episode": 84
-        },
-        {
-          "name": "El Señor de Los Cielos 087",
-          "filename": "087 El Señor de Los Cielos [T9] - 087 [HD].avi",
-          "sizeGB": 0.4069,
-          "season": 9,
-          "episode": 85
-        },
-        {
-          "name": "El Señor de Los Cielos 088",
-          "filename": "088 El Señor de Los Cielos [T9] - 088 [HD].avi",
-          "sizeGB": 0.3844,
-          "season": 9,
-          "episode": 86
-        },
-        {
-          "name": "El Señor de Los Cielos 089",
-          "filename": "089 El Señor de Los Cielos [T9] - 089 [HD].avi",
-          "sizeGB": 0.4148,
-          "season": 9,
-          "episode": 87
-        },
-        {
-          "name": "08El Señor de Los Cielos 008",
-          "filename": "08El Señor de Los Cielos [T9] - 008.avi",
-          "sizeGB": 0.5161,
-          "season": 9,
-          "episode": 88
-        },
-        {
-          "name": "El Señor de Los Cielos 090",
-          "filename": "090 El Señor de Los Cielos [T9] - 090 [HD].avi",
-          "sizeGB": 0.4145,
-          "season": 9,
-          "episode": 89
-        },
-        {
-          "name": "El Señor de Los Cielos 091",
-          "filename": "091 El Señor de Los Cielos [T9] - 091 [HD].avi",
-          "sizeGB": 0.4227,
-          "season": 9,
-          "episode": 90
-        },
-        {
-          "name": "El Señor de Los Cielos 092",
-          "filename": "092 El Señor de Los Cielos [T9] - 092 [HD].avi",
-          "sizeGB": 0.4157,
-          "season": 9,
-          "episode": 91
-        },
-        {
-          "name": "El Señor de Los Cielos 094",
-          "filename": "094 El Señor de Los Cielos [T9] - 094 [HD] [FINAL].avi",
-          "sizeGB": 0.8301,
-          "season": 9,
-          "episode": 92
-        },
-        {
-          "name": "EL Señor de Los Cielos 10 020",
-          "filename": "EL Señor de Los Cielos 10 - 020.mp4",
-          "sizeGB": 0.418,
-          "season": 10,
-          "episode": 1
-        },
-        {
-          "name": "El Señor de Los Cielos 10 001",
-          "filename": "El Señor de Los Cielos 10 - 001.mp4",
-          "sizeGB": 0.648,
-          "season": 10,
-          "episode": 2
-        },
-        {
-          "name": "El Señor de Los Cielos 10 002",
-          "filename": "El Señor de Los Cielos 10 - 002.mp4",
-          "sizeGB": 0.5924,
-          "season": 10,
-          "episode": 3
-        },
-        {
-          "name": "El Señor de Los Cielos 10 003",
-          "filename": "El Señor de Los Cielos 10 - 003.mp4",
-          "sizeGB": 0.5911,
-          "season": 10,
-          "episode": 4
-        },
-        {
-          "name": "El Señor de Los Cielos 10 004",
-          "filename": "El Señor de Los Cielos 10 - 004.mp4",
-          "sizeGB": 0.1701,
-          "season": 10,
-          "episode": 5
-        },
-        {
-          "name": "El Señor de Los Cielos 10 005",
-          "filename": "El Señor de Los Cielos 10 - 005.mp4",
-          "sizeGB": 0.1597,
-          "season": 10,
-          "episode": 6
-        },
-        {
-          "name": "El Señor de Los Cielos 10 006",
-          "filename": "El Señor de Los Cielos 10 - 006.mp4",
-          "sizeGB": 0.1426,
-          "season": 10,
-          "episode": 7
-        },
-        {
-          "name": "El Señor de Los Cielos 10 007",
-          "filename": "El Señor de Los Cielos 10 - 007.mp4",
-          "sizeGB": 0.1246,
-          "season": 10,
-          "episode": 8
-        },
-        {
-          "name": "El Señor de Los Cielos 10 008",
-          "filename": "El Señor de Los Cielos 10 - 008.mp4",
-          "sizeGB": 0.1298,
-          "season": 10,
-          "episode": 9
-        },
-        {
-          "name": "El Señor de Los Cielos 10 009",
-          "filename": "El Señor de Los Cielos 10 - 009.mp4",
-          "sizeGB": 0.1731,
-          "season": 10,
-          "episode": 10
-        },
-        {
-          "name": "El Señor de Los Cielos 10 010",
-          "filename": "El Señor de Los Cielos 10 - 010.mp4",
-          "sizeGB": 0.142,
-          "season": 10,
-          "episode": 11
-        },
-        {
-          "name": "El Señor de Los Cielos 10 011",
-          "filename": "El Señor de Los Cielos 10 - 011.mp4",
-          "sizeGB": 0.4847,
-          "season": 10,
-          "episode": 12
-        },
-        {
-          "name": "El Señor de Los Cielos 10 012",
-          "filename": "El Señor de Los Cielos 10 - 012.mp4",
-          "sizeGB": 0.1276,
-          "season": 10,
-          "episode": 13
-        },
-        {
-          "name": "El Señor de Los Cielos 10 013",
-          "filename": "El Señor de Los Cielos 10 - 013.mp4",
-          "sizeGB": 0.4823,
-          "season": 10,
-          "episode": 14
-        },
-        {
-          "name": "El Señor de Los Cielos 10 014",
-          "filename": "El Señor de Los Cielos 10 - 014.mp4",
-          "sizeGB": 0.1401,
-          "season": 10,
-          "episode": 15
-        },
-        {
-          "name": "El Señor de Los Cielos 10 015",
-          "filename": "El Señor de Los Cielos 10 - 015.mp4",
-          "sizeGB": 0.1549,
-          "season": 10,
-          "episode": 16
-        },
-        {
-          "name": "El Señor de Los Cielos 10 016",
-          "filename": "El Señor de Los Cielos 10 - 016.mp4",
-          "sizeGB": 0.4831,
-          "season": 10,
-          "episode": 17
-        },
-        {
-          "name": "El Señor de Los Cielos 10 017",
-          "filename": "El Señor de Los Cielos 10 - 017.mp4",
-          "sizeGB": 0.7899,
-          "season": 10,
-          "episode": 18
-        },
-        {
-          "name": "El Señor de Los Cielos 10 018",
-          "filename": "El Señor de Los Cielos 10 - 018.mp4",
-          "sizeGB": 0.1567,
-          "season": 10,
-          "episode": 19
-        },
-        {
-          "name": "El Señor de Los Cielos 10 019",
-          "filename": "El Señor de Los Cielos 10 - 019.mp4",
-          "sizeGB": 0.418,
-          "season": 10,
-          "episode": 20
-        },
-        {
-          "name": "El Señor de Los Cielos 10 021",
-          "filename": "El Señor de Los Cielos 10 - 021.mp4",
-          "sizeGB": 0.3742,
-          "season": 10,
-          "episode": 21
-        },
-        {
-          "name": "El Señor de Los Cielos 10 022",
-          "filename": "El Señor de Los Cielos 10 - 022.mp4",
-          "sizeGB": 0.3715,
-          "season": 10,
-          "episode": 22
-        },
-        {
-          "name": "El Señor de Los Cielos 10 023",
-          "filename": "El Señor de Los Cielos 10 - 023.mp4",
-          "sizeGB": 0.1257,
-          "season": 10,
-          "episode": 23
-        },
-        {
-          "name": "El Señor de Los Cielos 10 024",
-          "filename": "El Señor de Los Cielos 10 - 024.mp4",
-          "sizeGB": 0.4173,
-          "season": 10,
-          "episode": 24
-        },
-        {
-          "name": "El Señor de Los Cielos 10 025",
-          "filename": "El Señor de Los Cielos 10 - 025.mp4",
-          "sizeGB": 0.3804,
-          "season": 10,
-          "episode": 25
-        },
-        {
-          "name": "El Señor de Los Cielos 10 026",
-          "filename": "El Señor de Los Cielos 10 - 026.mp4",
-          "sizeGB": 0.3719,
-          "season": 10,
-          "episode": 26
-        },
-        {
-          "name": "El Señor de Los Cielos 10 027",
-          "filename": "El Señor de Los Cielos 10 - 027.mp4",
-          "sizeGB": 0.1515,
-          "season": 10,
-          "episode": 27
-        },
-        {
-          "name": "El Señor de Los Cielos 10 028",
-          "filename": "El Señor de Los Cielos 10 - 028.mp4",
-          "sizeGB": 0.42,
-          "season": 10,
-          "episode": 28
-        },
-        {
-          "name": "El Señor de Los Cielos 10 029",
-          "filename": "El Señor de Los Cielos 10 - 029.mp4",
-          "sizeGB": 0.3704,
-          "season": 10,
-          "episode": 29
-        },
-        {
-          "name": "El Señor de Los Cielos 10 030",
-          "filename": "El Señor de Los Cielos 10 - 030.mp4",
-          "sizeGB": 0.4189,
-          "season": 10,
-          "episode": 30
-        },
-        {
-          "name": "El Señor de Los Cielos 10 031",
-          "filename": "El Señor de Los Cielos 10 - 031.mp4",
-          "sizeGB": 0.3747,
-          "season": 10,
-          "episode": 31
-        },
-        {
-          "name": "El Señor de Los Cielos 10 032",
-          "filename": "El Señor de Los Cielos 10 - 032.mp4",
-          "sizeGB": 0.3708,
-          "season": 10,
-          "episode": 32
-        },
-        {
-          "name": "El Señor de Los Cielos 10 033",
-          "filename": "El Señor de Los Cielos 10 - 033.mp4",
-          "sizeGB": 0.7964,
-          "season": 10,
-          "episode": 33
-        },
-        {
-          "name": "El Señor de Los Cielos 10 034",
-          "filename": "El Señor de Los Cielos 10 - 034.mp4",
-          "sizeGB": 0.1414,
-          "season": 10,
-          "episode": 34
-        },
-        {
-          "name": "El Señor de Los Cielos 10 035",
-          "filename": "El Señor de Los Cielos 10 - 035.mp4",
-          "sizeGB": 0.1222,
-          "season": 10,
-          "episode": 35
-        },
-        {
-          "name": "El Señor de Los Cielos 10 036",
-          "filename": "El Señor de Los Cielos 10 - 036.mp4",
-          "sizeGB": 0.3726,
-          "season": 10,
-          "episode": 36
-        },
-        {
-          "name": "El Señor de Los Cielos 10 037",
-          "filename": "El Señor de Los Cielos 10 - 037.mp4",
-          "sizeGB": 0.3711,
-          "season": 10,
-          "episode": 37
-        },
-        {
-          "name": "El Señor de Los Cielos 10 038",
-          "filename": "El Señor de Los Cielos 10 - 038.mp4",
-          "sizeGB": 0.4843,
-          "season": 10,
-          "episode": 38
-        },
-        {
-          "name": "El Señor de Los Cielos 10 039",
-          "filename": "El Señor de Los Cielos 10 - 039.mp4",
-          "sizeGB": 0.1689,
-          "season": 10,
-          "episode": 39
-        },
-        {
-          "name": "El Señor de Los Cielos 10 040",
-          "filename": "El Señor de Los Cielos 10 - 040.mp4",
-          "sizeGB": 0.3721,
-          "season": 10,
-          "episode": 40
-        },
-        {
-          "name": "El Señor de Los Cielos 10 041",
-          "filename": "El Señor de Los Cielos 10 - 041.mp4",
-          "sizeGB": 0.0756,
-          "season": 10,
-          "episode": 41
-        },
-        {
-          "name": "El Señor de Los Cielos 10 042",
-          "filename": "El Señor de Los Cielos 10 - 042.mp4",
-          "sizeGB": 0.1395,
-          "season": 10,
-          "episode": 42
-        },
-        {
-          "name": "El Señor de Los Cielos 10 043",
-          "filename": "El Señor de Los Cielos 10 - 043.mp4",
-          "sizeGB": 0.2682,
-          "season": 10,
-          "episode": 43
-        },
-        {
-          "name": "El Señor de Los Cielos 10 044",
-          "filename": "El Señor de Los Cielos 10 - 044.mp4",
-          "sizeGB": 0.2104,
-          "season": 10,
-          "episode": 44
-        },
-        {
-          "name": "El Señor de Los Cielos 10 045",
-          "filename": "El Señor de Los Cielos 10 - 045.mp4",
-          "sizeGB": 0.4108,
-          "season": 10,
-          "episode": 45
-        },
-        {
-          "name": "El Señor de Los Cielos 10 046",
-          "filename": "El Señor de Los Cielos 10 - 046.mp4",
-          "sizeGB": 0.3704,
-          "season": 10,
-          "episode": 46
-        },
-        {
-          "name": "El Señor de Los Cielos 10 047",
-          "filename": "El Señor de Los Cielos 10 - 047.mp4",
-          "sizeGB": 0.3709,
-          "season": 10,
-          "episode": 47
-        },
-        {
-          "name": "El Señor de Los Cielos 10 048",
-          "filename": "El Señor de Los Cielos 10 - 048.mp4",
-          "sizeGB": 0.3753,
-          "season": 10,
-          "episode": 48
-        },
-        {
-          "name": "El Señor de Los Cielos 10 049",
-          "filename": "El Señor de Los Cielos 10 - 049.mp4",
-          "sizeGB": 0.3718,
-          "season": 10,
-          "episode": 49
-        },
-        {
-          "name": "El Señor de Los Cielos 10 050",
-          "filename": "El Señor de Los Cielos 10 - 050.mp4",
-          "sizeGB": 0.3738,
-          "season": 10,
-          "episode": 50
-        },
-        {
-          "name": "El Señor de Los Cielos 10 051",
-          "filename": "El Señor de Los Cielos 10 - 051.mp4",
-          "sizeGB": 0.3728,
-          "season": 10,
-          "episode": 51
-        },
-        {
-          "name": "El Señor de Los Cielos 10 052",
-          "filename": "El Señor de Los Cielos 10 - 052.mp4",
-          "sizeGB": 0.4849,
-          "season": 10,
-          "episode": 52
-        },
-        {
-          "name": "El Señor de Los Cielos 10 053",
-          "filename": "El Señor de Los Cielos 10 - 053.mp4",
-          "sizeGB": 0.2677,
-          "season": 10,
-          "episode": 53
-        },
-        {
-          "name": "El Señor de Los Cielos 10 054",
-          "filename": "El Señor de Los Cielos 10 - 054.mp4",
-          "sizeGB": 0.2688,
-          "season": 10,
-          "episode": 54
-        },
-        {
-          "name": "El Señor de Los Cielos 10 055",
-          "filename": "El Señor de Los Cielos 10 - 055.mp4",
-          "sizeGB": 0.2357,
-          "season": 10,
-          "episode": 55
-        },
-        {
-          "name": "El Señor de Los Cielos 10 056",
-          "filename": "El Señor de Los Cielos 10 - 056.mp4",
-          "sizeGB": 0.2702,
-          "season": 10,
-          "episode": 56
-        },
-        {
-          "name": "El Señor de Los Cielos 10 057",
-          "filename": "El Señor de Los Cielos 10 - 057.mp4",
-          "sizeGB": 0.2713,
-          "season": 10,
-          "episode": 57
-        },
-        {
-          "name": "El Señor de Los Cielos 10 058",
-          "filename": "El Señor de Los Cielos 10 - 058.mp4",
-          "sizeGB": 0.4026,
-          "season": 10,
-          "episode": 58
-        },
-        {
-          "name": "El Señor de Los Cielos 10 059",
-          "filename": "El Señor de Los Cielos 10 - 059.mp4",
-          "sizeGB": 0.3738,
-          "season": 10,
-          "episode": 59
-        },
-        {
-          "name": "El Señor de Los Cielos 10 060",
-          "filename": "El Señor de Los Cielos 10 - 060.mp4",
-          "sizeGB": 0.3722,
-          "season": 10,
-          "episode": 60
-        },
-        {
-          "name": "El Señor de Los Cielos 10 061",
-          "filename": "El Señor de Los Cielos 10 - 061.mp4",
-          "sizeGB": 0.3731,
-          "season": 10,
-          "episode": 61
-        },
-        {
-          "name": "El Señor de Los Cielos 10 062",
-          "filename": "El Señor de Los Cielos 10 - 062.mp4",
-          "sizeGB": 0.4883,
-          "season": 10,
-          "episode": 62
-        },
-        {
-          "name": "El Señor de Los Cielos 10 063",
-          "filename": "El Señor de Los Cielos 10 - 063.mp4",
-          "sizeGB": 0.4825,
-          "season": 10,
-          "episode": 63
-        },
-        {
-          "name": "El Señor de Los Cielos 10 064",
-          "filename": "El Señor de Los Cielos 10 - 064.mp4",
-          "sizeGB": 0.4833,
-          "season": 10,
-          "episode": 64
-        },
-        {
-          "name": "El Señor de Los Cielos 10 065",
-          "filename": "El Señor de Los Cielos 10 - 065.mp4",
-          "sizeGB": 0.453,
-          "season": 10,
-          "episode": 65
-        },
-        {
-          "name": "El Señor de Los Cielos 10 066",
-          "filename": "El Señor de Los Cielos 10 - 066.mp4",
-          "sizeGB": 0.787,
-          "season": 10,
-          "episode": 66
-        },
-        {
-          "name": "El Señor de Los Cielos 10 067",
-          "filename": "El Señor de Los Cielos 10 - 067.mp4",
-          "sizeGB": 0.481,
-          "season": 10,
-          "episode": 67
-        }
-      ],
-      "seasonsData": [
-        {
-          "number": 8,
-          "episodes": 50
-        },
-        {
-          "number": 9,
-          "episodes": 92
-        },
-        {
-          "number": 10,
-          "episodes": 67
-        }
-      ],
-      "seasons": 3,
-      "episodes": 209
     },
     {
       "id": "auto-5d1de77596f0",
