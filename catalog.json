@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "auto-0a14ba4b9d5e",
+      "title": "Metal Family",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Subtitulado",
+      "sizeGB": 0.68,
+      "status": "En emisión",
+      "synopsis": "Metal Family sigue la vida cotidiana de Glam y Victoria, dos fans del metal que se enamoraron y tuvieron dos hijos juntos, Dee y Heavy.",
+      "cover": "images/auto-0a14ba4b9d5e.jpg",
+      "tags": [
+        "Recomendados",
+        "Novedades"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "MTFM S01E06",
+          "filename": "MTFM.S01E06.mp4",
+          "sizeGB": 0.0727,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "MTFM S01E07",
+          "filename": "MTFM.S01E07.mp4",
+          "sizeGB": 0.0548,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "MTFM S01E08",
+          "filename": "MTFM.S01E08.mp4",
+          "sizeGB": 0.0648,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "MTFM S01E09",
+          "filename": "MTFM.S01E09.mp4",
+          "sizeGB": 0.1366,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "MTFM S01E10",
+          "filename": "MTFM.S01E10.mp4",
+          "sizeGB": 0.1012,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "MTFM S02E01",
+          "filename": "MTFM.S02E01.mp4",
+          "sizeGB": 0.0699,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "MTFM S02E03",
+          "filename": "MTFM.S02E03.mp4",
+          "sizeGB": 0.1816,
+          "season": 2,
+          "episode": 2
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 5
+        },
+        {
+          "number": 2,
+          "episodes": 2
+        }
+      ],
+      "seasons": 2,
+      "episodes": 7
+    },
+    {
       "id": "auto-5cee2a088663",
       "title": "Chainsaw Man",
       "category": "series",
@@ -3779,6 +3859,362 @@
       "episodes": 49
     },
     {
+      "id": "auto-81c23987e5bd",
+      "title": "Ben 10: Fuerza Alienigena",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 6.72,
+      "status": "Finalizada",
+      "synopsis": "Alien Force es una secuela de la popular serie Ben 10, es transmitida, al igual que la serie original, por Cartoon Network. Se desarrolla 5 años en el futuro, tendrá que salvar al mundo otra vez, pero con su Omnitrix recalibrado (el mismo aparato cambia de forma al estar de nuevo unido a su dueño). El mundo sera invadido por unos nuevos enemigos, los DNAliens , quienes secuestran al abuelo, pero Ben contara con la ayuda de su prima Gwen, cuyas habilidades mágicas regresaron, y de Kevin Levin, un viejo enemigo que se le unirá a Ben, ahora puede controlar sus poderes y los hijos de los Plomeros también ayudaran a controlar esta invasión, entre ellos un Pyronita (la raza alienígena a la que pertenece la forma de Fuego de Ben)",
+      "cover": "images/auto-81c23987e5bd.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "1x01",
+          "filename": "1x01.mp4",
+          "sizeGB": 0.1202,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "1x02",
+          "filename": "1x02.mp4",
+          "sizeGB": 0.148,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "1x03",
+          "filename": "1x03.mp4",
+          "sizeGB": 0.185,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "1x04",
+          "filename": "1x04.mp4",
+          "sizeGB": 0.1209,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "1x05",
+          "filename": "1x05.mp4",
+          "sizeGB": 0.1544,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "1x06",
+          "filename": "1x06.mp4",
+          "sizeGB": 0.1671,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "1x07",
+          "filename": "1x07.mp4",
+          "sizeGB": 0.1367,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "name": "1x08",
+          "filename": "1x08.mp4",
+          "sizeGB": 0.1188,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "name": "1x09",
+          "filename": "1x09.mp4",
+          "sizeGB": 0.1256,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "1x10",
+          "filename": "1x10.mp4",
+          "sizeGB": 0.1612,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "1x11",
+          "filename": "1x11.mp4",
+          "sizeGB": 0.1386,
+          "season": 1,
+          "episode": 11
+        },
+        {
+          "name": "1x12",
+          "filename": "1x12.mp4",
+          "sizeGB": 0.1396,
+          "season": 1,
+          "episode": 12
+        },
+        {
+          "name": "1x13",
+          "filename": "1x13.mp4",
+          "sizeGB": 0.1329,
+          "season": 1,
+          "episode": 13
+        },
+        {
+          "name": "2x01",
+          "filename": "2x01.mp4",
+          "sizeGB": 0.1474,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "name": "2x02",
+          "filename": "2x02.mp4",
+          "sizeGB": 0.1708,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "name": "2x03",
+          "filename": "2x03.mp4",
+          "sizeGB": 0.1293,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "name": "2x04",
+          "filename": "2x04.mp4",
+          "sizeGB": 0.1229,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "name": "2x05",
+          "filename": "2x05.mp4",
+          "sizeGB": 0.1512,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "name": "2x06",
+          "filename": "2x06.mp4",
+          "sizeGB": 0.1366,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "name": "2x07",
+          "filename": "2x07.mp4",
+          "sizeGB": 0.1202,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "name": "2x08",
+          "filename": "2x08.mp4",
+          "sizeGB": 0.183,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "name": "2x09",
+          "filename": "2x09.mp4",
+          "sizeGB": 0.1382,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "name": "2x10",
+          "filename": "2x10.mp4",
+          "sizeGB": 0.1535,
+          "season": 2,
+          "episode": 10
+        },
+        {
+          "name": "2x11",
+          "filename": "2x11.mp4",
+          "sizeGB": 0.1361,
+          "season": 2,
+          "episode": 11
+        },
+        {
+          "name": "2x12",
+          "filename": "2x12.mp4",
+          "sizeGB": 0.1789,
+          "season": 2,
+          "episode": 12
+        },
+        {
+          "name": "2x13",
+          "filename": "2x13.mp4",
+          "sizeGB": 0.1651,
+          "season": 2,
+          "episode": 13
+        },
+        {
+          "name": "3x01",
+          "filename": "3x01.mp4",
+          "sizeGB": 0.1683,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "name": "3x02",
+          "filename": "3x02.mp4",
+          "sizeGB": 0.182,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "name": "3x03",
+          "filename": "3x03.mp4",
+          "sizeGB": 0.1495,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "name": "3x04",
+          "filename": "3x04.mp4",
+          "sizeGB": 0.1495,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "name": "3x05",
+          "filename": "3x05.mp4",
+          "sizeGB": 0.1561,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "name": "3x06",
+          "filename": "3x06.mp4",
+          "sizeGB": 0.1134,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "name": "3x07",
+          "filename": "3x07.mp4",
+          "sizeGB": 0.1677,
+          "season": 3,
+          "episode": 7
+        },
+        {
+          "name": "3x08",
+          "filename": "3x08.mp4",
+          "sizeGB": 0.145,
+          "season": 3,
+          "episode": 8
+        },
+        {
+          "name": "3x09",
+          "filename": "3x09.mp4",
+          "sizeGB": 0.1308,
+          "season": 3,
+          "episode": 9
+        },
+        {
+          "name": "3x10",
+          "filename": "3x10.mp4",
+          "sizeGB": 0.1373,
+          "season": 3,
+          "episode": 10
+        },
+        {
+          "name": "3x11",
+          "filename": "3x11.mp4",
+          "sizeGB": 0.1545,
+          "season": 3,
+          "episode": 11
+        },
+        {
+          "name": "3x12",
+          "filename": "3x12.mp4",
+          "sizeGB": 0.1421,
+          "season": 3,
+          "episode": 12
+        },
+        {
+          "name": "3x13",
+          "filename": "3x13.mp4",
+          "sizeGB": 0.1387,
+          "season": 3,
+          "episode": 13
+        },
+        {
+          "name": "3x14",
+          "filename": "3x14.mp4",
+          "sizeGB": 0.1697,
+          "season": 3,
+          "episode": 14
+        },
+        {
+          "name": "3x15",
+          "filename": "3x15.mp4",
+          "sizeGB": 0.1127,
+          "season": 3,
+          "episode": 15
+        },
+        {
+          "name": "3x16",
+          "filename": "3x16.mp4",
+          "sizeGB": 0.1353,
+          "season": 3,
+          "episode": 16
+        },
+        {
+          "name": "3x17",
+          "filename": "3x17.mp4",
+          "sizeGB": 0.1551,
+          "season": 3,
+          "episode": 17
+        },
+        {
+          "name": "3x18",
+          "filename": "3x18.mp4",
+          "sizeGB": 0.1476,
+          "season": 3,
+          "episode": 18
+        },
+        {
+          "name": "3x19",
+          "filename": "3x19.mp4",
+          "sizeGB": 0.1199,
+          "season": 3,
+          "episode": 19
+        },
+        {
+          "name": "3x20",
+          "filename": "3x20.mp4",
+          "sizeGB": 0.1591,
+          "season": 3,
+          "episode": 20
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 13
+        },
+        {
+          "number": 2,
+          "episodes": 13
+        },
+        {
+          "number": 3,
+          "episodes": 20
+        }
+      ],
+      "seasons": 3,
+      "episodes": 46
+    },
+    {
       "id": "auto-a9ae2c5c81ed",
       "title": "Dragon Occidental",
       "category": "series",
@@ -4905,6 +5341,123 @@
       ],
       "seasons": 3,
       "episodes": 24
+    },
+    {
+      "id": "auto-6c0a872bec5c",
+      "title": "Teen Titans",
+      "category": "series",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 1.91,
+      "status": "Finalizada",
+      "synopsis": "Adaptación de los cómics de DC. La serie habla del equipo formado por los superhéroes adolescentes Robin, Cyborg, Raven, Starfire, Chico Bestia (Beast Boy) y Terra (ésta última siendo parte del equipo sólo por un breve tiempo). El equipo tiene sus cuarteles generales en la Torre Titán (un edificio con forma de T) y defienden Jump City, una ciudad que tiene un vago parecido con San Francisco y se supone está en la costa oeste de Estados Unidos.",
+      "cover": "images/auto-6c0a872bec5c.jpg",
+      "tags": [
+        "Recomendados"
+      ],
+      "stock": true,
+      "completa": false,
+      "files": [
+        {
+          "name": "1x02 Serieslan com",
+          "filename": "1x02 - Serieslan.com.mp4",
+          "sizeGB": 0.1423,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "name": "1x03 Serieslan com",
+          "filename": "1x03 - Serieslan.com.mp4",
+          "sizeGB": 0.1287,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "name": "1x04 Serieslan com",
+          "filename": "1x04 - Serieslan.com.mp4",
+          "sizeGB": 0.156,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "name": "1x05 Serieslan com",
+          "filename": "1x05 - Serieslan.com.mp4",
+          "sizeGB": 0.1554,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "name": "1x06 Serieslan com",
+          "filename": "1x06 - Serieslan.com.mp4",
+          "sizeGB": 0.1408,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "name": "1x07 Serieslan com",
+          "filename": "1x07 - Serieslan.com.mp4",
+          "sizeGB": 0.1463,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "name": "1x08 Serieslan com",
+          "filename": "1x08 - Serieslan.com.mp4",
+          "sizeGB": 0.1693,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "name": "1x09 Serieslan com",
+          "filename": "1x09 - Serieslan.com.mp4",
+          "sizeGB": 0.1319,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "name": "1x1",
+          "filename": "1x1.mp4",
+          "sizeGB": 0.1572,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "name": "1x10 Serieslan com",
+          "filename": "1x10 - Serieslan.com.mp4",
+          "sizeGB": 0.1662,
+          "season": 1,
+          "episode": 10
+        },
+        {
+          "name": "1x11 Serieslan com",
+          "filename": "1x11 - Serieslan.com.mp4",
+          "sizeGB": 0.151,
+          "season": 1,
+          "episode": 11
+        },
+        {
+          "name": "1x12 Serieslan com",
+          "filename": "1x12 - Serieslan.com.mp4",
+          "sizeGB": 0.1294,
+          "season": 1,
+          "episode": 12
+        },
+        {
+          "name": "1x13 Serieslan com",
+          "filename": "1x13 - Serieslan.com.mp4",
+          "sizeGB": 0.1362,
+          "season": 1,
+          "episode": 13
+        }
+      ],
+      "seasonsData": [
+        {
+          "number": 1,
+          "episodes": 13
+        }
+      ],
+      "seasons": 1,
+      "episodes": 13
     },
     {
       "id": "auto-17fbc85705e2",
@@ -8754,7 +9307,7 @@
       "category": "series",
       "genre": "Anime",
       "dubbing": "Castellano",
-      "sizeGB": 5.37,
+      "sizeGB": 5.22,
       "status": "Finalizada",
       "synopsis": "El doctor Kenzo Tenma es un prometedor neurocirujano japonés que ejerce en el Eisler Memorial Hospital de Dusseldorf. Lo tiene todo en la vida; un trabajo que le apasiona y en el que demuestra una habilidad increíble, y una novia rica y guapa. Sin embargo, un día decide ignorar una orden de su superior y salva a un niño desconocido en lugar de la vida del alcalde de la ciudad. Como consecuencia de esto pierde su privilegiado trabajo y a su novia. Poco después, los médicos que lo destituyeron aparecen muertos y él se convierte en principal sospechoso. Tenma está dispuesto a llegar hasta el fondo de éstas y otras muertes e investigar la verdad sobre el monstruo que hay detrás de todo el asunto.",
       "cover": "images/auto-eb083fe015b1.jpg",
@@ -8762,7 +9315,7 @@
         "Recomendados"
       ],
       "stock": true,
-      "completa": false,
+      "completa": true,
       "files": [
         {
           "name": "01",
@@ -8905,378 +9458,371 @@
           "episode": 20
         },
         {
-          "name": "21",
-          "filename": "21.mp4",
-          "sizeGB": 0.0941,
-          "season": 1,
-          "episode": 21
-        },
-        {
           "name": "22",
           "filename": "22.mp4",
           "sizeGB": 0.0692,
           "season": 1,
-          "episode": 22
+          "episode": 21
         },
         {
           "name": "23",
           "filename": "23.mp4",
           "sizeGB": 0.0868,
           "season": 1,
-          "episode": 23
+          "episode": 22
         },
         {
           "name": "24",
           "filename": "24.mp4",
           "sizeGB": 0.077,
           "season": 1,
-          "episode": 24
+          "episode": 23
         },
         {
           "name": "25",
           "filename": "25.mp4",
           "sizeGB": 0.0765,
           "season": 1,
-          "episode": 25
+          "episode": 24
         },
         {
           "name": "26",
           "filename": "26.mp4",
           "sizeGB": 0.076,
           "season": 1,
-          "episode": 26
+          "episode": 25
         },
         {
           "name": "27",
           "filename": "27.mp4",
           "sizeGB": 0.0666,
           "season": 1,
-          "episode": 27
+          "episode": 26
         },
         {
           "name": "29",
           "filename": "29.mp4",
           "sizeGB": 0.0697,
           "season": 1,
-          "episode": 28
+          "episode": 27
         },
         {
           "name": "30",
           "filename": "30.mp4",
           "sizeGB": 0.0789,
           "season": 1,
-          "episode": 29
+          "episode": 28
         },
         {
           "name": "31",
           "filename": "31.mp4",
           "sizeGB": 0.0585,
           "season": 1,
-          "episode": 30
+          "episode": 29
         },
         {
           "name": "32",
           "filename": "32.mp4",
           "sizeGB": 0.0843,
           "season": 1,
-          "episode": 31
+          "episode": 30
         },
         {
           "name": "33",
           "filename": "33.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0842,
           "season": 1,
-          "episode": 32
+          "episode": 31
         },
         {
           "name": "34",
           "filename": "34.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.076,
           "season": 1,
-          "episode": 33
+          "episode": 32
         },
         {
           "name": "35",
           "filename": "35.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0738,
           "season": 1,
-          "episode": 34
+          "episode": 33
         },
         {
           "name": "36",
           "filename": "36.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0732,
           "season": 1,
-          "episode": 35
+          "episode": 34
         },
         {
           "name": "37",
           "filename": "37.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0821,
           "season": 1,
-          "episode": 36
+          "episode": 35
         },
         {
           "name": "38",
           "filename": "38.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0879,
           "season": 1,
-          "episode": 37
+          "episode": 36
         },
         {
           "name": "39",
           "filename": "39.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0686,
           "season": 1,
-          "episode": 38
+          "episode": 37
         },
         {
           "name": "40",
           "filename": "40.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.08,
           "season": 1,
-          "episode": 39
+          "episode": 38
         },
         {
           "name": "41",
           "filename": "41.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.067,
           "season": 1,
-          "episode": 40
-        },
-        {
-          "name": "42",
-          "filename": "42.mp4",
-          "sizeGB": 0.0733,
-          "season": 1,
-          "episode": 41
+          "episode": 39
         },
         {
           "name": "43",
           "filename": "43.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0604,
           "season": 1,
-          "episode": 42
+          "episode": 40
         },
         {
           "name": "44",
           "filename": "44.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0629,
           "season": 1,
-          "episode": 43
+          "episode": 41
         },
         {
           "name": "45",
           "filename": "45.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0666,
           "season": 1,
-          "episode": 44
+          "episode": 42
         },
         {
           "name": "46",
           "filename": "46.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0757,
           "season": 1,
-          "episode": 45
+          "episode": 43
         },
         {
           "name": "47",
           "filename": "47.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.069,
           "season": 1,
-          "episode": 46
+          "episode": 44
         },
         {
           "name": "48",
           "filename": "48.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0742,
           "season": 1,
-          "episode": 47
+          "episode": 45
         },
         {
           "name": "49",
           "filename": "49.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0714,
           "season": 1,
-          "episode": 48
+          "episode": 46
         },
         {
           "name": "50",
           "filename": "50.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.07,
           "season": 1,
-          "episode": 49
+          "episode": 47
         },
         {
           "name": "51",
           "filename": "51.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0765,
           "season": 1,
-          "episode": 50
+          "episode": 48
         },
         {
           "name": "52",
           "filename": "52.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0681,
           "season": 1,
-          "episode": 51
+          "episode": 49
         },
         {
           "name": "53",
           "filename": "53.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0709,
           "season": 1,
-          "episode": 52
+          "episode": 50
         },
         {
           "name": "54",
           "filename": "54.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0829,
           "season": 1,
-          "episode": 53
+          "episode": 51
         },
         {
           "name": "55",
           "filename": "55.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0715,
           "season": 1,
-          "episode": 54
+          "episode": 52
         },
         {
           "name": "56",
           "filename": "56.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0825,
           "season": 1,
-          "episode": 55
+          "episode": 53
         },
         {
           "name": "57",
           "filename": "57.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0741,
           "season": 1,
-          "episode": 56
+          "episode": 54
         },
         {
           "name": "58",
           "filename": "58.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0692,
           "season": 1,
-          "episode": 57
+          "episode": 55
         },
         {
           "name": "59",
           "filename": "59.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0699,
           "season": 1,
-          "episode": 58
+          "episode": 56
         },
         {
           "name": "60",
           "filename": "60.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0697,
           "season": 1,
-          "episode": 59
+          "episode": 57
         },
         {
           "name": "61",
           "filename": "61.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0726,
           "season": 1,
-          "episode": 60
+          "episode": 58
         },
         {
           "name": "62",
           "filename": "62.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0696,
           "season": 1,
-          "episode": 61
+          "episode": 59
         },
         {
           "name": "63",
           "filename": "63.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0709,
           "season": 1,
-          "episode": 62
+          "episode": 60
         },
         {
           "name": "64",
           "filename": "64.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0661,
           "season": 1,
-          "episode": 63
+          "episode": 61
         },
         {
           "name": "65",
           "filename": "65.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0694,
           "season": 1,
-          "episode": 64
+          "episode": 62
         },
         {
           "name": "66",
           "filename": "66.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0678,
           "season": 1,
-          "episode": 65
+          "episode": 63
         },
         {
           "name": "67",
           "filename": "67.mp4",
-          "sizeGB": 0.1213,
+          "sizeGB": 0.0783,
           "season": 1,
-          "episode": 66
+          "episode": 64
         },
         {
           "name": "68",
           "filename": "68.mp4",
-          "sizeGB": 0.0734,
+          "sizeGB": 0.0726,
           "season": 1,
-          "episode": 67
+          "episode": 65
         },
         {
           "name": "69",
           "filename": "69.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0728,
           "season": 1,
-          "episode": 68
+          "episode": 66
         },
         {
           "name": "70",
           "filename": "70.mp4",
           "sizeGB": 0.0733,
           "season": 1,
-          "episode": 69
+          "episode": 67
+        },
+        {
+          "name": "71",
+          "filename": "71.mp4",
+          "sizeGB": 0.0679,
+          "season": 1,
+          "episode": 68
         },
         {
           "name": "72",
           "filename": "72.mp4",
           "sizeGB": 0.0733,
           "season": 1,
-          "episode": 70
+          "episode": 69
         },
         {
           "name": "73",
           "filename": "73.mp4",
-          "sizeGB": 0.0733,
+          "sizeGB": 0.0681,
           "season": 1,
-          "episode": 71
+          "episode": 70
         },
         {
           "name": "74",
           "filename": "74.mp4",
-          "sizeGB": 0.0732,
+          "sizeGB": 0.0978,
           "season": 1,
-          "episode": 72
+          "episode": 71
         }
       ],
       "seasonsData": [
         {
           "number": 1,
-          "episodes": 72
+          "episodes": 71
         }
       ],
       "seasons": 1,
-      "episodes": 72
+      "episodes": 71
     },
     {
       "id": "auto-a9f7a716c8cc",
@@ -16651,6 +17197,32 @@
           "name": "En Sueños",
           "filename": "En Sueños.avi",
           "sizeGB": 0.3882,
+          "season": 1,
+          "episode": 1
+        }
+      ]
+    },
+    {
+      "id": "auto-c87e5bca3663",
+      "title": "Inuyasha: Batalla a traves del tiempo",
+      "category": "peliculas",
+      "genre": "Animados",
+      "dubbing": "Latino",
+      "sizeGB": 0.89,
+      "status": "Finalizada",
+      "synopsis": "Inu Yasha es un semidemonio que ha pasado cincuenta años encadenado a un Árbol Sagrado. Ha sido liberado de su encierro por Kagome, una chica que viajó 500 años en el tiempo hasta el Japón feudal. Desde entonces, ambos intentan reunir los fragmentos de la Joya de los Cuatro Espíritus, que resultó dispersada por accidente. Juntos se tendrán que enfrentar con el demonio chino Menomaru, despertado de su letargo gracias a una astilla de la Joya de los Cuatro Espíritus.",
+      "cover": "images/auto-c87e5bca3663.jpg",
+      "tags": [
+        "Recomendados",
+        "Novedades"
+      ],
+      "stock": true,
+      "completa": true,
+      "files": [
+        {
+          "name": "Inuyasha: Sentimientos que cruzan el tiempo",
+          "filename": "Inuyasha: Sentimientos que cruzan el tiempo.mp4",
+          "sizeGB": 0.8943,
           "season": 1,
           "episode": 1
         }
